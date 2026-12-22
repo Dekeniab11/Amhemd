@@ -159,19 +159,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1797973736
+    "ts": 1797976900
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1797973736
+    "ts": 1797976900
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1797973736
+    "ts": 1797976900
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
-    "ts": 1797970862
+    "ts": 1797976900
   },
   "ASIN_B08WJN74WN": {
     "price": 47.25,
@@ -576,6 +576,5 @@
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
     "ts": 1797973736
-  },
-  "__COOKIE_ALERT_TS__": 1797974741
+  }
 }
