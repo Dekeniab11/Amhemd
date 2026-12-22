@@ -4,11 +4,11 @@
     "cats_done": 18,
     "cats_total": 18,
     "items": 2244,
-    "sent": 1,
+    "sent": 2,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "51163761927",
-    "stats_written_at": 1797972619,
+    "run_id": "51170016924",
+    "stats_written_at": 1797974372,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -734,15 +734,15 @@
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797972225
+    "ts": 1797973963
   },
   "PROD_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797972225
+    "ts": 1797973963
   },
   "IMG_21cKQeRB24L": {
     "price": 28.2,
-    "ts": 1797972225
+    "ts": 1797973963
   },
   "TITLE_norica garlic powder": {
     "price": 28.2,
@@ -830,7 +830,7 @@
   },
   "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
     "price": 28.2,
-    "ts": 1797972225
+    "ts": 1797973963
   },
   "TITLE_ليمون اجروفيت 250 جرام، مصر": {
     "price": 13.5,
@@ -1011,5 +1011,21 @@
   "TITLE_مشروب فوار الكترولايت اصلي م": {
     "price": 25.2,
     "ts": 1797961757
+  },
+  "ASIN_B0G1ZL42K8": {
+    "price": 30.75,
+    "ts": 1797973752
+  },
+  "PROD_B0G1ZL42K8": {
+    "price": 30.75,
+    "ts": 1797973752
+  },
+  "IMG_41lRgFChKgL": {
+    "price": 30.75,
+    "ts": 1797973752
+  },
+  "TITLE_مافا كيس بصل ذهبي، 1 كجم": {
+    "price": 30.75,
+    "ts": 1797973752
   }
 }
