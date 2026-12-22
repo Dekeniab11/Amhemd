@@ -1,4 +1,21 @@
 {
- "ts": 1797927223,
- "receipts": []
+ "ts": 1797929022,
+ "receipts": [
+  {
+   "ts": 1797928649,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
+   "photo": true,
+   "message_id": 4338
+  },
+  {
+   "ts": 1797928649,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
+   "photo": true,
+   "message_id": 28729
+  }
+ ]
 }
