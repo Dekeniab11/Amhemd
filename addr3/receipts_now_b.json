@@ -1,4 +1,21 @@
 {
- "ts": 1797918354,
- "receipts": []
+ "ts": 1797920006,
+ "receipts": [
+  {
+   "ts": 1797919637,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Dairy Milk Bubbly Strawberry Chocolate Bar (27g)\n💰 14.99 جنيه بدل 30\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0GFNTZCKZ",
+   "photo": true,
+   "message_id": 4310
+  },
+  {
+   "ts": 1797919637,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Dairy Milk Bubbly Strawberry Chocolate Bar (27g)\n💰 14.99 جنيه بدل 30\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0GFNTZCKZ",
+   "photo": true,
+   "message_id": 28683
+  }
+ ]
 }
