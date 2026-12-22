@@ -134,6 +134,19 @@ def main():
             before = header_text(page)
             print("AREA SET: header before = %r" % mask(before))
 
+            # A consent banner sits over the header on a fresh session and eats
+            # the click, so clear it first.
+            for label in ("ACCEPT ALL", "Accept All", "قبول الكل", "Got it", "حسناً"):
+                try:
+                    b = page.get_by_role("button", name=re.compile(label, re.I)).first
+                    if b.count() and b.is_visible():
+                        b.click(timeout=4000)
+                        print("AREA SET: consent = %s" % label)
+                        time.sleep(1.5)
+                        break
+                except Exception:
+                    continue
+
             opened = ""
             try:
                 opened = page.evaluate(
@@ -148,6 +161,18 @@ def main():
             if not opened:
                 opened = click_first(page, TRIGGER_SELECTORS)
             print("AREA SET: picker trigger = %s" % (opened or "not found"))
+            if opened:
+                # The panel is rendered on demand; give it time and wait for the
+                # search field rather than a fixed sleep.
+                for sel in ("#GLUXCityQueryInput", "#GLUXZipUpdateInput",
+                            "input[type='search']", "[role='dialog'] input[type='text']",
+                            "input[placeholder]"):
+                    try:
+                        page.wait_for_selector(sel, state="visible", timeout=12000)
+                        print("AREA SET: dialog field = %s" % sel)
+                        break
+                    except Exception:
+                        continue
             if not opened:
                 print("AREA SET: could not open the address picker")
                 try:
