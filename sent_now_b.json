@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2011,
-    "sent": 2,
-    "max_disc": 57,
+    "items": 1811,
+    "sent": 3,
+    "max_disc": 55,
     "session_healthy": true,
-    "run_id": "51188215376",
-    "stats_written_at": 1797979671,
+    "run_id": "51192527289",
+    "stats_written_at": 1797981087,
     "stats_source": "bot",
-    "area": "الجيزة"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0G1YPVLD8": {
     "price": 44.06,
@@ -542,18 +543,50 @@
   },
   "ASIN_B0FSKXJ1FM": {
     "price": 89.99,
-    "ts": 1797981123
+    "ts": 1797980750
   },
   "PROD_B0FSKXJ1FM": {
     "price": 89.99,
-    "ts": 1797981123
+    "ts": 1797980750
   },
   "IMG_41P2YKy1IHL": {
     "price": 89.99,
-    "ts": 1797981123
+    "ts": 1797980750
   },
   "TITLE_قالب شوكولاتة بالبندق ديري م": {
     "price": 89.99,
-    "ts": 1797981123
+    "ts": 1797980750
+  },
+  "ASIN_B0FSKZ78BL": {
+    "price": 89.99,
+    "ts": 1797980751
+  },
+  "PROD_B0FSKZ78BL": {
+    "price": 89.99,
+    "ts": 1797980751
+  },
+  "IMG_41Qi19HENxL": {
+    "price": 89.99,
+    "ts": 1797980751
+  },
+  "TITLE_شوكولاتة باللوز ديري ميلك من": {
+    "price": 89.99,
+    "ts": 1797980751
+  },
+  "ASIN_B0D9FD9V9C": {
+    "price": 89.36,
+    "ts": 1797980948
+  },
+  "PROD_B0D9FD9V9C": {
+    "price": 89.36,
+    "ts": 1797980948
+  },
+  "IMG_41UPeFjMDkL": {
+    "price": 89.36,
+    "ts": 1797980948
+  },
+  "TITLE_حبوب أرز بدون حليب من هيرو ب": {
+    "price": 89.36,
+    "ts": 1797980948
   }
 }
