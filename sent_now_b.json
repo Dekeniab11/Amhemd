@@ -2,14 +2,14 @@
   "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
-    "cats_done": 17,
+    "cats_done": 4,
     "cats_total": 17,
-    "items": 2001,
-    "sent": 1,
-    "max_disc": 62,
-    "session_healthy": true,
-    "run_id": "51180825044",
-    "stats_written_at": 1797977979,
+    "items": 844,
+    "sent": 0,
+    "max_disc": 55,
+    "session_healthy": false,
+    "run_id": "51172731883",
+    "stats_written_at": 1797974742,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -576,5 +576,21 @@
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
     "ts": 1797973736
+  },
+  "ASIN_B0DG2MB7DR": {
+    "price": 32.2,
+    "ts": 1797978581
+  },
+  "PROD_B0DG2MB7DR": {
+    "price": 32.2,
+    "ts": 1797978581
+  },
+  "IMG_319H1HdR0kL": {
+    "price": 32.2,
+    "ts": 1797978581
+  },
+  "TITLE_لونا مرطب الشفاه العناية بال": {
+    "price": 32.2,
+    "ts": 1797978581
   }
 }
