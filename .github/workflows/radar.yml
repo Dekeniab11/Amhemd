@@ -17,6 +17,12 @@ env:
   # ASINs that must not repeat across areas, not just the chat targets.
   SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
   SUBS_REPO: Dekeniab11/radar-subscribers
+  # Alexandria only: the round sets its own delivery address first (set_area.py)
+  # and then the guard below refuses to scan unless the header really says
+  # Alexandria, so a session left on another city cannot send that city's offers.
+  NOW_SET_AREA: "alexandria"
+  NOW_REQUIRE_BUCKET: "ALEXANDRIA"
+  NOW_AREA_LABEL: "الإسكندرية"
 jobs:
   scan:
     runs-on: ubuntu-latest
@@ -85,6 +91,11 @@ jobs:
           json.dump(d,open(f,"w"),ensure_ascii=False,indent=2)
           PY
           python /tmp/sync.py sent_now.json
+      - name: Set the delivery address to Alexandria
+        # Not fatal: if the address cannot be set the scan still runs and the
+        # guard aborts it, which is the outcome we want to see in the log.
+        continue-on-error: true
+        run: python set_area.py --area "$NOW_SET_AREA"
       - name: Radar scan (group ${{ matrix.group }})
         run: python now_runner.py
       - name: Save state
