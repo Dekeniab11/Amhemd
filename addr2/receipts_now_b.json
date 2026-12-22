@@ -1,21 +1,37 @@
 {
- "ts": 1797977495,
+ "ts": 1797979306,
  "receipts": [
   {
-   "ts": 1797977339,
+   "ts": 1797979030,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 41% في أمازون ناو\n📦 Luna Lip Moist (Men Care) With Vit. B5 & Panthenol\n💰 32.2 جنيه بدل 55\n🏷 القسم: الصحة والعافية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DG2MB7DR",
+   "photo": true,
+   "message_id": 4570
+  },
+  {
+   "ts": 1797979030,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 41% في أمازون ناو\n📦 Luna Lip Moist (Men Care) With Vit. B5 & Panthenol\n💰 32.2 جنيه بدل 55\n🏷 القسم: الصحة والعافية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DG2MB7DR",
+   "photo": true,
+   "message_id": 29060
+  },
+  {
+   "ts": 1797979151,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 4561
+   "message_id": 4571
   },
   {
-   "ts": 1797977340,
+   "ts": 1797979151,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 29047
+   "message_id": 29061
   }
  ]
 }
