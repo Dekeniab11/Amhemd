@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1931,
-    "sent": 2,
-    "max_disc": 57,
+    "items": 1941,
+    "sent": 1,
+    "max_disc": 54,
     "session_healthy": true,
-    "run_id": "51097991151",
-    "stats_written_at": 1797954473,
+    "run_id": "51103179201",
+    "stats_written_at": 1797956170,
     "stats_source": "bot",
-    "area": "الجيزة"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0G1YPVLD8": {
     "price": 44.06,
@@ -462,18 +463,18 @@
   },
   "ASIN_B0FY2TYKZT": {
     "price": 89.07,
-    "ts": 1797955752
+    "ts": 1797955653
   },
   "PROD_B0FY2TYKZT": {
     "price": 89.07,
-    "ts": 1797955752
+    "ts": 1797955653
   },
   "IMG_41n2qUmogcL": {
     "price": 89.07,
-    "ts": 1797955752
+    "ts": 1797955653
   },
-  "TITLE_وجبة دجاج مشوية من فريش فارم": {
+  "TITLE_fresh farm chicken grilled m": {
     "price": 89.07,
-    "ts": 1797955752
+    "ts": 1797955653
   }
 }
