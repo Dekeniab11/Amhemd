@@ -1,0 +1,198 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Set the amazon.eg delivery address before a radar round reads anything.
+
+The jar only carries a session; the delivery address is one stored value inside
+that session, and whichever run last set it leaves it behind for the next one.
+So every round sets the address itself first, then reads the header back with
+the same selector the bot's own check_area() uses. The workflow guard still
+decides whether the round may run.
+
+Prints only masked, digit-free text: the repository is public.
+"""
+import argparse
+import json
+import os
+import re
+import sys
+import time
+
+from playwright.sync_api import sync_playwright
+
+UA = ("Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36")
+
+AREAS = {
+    "alexandria": {
+        "query": "Alexandria",
+        "hints": ["alexandria", "الإسكندرية", "الاسكندرية", "اسكندرية", "إسكندرية", "alex"],
+    },
+    "giza": {
+        "query": "Giza",
+        "hints": ["giza", "الجيزة", "الجيزه", "الدقي", "المهندسين", "فيصل", "الهرم"],
+    },
+}
+
+HEADER_JS = (
+    "() => { const s = ['#glow-ingress-block','#nav-global-location-slot',"
+    "'#nav-global-location-popover-link','[id*=glow-ingress]','[data-csa-c-content-id*=location]']; "
+    "for (const q of s) { const e = document.querySelector(q); "
+    "if (e && e.innerText && e.innerText.trim()) return e.innerText.trim(); } return ''; }"
+)
+
+TRIGGER_SELECTORS = [
+    "#nav-global-location-popover-link",
+    "#glow-ingress-line2",
+    "#glow-ingress-block",
+    "[data-csa-c-content-id*='location']",
+]
+
+SEARCH_SELECTORS = [
+    "#GLUXCityQueryInput",
+    "#GLUXZipUpdateInput",
+    "input[type='search']",
+    "input[name='city']",
+    "input[placeholder*='ابحث']",
+    "input[placeholder*='Search']",
+    "input[type='text']",
+]
+
+DONE_SELECTORS = [
+    "#GLUXPostalUpdateButton",
+    "input[name='glowDoneButton']",
+    "button[name='glowDoneButton']",
+    "button:has-text('Done')",
+    "button:has-text('تم')",
+    "button:has-text('تسليم')",
+]
+
+
+def mask(text):
+    text = re.sub(r"(?i)mohamed|muhammed|mohammed|kamal|محمد|كمال", "<name>", text or "")
+    return re.sub(r"\d", "#", text).replace("\n", " | ")[:90]
+
+
+def header_text(page):
+    try:
+        return (page.evaluate(HEADER_JS) or "").strip()
+    except Exception:
+        return ""
+
+
+def click_first(page, selectors):
+    for sel in selectors:
+        try:
+            loc = page.locator(sel).first
+            if loc.count() and loc.is_visible():
+                loc.click(timeout=5000)
+                return sel
+        except Exception:
+            continue
+    return ""
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--area", required=True, choices=sorted(AREAS))
+    ap.add_argument("--language", default="ar_AE")
+    args = ap.parse_args()
+
+    cfg = AREAS[args.area]
+    raw = (os.environ.get("AMAZON_COOKIES") or "").strip()
+    if not raw:
+        print("AREA SET: no AMAZON_COOKIES, nothing to do")
+        return 2
+    try:
+        cookies = json.loads(raw)
+    except Exception:
+        print("AREA SET: AMAZON_COOKIES is not a cookie jar, nothing to do")
+        return 2
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(
+            headless=True,
+            args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+        )
+        context = browser.new_context(
+            user_agent=UA,
+            locale="ar-EG",
+            viewport={"width": 412, "height": 915},
+            extra_http_headers={"Accept-Language": "ar-EG,ar;q=0.9,en-US;q=0.8"},
+        )
+        context.add_cookies(cookies)
+        page = context.new_page()
+        page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+
+        try:
+            page.goto("https://www.amazon.eg/?language=%s" % args.language,
+                      wait_until="domcontentloaded", timeout=45000)
+            time.sleep(2.5)
+            before = header_text(page)
+            print("AREA SET: header before = %r" % mask(before))
+
+            opened = click_first(page, TRIGGER_SELECTORS)
+            print("AREA SET: picker trigger = %s" % (opened or "not found"))
+            if not opened:
+                print("AREA SET: could not open the address picker")
+                return 3
+            time.sleep(2.5)
+
+            typed = ""
+            for sel in SEARCH_SELECTORS:
+                try:
+                    loc = page.locator(sel).first
+                    if loc.count() and loc.is_visible():
+                        loc.click(timeout=5000)
+                        loc.fill("")
+                        loc.type(cfg["query"], delay=90)
+                        typed = sel
+                        break
+                except Exception:
+                    continue
+            print("AREA SET: search box = %s" % (typed or "not found"))
+            if not typed:
+                print("AREA SET: no address search box appeared")
+                return 3
+            time.sleep(3.0)
+
+            picked = ""
+            for hint in cfg["hints"]:
+                try:
+                    cand = page.locator(
+                        "li:has-text('%s'), [role='option']:has-text('%s'), a:has-text('%s')"
+                        % (hint, hint, hint)
+                    ).first
+                    if cand.count() and cand.is_visible():
+                        picked = hint
+                        cand.click(timeout=6000)
+                        break
+                except Exception:
+                    continue
+            print("AREA SET: suggestion = %s" % (picked or "not found"))
+            if not picked:
+                print("AREA SET: no suggestion matched %s" % args.area)
+                return 3
+            time.sleep(2.5)
+
+            done = click_first(page, DONE_SELECTORS)
+            print("AREA SET: confirm = %s" % (done or "not found"))
+            time.sleep(2.5)
+
+            page.goto("https://www.amazon.eg/?language=%s" % args.language,
+                      wait_until="domcontentloaded", timeout=45000)
+            time.sleep(2.0)
+            after = header_text(page)
+            print("AREA SET: header after = %r" % mask(after))
+            low = after.lower()
+            ok = any(h in low for h in cfg["hints"])
+            print("AREA SET: %s -> %s" % (args.area, "OK" if ok else "NOT SET"))
+            return 0 if ok else 4
+        except Exception as e:
+            print("AREA SET: failed with %s" % type(e).__name__)
+            return 5
+        finally:
+            browser.close()
+
+
+if __name__ == "__main__":
+    sys.exit(main())
