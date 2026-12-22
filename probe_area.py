@@ -93,6 +93,21 @@ def main():
             print("PROBE: %-7s id=%-28s role=%-10s ph=%-18s aria=%-16s text=%r" % (
                 c["tag"], c["id"][:28], c["role"][:10], c["placeholder"][:18], c["aria"][:16], c["text"][:40]))
 
+        # The guest sheet offers a governorate picker; open it and see what it lists.
+        try:
+            city = page.query_selector("#GLUXMobileCityLink")
+            if city and city.is_visible():
+                city.click(timeout=5000)
+                time.sleep(3)
+                print("PROBE: clicked GLUXMobileCityLink")
+                more = page.evaluate(DUMP_JS) or []
+                print("PROBE: controls after city click = %d" % len(more))
+                for c in more[:40]:
+                    print("PROBE2: %-7s id=%-26s role=%-9s text=%r href=%s" % (
+                        c["tag"], c["id"][:26], c["role"][:9], c["text"][:40], c["href"][:60]))
+        except Exception as e:
+            print("PROBE: city link failed %s" % type(e).__name__)
+
         for sel in ("[role='dialog']", "#GLUXAddressChangeForm", "form[id*='GLUX']", "#nav-global-location-slot form"):
             try:
                 el = page.query_selector(sel)
