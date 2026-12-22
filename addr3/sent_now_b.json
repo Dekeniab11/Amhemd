@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1912,
-    "sent": 0,
+    "items": 2036,
+    "sent": 2,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51118437632",
-    "stats_written_at": 1797959849,
+    "run_id": "51125117206",
+    "stats_written_at": 1797961680,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -475,5 +475,37 @@
   "TITLE_وجبة دجاج مشوية من فريش فارم": {
     "price": 89.07,
     "ts": 1797955752
+  },
+  "ASIN_B09MKDQKCN": {
+    "price": 329.78,
+    "ts": 1797961525
+  },
+  "PROD_B09MKDQKCN": {
+    "price": 329.78,
+    "ts": 1797961525
+  },
+  "IMG_41pZsQMeA1L": {
+    "price": 329.78,
+    "ts": 1797961525
+  },
+  "TITLE_هيرو بيبي نيوتراسينس 2 400 ج": {
+    "price": 329.78,
+    "ts": 1797961525
+  },
+  "ASIN_B07T2CBVZD": {
+    "price": 77.12,
+    "ts": 1797961526
+  },
+  "PROD_B07T2CBVZD": {
+    "price": 77.12,
+    "ts": 1797961526
+  },
+  "IMG_413ChOhn9AL": {
+    "price": 77.12,
+    "ts": 1797961526
+  },
+  "TITLE_بلسم للاطفال من جونسون 300 م": {
+    "price": 77.12,
+    "ts": 1797961526
   }
 }
