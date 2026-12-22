@@ -1,0 +1,23 @@
+name: tg-check
+
+# Read-only diagnostic: does each bot still see its channel, and with which
+# membership status. Prints no titles and no tokens.
+on:
+  workflow_dispatch: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check
+        env:
+          NOW_TELEGRAM_TOKEN: ${{ secrets.NOW_TELEGRAM_TOKEN }}
+          CARREFOUR_TELEGRAM_TOKEN: ${{ secrets.CARREFOUR_TELEGRAM_TOKEN }}
+          NOW_CHANNEL_ID: "-1002372944496"
+          CARREFOUR_CHANNEL_ID: "-1002704425682"
+        run: python tools/tg_check.py
