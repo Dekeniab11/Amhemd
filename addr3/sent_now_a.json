@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2163,
-    "sent": 0,
+    "items": 2224,
+    "sent": 1,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51024064702",
-    "stats_written_at": 1797932920,
+    "run_id": "51029935679",
+    "stats_written_at": 1797934694,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -931,5 +931,21 @@
   "TITLE_كادبوري لوح شوكولاتة اوريو م": {
     "price": 19.99,
     "ts": 1797929669
+  },
+  "ASIN_B088MQTLGX": {
+    "price": 186.99,
+    "ts": 1797934401
+  },
+  "PROD_B088MQTLGX": {
+    "price": 186.99,
+    "ts": 1797934401
+  },
+  "IMG_314hYSi+T4L": {
+    "price": 186.99,
+    "ts": 1797934401
+  },
+  "TITLE_بلسم تريسمي بوتانيكس لترطيب ": {
+    "price": 186.99,
+    "ts": 1797934401
   }
 }
