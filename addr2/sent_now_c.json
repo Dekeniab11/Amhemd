@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2458,
-    "sent": 0,
+    "items": 2456,
+    "sent": 1,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51162265904",
-    "stats_written_at": 1797972201,
+    "run_id": "51168504303",
+    "stats_written_at": 1797974034,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -1283,5 +1283,21 @@
   "TITLE_yareen local bananas": {
     "price": 47.5,
     "ts": 1797959271
+  },
+  "ASIN_B0G1ZL42K8": {
+    "price": 30.75,
+    "ts": 1797973682
+  },
+  "PROD_B0G1ZL42K8": {
+    "price": 30.75,
+    "ts": 1797973682
+  },
+  "IMG_41lRgFChKgL": {
+    "price": 30.75,
+    "ts": 1797973682
+  },
+  "TITLE_mafa golden oniona": {
+    "price": 30.75,
+    "ts": 1797973682
   }
 }
