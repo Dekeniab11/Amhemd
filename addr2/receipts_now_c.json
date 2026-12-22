@@ -1,37 +1,4 @@
 {
- "ts": 1797956058,
- "receipts": [
-  {
-   "ts": 1797955504,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Fresh Farm  Chicken Grilled Meal\n💰 89.07 جنيه بدل 145.05\n🏷 القسم: الإلكترونيات والموبايلات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FY2TYKZT",
-   "photo": true,
-   "message_id": 4410
-  },
-  {
-   "ts": 1797955505,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Fresh Farm  Chicken Grilled Meal\n💰 89.07 جنيه بدل 145.05\n🏷 القسم: الإلكترونيات والموبايلات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FY2TYKZT",
-   "photo": true,
-   "message_id": 28853
-  },
-  {
-   "ts": 1797955666,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 MAFA Mixed Capsicum 1 Kg\n💰 52.5 جنيه بدل 82.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZFXCXR",
-   "photo": true,
-   "message_id": 4414
-  },
-  {
-   "ts": 1797955667,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 MAFA Mixed Capsicum 1 Kg\n💰 52.5 جنيه بدل 82.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZFXCXR",
-   "photo": true,
-   "message_id": 28857
-  }
- ]
+ "ts": 1797957875,
+ "receipts": []
 }
