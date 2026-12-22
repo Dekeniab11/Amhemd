@@ -20,6 +20,13 @@ env:
   MIN_DISCOUNT_PERCENT: "35"
   REPEAT_HIGH_DISCOUNT_MIN: "60"
   MAX_RUN_SECONDS: "1140"
+  # A Cairo session reads as OTHER to the bot's own detector, so it is relabelled
+  # to القاهرة here rather than printing OTHER. Same guard as the Giza workflow:
+  # only a CAIRO_OR_GIZA reading gets that far, and a session saved on Alexandria
+  # aborts before a single offer goes out instead of re-sending another city's
+  # offers under Cairo's name.
+  NOW_AREA_LABEL_IF_OTHER: "القاهرة"
+  NOW_REQUIRE_BUCKET: "CAIRO_OR_GIZA"
 
 jobs:
   scan:
