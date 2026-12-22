@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2417,
-    "sent": 0,
-    "max_disc": 48,
+    "items": 2435,
+    "sent": 1,
+    "max_disc": 50,
     "session_healthy": true,
-    "run_id": "51188215376",
-    "stats_written_at": 1797979805,
+    "run_id": "51193863931",
+    "stats_written_at": 1797981605,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -1251,5 +1251,21 @@
   "TITLE_مافا كيس بصل ذهبي، 1 كجم": {
     "price": 30.75,
     "ts": 1797974046
+  },
+  "ASIN_B0FSKXJ1FM": {
+    "price": 89.99,
+    "ts": 1797981417
+  },
+  "PROD_B0FSKXJ1FM": {
+    "price": 89.99,
+    "ts": 1797981417
+  },
+  "IMG_41P2YKy1IHL": {
+    "price": 89.99,
+    "ts": 1797981417
+  },
+  "TITLE_قالب شوكولاتة بالبندق ديري م": {
+    "price": 89.99,
+    "ts": 1797981417
   }
 }
