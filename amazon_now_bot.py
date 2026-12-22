@@ -416,6 +416,12 @@ def send_telegram_deal(caption, img_url="", buttons=None):
 
 
 def maybe_send_cookie_alert(sent_deals, reason):
+    # The three scan groups hit the same wall within seconds of each other, and
+    # each has its own state file, so each would send its own copy of this. One
+    # message per round is enough: group A speaks for the round.
+    if SCAN_GROUP not in ("a", "all"):
+        print(f"COOKIE ALERT: suppressed for group {SCAN_GROUP}, group A sends it")
+        return
     now = int(time.time())
     last_ts = sent_deals.get("__COOKIE_ALERT_TS__", 0)
     if (now - last_ts) >= COOKIE_ALERT_COOLDOWN:
@@ -469,6 +475,31 @@ def parse_playwright_cookies(raw_json):
 
 SEEN_PRODS = set()
 AREA_INFO = {}
+
+PREFLIGHT_URL = ("https://www.amazon.eg/tez/browse/explore/category?qcbrand=" + QC_BRAND +
+                 "&nodeId=220630950031&title=Top+Deals&ref=EG_Tez_SF_Top_deals")
+
+
+def preflight_storefront(page):
+    """Is the storefront answering at all, or bouncing every page to /ap/signin?
+
+    A dead session used to cost a whole round: every section loaded the sign-in
+    page and the round ended with 0 of 18 scanned and nothing said until the end.
+    One page is enough to know.
+    """
+    try:
+        page.goto(PREFLIGHT_URL, wait_until="domcontentloaded", timeout=30000)
+        time.sleep(1.5)
+        url = (page.url or "")
+        title = (page.title() or "").lower()
+        if "/ap/signin" in url:
+            return "wall", url
+        if "amazon sign in" in title or "تسجيل الدخول" in (page.title() or ""):
+            return "wall", url
+        return "ok", url
+    except Exception as e:
+        return "unknown", type(e).__name__
+
 
 def check_area(page):
     """Read the delivery location shown by amazon.eg and print only a safe label (logs are public)."""
@@ -1036,6 +1067,28 @@ def main():
         no_repeat_asins = build_no_repeat_asins(page)
         warmup_session(page)
         check_area(page)
+
+        preflight_state, preflight_where = preflight_storefront(page)
+        print(f"PREFLIGHT: storefront state = {preflight_state} ({preflight_where[:80]})")
+        if preflight_state == "wall":
+            print("PREFLIGHT: every page is bouncing to /ap/signin, so this round would collect walls "
+                  "instead of offers; round stopped before the first section")
+            save_stats(
+                {
+                    "group": SCAN_GROUP,
+                    "cats_done": 0,
+                    "cats_total": len(NOW_TARGETS),
+                    "items": 0,
+                    "sent": 0,
+                    "max_disc": 0,
+                    "session_healthy": False,
+                },
+                sent_deals,
+            )
+            maybe_send_cookie_alert(sent_deals, "أمازون طلب تسجيل الدخول صراحةً (/ap/signin) قبل بدء الجولة")
+            if SCAN_GROUP not in ("a", "b", "c"):
+                send_round_summary(0, 0, 0, False, SCAN_GROUP)
+            return
 
         combined_targets = list(targets)
         if AUTO_DISCOVER_EXTRA_LINKS:
