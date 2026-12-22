@@ -161,16 +161,28 @@ def main():
             if not opened:
                 opened = click_first(page, TRIGGER_SELECTORS)
             print("AREA SET: picker trigger = %s" % (opened or "not found"))
-            if opened:
-                # The panel is rendered on demand; give it time and wait for the
-                # search field rather than a fixed sleep.
+            def wait_for_field(seconds):
                 for sel in ("#GLUXCityQueryInput", "#GLUXZipUpdateInput",
                             "input[type='search']", "[role='dialog'] input[type='text']",
                             "input[placeholder]"):
                     try:
-                        page.wait_for_selector(sel, state="visible", timeout=12000)
+                        page.wait_for_selector(sel, state="visible", timeout=seconds * 1000)
                         print("AREA SET: dialog field = %s" % sel)
-                        break
+                        return sel
+                    except Exception:
+                        continue
+                return ""
+
+            if opened and not wait_for_field(6):
+                # The block click often lands on the container, not the control.
+                for inner in ("#glow-ingress-line2", "#glow-ingress-line1"):
+                    try:
+                        page.evaluate(
+                            "s => { const e = document.querySelector(s); if (e) e.click(); }", inner)
+                        print("AREA SET: retry trigger = %s" % inner)
+                        time.sleep(1.5)
+                        if wait_for_field(6):
+                            break
                     except Exception:
                         continue
             if not opened:
@@ -211,15 +223,23 @@ def main():
             print("AREA SET: search box = %s" % (typed or "not found"))
             if not typed:
                 try:
+                    print("AREA SET: frames = %d" % len(page.frames))
                     boxes = page.evaluate(
                         "() => [...document.querySelectorAll('input,textarea')]"
-                        ".filter(e => e.offsetParent !== null)"
-                        ".slice(0, 10)"
+                        ".slice(0, 12)"
                         ".map(e => [e.tagName, e.id || '', e.type || '',"
-                        " (e.placeholder || '').slice(0, 30), e.name || ''])"
+                        " (e.getAttribute('aria-label') || '').slice(0, 24),"
+                        " (e.placeholder || '').slice(0, 24), e.name || '',"
+                        " (e.offsetParent !== null) ? 'vis' : 'hid'])"
                     ) or []
                     for row in boxes:
                         print("AREA SET: input = %s" % mask(" | ".join([str(x) for x in row])))
+                    dlg = page.evaluate(
+                        "() => [...document.querySelectorAll('[role=dialog],.a-popover,.a-modal')]"
+                        ".map(e => (e.id || e.className || '').slice(0, 40)).slice(0, 6)"
+                    ) or []
+                    for d in dlg:
+                        print("AREA SET: panel = %s" % mask(str(d)))
                 except Exception as e:
                     print("AREA SET: input dump failed with %s" % type(e).__name__)
             if not typed:
