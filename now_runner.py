@@ -239,7 +239,15 @@ def _send_telegram_deal_skipping_no_send(caption, img_url="", buttons=None):
         if asin.upper() in blob:
             print("SKIP: %s is on the no-send list, offer not sent" % asin)
             return False
-    return _orig_send_telegram_deal(caption, img_url=img_url, buttons=buttons)
+    sent = _orig_send_telegram_deal(caption, img_url=img_url, buttons=buttons)
+    if sent:
+        try:
+            import main_channel
+            main_channel.maybe_forward(bot.TELEGRAM_TOKEN, caption,
+                                       photo=img_url or "", buttons=buttons)
+        except Exception as e:
+            print("MAIN CHANNEL: forward failed with %s" % type(e).__name__)
+    return sent
 
 
 bot.send_telegram_deal = _send_telegram_deal_skipping_no_send
