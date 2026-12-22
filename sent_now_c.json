@@ -1068,5 +1068,21 @@
   "TITLE_other fresh keeping bags foo": {
     "price": 20.85,
     "ts": 1797917582
+  },
+  "ASIN_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1797918143
+  },
+  "PROD_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1797918143
+  },
+  "IMG_31crP8RQYrL": {
+    "price": 92.57,
+    "ts": 1797918143
+  },
+  "TITLE_johnson s baby bath sleep ti": {
+    "price": 92.57,
+    "ts": 1797918143
   }
 }
