@@ -1,14 +1,14 @@
 {
   "__LAST_STATS__": {
     "group": "a",
-    "cats_done": 17,
-    "cats_total": 17,
-    "items": 2292,
-    "sent": 1,
+    "cats_done": 18,
+    "cats_total": 18,
+    "items": 2249,
+    "sent": 2,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "51118437632",
-    "stats_written_at": 1797960110,
+    "run_id": "51125117206",
+    "stats_written_at": 1797961910,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -734,15 +734,15 @@
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797959694
+    "ts": 1797961507
   },
   "PROD_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797959694
+    "ts": 1797961507
   },
   "IMG_21cKQeRB24L": {
     "price": 28.2,
-    "ts": 1797959694
+    "ts": 1797961507
   },
   "TITLE_norica garlic powder": {
     "price": 28.2,
@@ -830,7 +830,7 @@
   },
   "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
     "price": 28.2,
-    "ts": 1797959694
+    "ts": 1797961507
   },
   "TITLE_ليمون اجروفيت 250 جرام، مصر": {
     "price": 13.5,
@@ -995,5 +995,21 @@
   "TITLE_بلسم للاطفال من جونسون 300 م": {
     "price": 77.12,
     "ts": 1797954417
+  },
+  "ASIN_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1797961757
+  },
+  "PROD_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1797961757
+  },
+  "IMG_216OADOxwEL": {
+    "price": 25.2,
+    "ts": 1797961757
+  },
+  "TITLE_مشروب فوار الكترولايت اصلي م": {
+    "price": 25.2,
+    "ts": 1797961757
   }
 }
