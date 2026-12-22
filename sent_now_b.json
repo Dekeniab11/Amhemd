@@ -4,12 +4,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1655,
-    "sent": 4,
-    "max_disc": 57,
+    "items": 2021,
+    "sent": 1,
+    "max_disc": 62,
     "session_healthy": true,
-    "run_id": "51136113739",
-    "stats_written_at": 1797965285,
+    "run_id": "51134471361",
+    "stats_written_at": 1797964321,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -159,19 +159,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1797963257
+    "ts": 1797964178
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1797963257
+    "ts": 1797964178
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1797963257
+    "ts": 1797964178
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
-    "ts": 1797963257
+    "ts": 1797964178
   },
   "ASIN_B08WJN74WN": {
     "price": 47.25,
@@ -527,66 +527,18 @@
   },
   "ASIN_B0FPFRV3WQ": {
     "price": 52.63,
-    "ts": 1797965106
+    "ts": 1797965779
   },
   "PROD_B0FPFRV3WQ": {
     "price": 52.63,
-    "ts": 1797965106
+    "ts": 1797965779
   },
   "IMG_41vPr+ojnmL": {
     "price": 52.63,
-    "ts": 1797965106
+    "ts": 1797965779
   },
   "TITLE_ehrmann high protein pistach": {
     "price": 52.63,
-    "ts": 1797965106
-  },
-  "ASIN_B07PDTP1TP": {
-    "price": 29.98,
-    "ts": 1797965154
-  },
-  "PROD_B07PDTP1TP": {
-    "price": 29.98,
-    "ts": 1797965154
-  },
-  "IMG_31Di-czT7tL": {
-    "price": 29.98,
-    "ts": 1797965154
-  },
-  "TITLE_توست بالردة 500 جرام": {
-    "price": 29.98,
-    "ts": 1797965154
-  },
-  "ASIN_B0G1ZFLCB9": {
-    "price": 23.98,
-    "ts": 1797965156
-  },
-  "PROD_B0G1ZFLCB9": {
-    "price": 23.98,
-    "ts": 1797965156
-  },
-  "IMG_41ZR20ZGK9L": {
-    "price": 23.98,
-    "ts": 1797965156
-  },
-  "TITLE_توست بني مربع من برنش، 425 ج": {
-    "price": 23.98,
-    "ts": 1797965156
-  },
-  "ASIN_B0D9FD9V9C": {
-    "price": 89.36,
-    "ts": 1797965213
-  },
-  "PROD_B0D9FD9V9C": {
-    "price": 89.36,
-    "ts": 1797965213
-  },
-  "IMG_41UPeFjMDkL": {
-    "price": 89.36,
-    "ts": 1797965213
-  },
-  "TITLE_حبوب أرز بدون حليب من هيرو ب": {
-    "price": 89.36,
-    "ts": 1797965213
+    "ts": 1797965779
   }
 }
