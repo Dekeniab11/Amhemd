@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1931,
-    "sent": 2,
+    "items": 1930,
+    "sent": 1,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51097991151",
-    "stats_written_at": 1797954473,
+    "run_id": "51104813604",
+    "stats_written_at": 1797956242,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -459,5 +459,21 @@
   "TITLE_شوكولاتة كادبوري بالحليب محش": {
     "price": 54.99,
     "ts": 1797954417
+  },
+  "ASIN_B0FY2TYKZT": {
+    "price": 89.07,
+    "ts": 1797955752
+  },
+  "PROD_B0FY2TYKZT": {
+    "price": 89.07,
+    "ts": 1797955752
+  },
+  "IMG_41n2qUmogcL": {
+    "price": 89.07,
+    "ts": 1797955752
+  },
+  "TITLE_وجبة دجاج مشوية من فريش فارم": {
+    "price": 89.07,
+    "ts": 1797955752
   }
 }
