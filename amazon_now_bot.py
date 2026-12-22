@@ -80,6 +80,7 @@ NOW_TARGETS = [
     ("بحث ناو: Trets", f"https://www.amazon.eg/tez/browse/search?qcbrand={QC_BRAND}&searchKeyword=Trets"),
     ("بحث ناو: Tide", f"https://www.amazon.eg/tez/browse/search?qcbrand={QC_BRAND}&searchKeyword=Tide"),
     ("بحث ناو: تايد (Tide AR)", f"https://www.amazon.eg/tez/browse/search?qcbrand={QC_BRAND}&searchKeyword=%D8%AA%D8%A7%D9%8A%D8%AF"),
+    ("بحث ناو: توست (Toast AR)", f"https://www.amazon.eg/tez/browse/search?qcbrand={QC_BRAND}&searchKeyword=%D8%AA%D9%88%D8%B3%D8%AA"),
     ("قسم ناو (215021807031)", f"https://www.amazon.eg/tez/browse/explore/category?qcbrand={QC_BRAND}&nodeId=215021807031"),
     ("قسم ناو (215021827031)", f"https://www.amazon.eg/tez/browse/explore/category?qcbrand={QC_BRAND}&nodeId=215021827031"),
     ("قسم ناو (223612209031)", f"https://www.amazon.eg/tez/browse/explore/category?qcbrand={QC_BRAND}&nodeId=223612209031"),
