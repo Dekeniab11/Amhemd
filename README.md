@@ -1,51 +1,54 @@
 # amazon-now-radar
 
-Amazon Now (Alexandria, Cairo, Giza) and Carrefour quick-delivery deal radars.
-The scanners are the owner's own scripts; this repository is only the runner
-layer that executes them on GitHub Actions.
+Deal radars for Egypt: Amazon Now (Alexandria, Cairo, Giza) and Carrefour.
+GitHub Actions runs the scans; cron-job.org dispatches them. No workflow has a
+cron of its own — every `on:` is `workflow_dispatch`.
 
 ## Workflows
 
-| Workflow | What it runs | Trigger |
+| Workflow | What it does | Dispatch cadence (cron-job.org, UTC) |
 | --- | --- | --- |
-| `radar.yml` | Amazon Now, Alexandria session, three scan groups | `workflow_dispatch` |
-| `now-cairo.yml` | Amazon Now, Cairo session (runs from `addr2/`) | `workflow_dispatch` |
-| `now-giza.yml` | Amazon Now, Giza session (runs from `addr3/`) | `workflow_dispatch` |
-| `carrefour.yml` | Carrefour, all eight zone groups then the round report | `workflow_dispatch` |
+| `radar.yml` | Amazon Now, Alexandria session | `0,20,40 * * * *` |
+| `now-cairo.yml` | Amazon Now, Cairo session | `0,30 * * * *` |
+| `now-nasr.yml` | Amazon Now, Giza session | `7,37 * * * *` |
+| `carrefour.yml` | Carrefour offers | `0 * * * *` |
+| `noon-minutes.yml` | Noon Minutes, all current categories in five points | measured after first full sweep |
 
-Nothing runs on GitHub's own scheduler: every run is dispatched from
-cron-job.org, one job per workflow.
+Each cron job POSTs to
+`https://api.github.com/repos/Akheer55/amazon-now-radar/actions/workflows/<file>/dispatches`
+with `{"ref":"main"}` and an `Authorization: Bearer <token>` header (repo +
+workflow scope). Replacing the token means editing all four jobs.
 
-## How a round works
+## Scripts
 
-- Each Amazon Now area runs `radar/now_runner.py` in three parallel groups
-  (`SCAN_GROUP` a, b, c). The runner drives the owner's bot unchanged, sends
-  every offer the moment it is found, and writes its "already sent" state to
-  `sent_now_<group>.json` (`addr2/`, `addr3/` for the other two areas).
-- A summary job then reads the three state files of that run and sends one
-  round message to the owner chats.
-- The area guard stops a round before it sends anything if the cookie session
-  is on another city: Alexandria must read as Alexandria, Giza must name Giza
-  and must not name Cairo.
-- Carrefour runs its eight zone groups one after another in a single job so all
-  zones share one sent-state, then `carrefour_runner.py report` sends the round
-  summary.
+- `now_runner.py` — one Amazon Now scan group; imports `amazon_now_bot.py`.
+- `amazon_now_bot.py` — the bot itself (scraping, sending, area guard).
+- `carrefour_radar.py` — Carrefour scan and report.
+- `run_all_groups.py` — combined round summary for `radar.yml`.
+- `tg_subs.py` — subscriber/channel store helper; exports send targets.
+- `state_ckpt.py` — checkpoint helper used by `now_runner.py`.
+- `sitecustomize.py` — records every Telegram send into `TG_RECEIPTS_OUT`.
+- `noon_minutes_radar.py` — five parallel anonymous browser scans plus the final owner-DM summary for Noon Minutes.
+
+## Sending rule
+
+Round summaries go to the owner's DM only. Individual Amazon Now/Carrefour offers go to the channel and to the owner's DM. The chat-id secrets carry both, and the summary paths drop any id starting with `-100` (a channel). Noon Minutes offers go to its channel only; its round summary goes to the owner's DM.
 
 ## Secrets
 
-Set these as repository secrets; the workflows pass them to the scripts as
-environment variables of the same name.
+`NOW_TELEGRAM_TOKEN`, `NOW_CHAT_ID`, `AMAZON_COOKIES`, `AMAZON_COOKIES_CAIRO`,
+`AMAZON_COOKIES_GIZA`, `CARREFOUR_TELEGRAM_TOKEN`, `CARREFOUR_CHAT_ID`,
+`CARREFOUR_OWNER_CHAT_ID`, `CHAT_ID`, `SUBS_TOKEN`, `NOON_TELEGRAM_TOKEN`,
+`NOON_CHAT_ID`, `NOON_OWNER_CHAT_ID`.
 
-| Secret | Used by |
-| --- | --- |
-| `NOW_TELEGRAM_TOKEN` | Amazon Now bot token (all three areas, and the round summary) |
-| `NOW_CHAT_ID` | owner chats for Amazon Now, comma separated |
-| `AMAZON_COOKIES` | amazon.eg session saved on the Alexandria address |
-| `AMAZON_COOKIES_CAIRO` | amazon.eg session saved on the Cairo address |
-| `AMAZON_COOKIES_GIZA` | amazon.eg guest session on Giza |
-| `CARREFOUR_TELEGRAM_TOKEN` | Carrefour bot token |
-| `CARREFOUR_CHAT_ID` | Carrefour send targets (channel + chats) |
-| `CARREFOUR_OWNER_CHAT_ID` | Carrefour owner-only summary |
+## State
 
-No token, cookie or chat id is stored in a file here. The repository is public,
-so nothing that identifies a chat or a bot may ever be committed.
+Sent-history is committed back by each run's save step:
+
+- Alexandria: `sent_now.json`, `sent_now_<group>.json`
+- Cairo: `addr2/sent_now_<group>.json`, `addr2/receipts_now_<group>.json`
+- Giza: `addr3/sent_now_<group>.json`, `addr3/receipts_now_<group>.json`
+- Carrefour: `sent_carrefour.json`
+- Noon Minutes: `.noon-offers/<sha256-of-normalized-product-and-price>.json`, created atomically by one of the five area jobs before sending so a duplicate in another area cannot send twice.
+
+`addr3/abort_area.txt` exists only when the area guard fired.

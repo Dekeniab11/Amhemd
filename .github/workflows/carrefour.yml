@@ -1,10 +1,5 @@
 name: carrefour-egypt-radar
 
-# Carrefour quick-delivery, all eight zones. His radar and its rules are
-# untouched: carrefour_runner.py drives carrefour_radar.py one zone group at a
-# time, then the report phase sends the round summary. The zones run one after
-# another in a single job so every zone shares one "already sent" state and no
-# offer goes out twice from two zones at once.
 on:
   workflow_dispatch: {}
 
@@ -16,58 +11,154 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  CARREFOUR_TELEGRAM_TOKEN: ${{ secrets.CARREFOUR_TELEGRAM_TOKEN }}
-  CARREFOUR_CHAT_ID: ${{ secrets.CARREFOUR_CHAT_ID }}
-  CARREFOUR_OWNER_CHAT_ID: ${{ secrets.CARREFOUR_OWNER_CHAT_ID }}
   MIN_DISCOUNT_PERCENT: "30"
   REPEAT_HIGH_DISCOUNT_MIN: "60"
-  HEADED: "0"
+  HEADED: "1"
   MAX_RUN_SECONDS: "840"
-  RADAR_JOB_ID: ${{ github.run_id }}
-  PYTHONPATH: ${{ github.workspace }}:${{ github.workspace }}/radar
+  MAX_PAGES_PER_TARGET: "5"
+  EXTRA_PAGES: "2"
+  NUM_GROUPS: "8"
 
 jobs:
-  round:
+  scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [1, 2, 3, 4, 5, 6, 7, 8]
     env:
-      RADAR_STATE_PATH: data/state-carrefour.json
-      RADAR_STATE_NAMESPACE: carrefour
+      GROUP: ${{ matrix.group }}
+      CARREFOUR_TELEGRAM_TOKEN: ${{ secrets.CARREFOUR_TELEGRAM_TOKEN }}
+      # The Carrefour chat list (its channel plus his DM), not the Amazon Now
+      # one: export-env turns this into CAREFOUR_CHAT_ID for the scan, and the
+      # offers must reach the Carrefour channel.
+      CARREFOUR_CHAT_ID: ${{ secrets.CARREFOUR_CHAT_ID }}
+      SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
+      # Loads sitecustomize, which prints one flushed tg-send line per Telegram
+      # send. Without it the scan jobs' sends only show up in the buffered
+      # "sent now:" line, flushed at process exit, which cannot tell a send
+      # spread across the scan from an end-of-round burst.
+      PYTHONPATH: ${{ github.workspace }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Install dependencies
+      - run: pip install -r requirements.txt
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+      - name: Install Playwright (bounded retry)
+        # A killed apt leaves the dpkg lock held, and every later --with-deps
+        # attempt then dies in about six seconds with exit code 100. Four rounds
+        # were lost that way on 2026-12-09 (Cairo twice, Giza, Carrefour). Clear
+        # the lock before each retry, and make the last attempt browser-only so a
+        # broken apt cannot cost the round its scan; the browser itself is cached,
+        # so a retry only has to survive the OS packages.
         run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          ok=0
           for i in 1 2 3; do
-            python -m playwright install --with-deps chromium && break
-            echo "playwright install failed, retry $i"
-            sleep 20
+            if [ "$i" = 3 ]; then
+              echo "attempt 3: browser only, no OS packages"
+              if timeout 180 playwright install chromium; then ok=1; break; fi
+            else
+              if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
+            fi
+            echo "playwright install attempt $i failed or timed out"
+            sudo rm -f /var/lib/dpkg/lock-frontend /var/lib/dpkg/lock /var/cache/apt/archives/lock 2>/dev/null || true
+            sudo timeout 60 dpkg --configure -a >/dev/null 2>&1 || true
+            if [ "$i" -lt 3 ]; then
+              if [ "$i" = 1 ]; then d=20; else d=60; fi
+              echo "backing off ${d}s before attempt $((i+1))"
+              sleep "$d"
+            fi
           done
-      - name: Scan every zone group
+          [ "$ok" = 1 ] || exit 1
+      - name: Chat list (owner chats + the Carrefour channel)
+        run: python tg_subs.py export-env --bot carrefour
+      - name: Carrefour scan group ${{ matrix.group }}
         run: |
-          for g in 1 2 3 4 5 6 7 8; do
-            echo "== zone group $g"
-            GROUP=$g NUM_GROUPS=8 python radar/carrefour_runner.py scan || echo "group $g failed"
-          done
-      - name: Report round
-        if: always()
-        run: GROUP=1 NUM_GROUPS=8 python radar/carrefour_runner.py report || echo "report failed"
-      - name: Save sent state
-        if: always()
+          sleep $(( (GROUP - 1) * 7 ))
+          xvfb-run -a python carrefour_radar.py scan
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: group-${{ matrix.group }}
+          # The jsonl journal holds every accepted send as it happened, so a
+          # group killed before it writes its own file still has its record.
+          path: |
+            out/group_${{ matrix.group }}.json
+            out/sent_g${{ matrix.group }}.jsonl
+          if-no-files-found: ignore
+          retention-days: 1
+
+  report:
+    needs: scan
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CARREFOUR_TELEGRAM_TOKEN: ${{ secrets.CARREFOUR_TELEGRAM_TOKEN }}
+      CARREFOUR_CHAT_ID: ${{ secrets.CARREFOUR_CHAT_ID || secrets.NOW_CHAT_ID }}
+      CARREFOUR_OWNER_CHAT_ID: ${{ secrets.CARREFOUR_OWNER_CHAT_ID || secrets.CHAT_ID }}
+      PYTHONPATH: ${{ github.workspace }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Subscribers (read /start and /stop, then add them to the send list)
+        env:
+          SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
+        run: |
+          python tg_subs.py poll --bot carrefour
+          python tg_subs.py healthcheck --bot carrefour
+          python tg_subs.py export-env --bot carrefour
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: group-*
+          path: out
+          merge-multiple: true
+      - name: Merge, alert, summarize
+        run: python carrefour_radar.py report
+      - name: Save state
+        if: ${{ always() }}
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          set +e
-          git add -A .
-          if git diff --cached --quiet; then echo "no state change"; exit 0; fi
-          git commit -q -m "state: carrefour ${{ github.run_id }}"
-          for i in 1 2 3 4 5; do
-            git pull --rebase --autostash -q || true
-            git push -q && break
-            echo "push retry $i"
-            sleep 15
+          files="sent_carrefour.json"
+          pushed=0
+          for i in 1 2 3 4 5 6; do
+            # Carry this round's state files outside git, then rebuild the attempt
+            # on the newest origin/main. A dirty index, a leftover rebase directory
+            # or a rejected push from the previous attempt cannot poison the next.
+            rm -rf /tmp/statepush && mkdir -p /tmp/statepush
+            for f in $files; do
+              [ -f "$f" ] && mkdir -p "/tmp/statepush/$(dirname "$f")" && cp -f "$f" "/tmp/statepush/$(dirname "$f")/" || true
+            done
+            git rebase --abort 2>/dev/null || true
+            rm -rf .git/rebase-merge .git/rebase-apply
+            if ! git fetch -q origin main; then sleep 5; continue; fi
+            git reset -q --hard origin/main
+            git clean -qfd . >/dev/null 2>&1 || true
+            cp -rf /tmp/statepush/. . 2>/dev/null || true
+            # One path at a time: a path in the list that this round did not
+            # write (addr3/abort_area.txt only exists when the area guard fired)
+            # makes a single "git add" stage NOTHING and exit non-zero, which
+            # silently turned the whole state save into a green no-op.
+            for f in $files; do
+              if [ -f "$f" ]; then git add -f "$f" 2>/dev/null || true; fi
+            done
+            if ! git diff --cached --quiet; then
+              git commit -qm "state carrefour" -- . ':(exclude).github'
+            fi
+            if git push -q origin HEAD:main; then pushed=1; break; fi
+            sleep $((RANDOM % 8 + 2))
           done
+          # A state commit that never reached origin is a lost round: say so instead
+          # of finishing green with the work sitting in the runner.
+          [ "$pushed" = 1 ] || { echo "state commit could not be pushed after 6 tries"; exit 1; }

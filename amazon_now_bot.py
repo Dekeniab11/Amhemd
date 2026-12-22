@@ -13,7 +13,6 @@ TELEGRAM_TOKEN = (os.environ.get("NOW_TELEGRAM_TOKEN") or os.environ.get("TELEGR
 CHAT_ID = (os.environ.get("NOW_CHAT_ID") or os.environ.get("CHAT_ID") or "").strip()
 AMAZON_COOKIES = os.environ.get("AMAZON_COOKIES", "").strip()
 SCAN_GROUP = (os.environ.get("SCAN_GROUP") or "all").strip().lower()
-BLOCK_IMAGES = (os.environ.get("BLOCK_IMAGES") or "1").strip() == "1"
 
 DEFAULT_MIN_DISCOUNT = int((os.environ.get("MIN_DISCOUNT_PERCENT") or "35").strip())
 REPEAT_HIGH_DISCOUNT_MIN = int((os.environ.get("REPEAT_HIGH_DISCOUNT_MIN") or "60").strip())
@@ -928,9 +927,7 @@ def main():
     with sync_playwright() as p:
         browser = p.chromium.launch(
             headless=True,
-            args=["--disable-blink-features=AutomationControlled", "--no-sandbox",
-                  "--disable-dev-shm-usage", "--single-process", "--disable-gpu",
-                  "--disable-software-rasterizer", "--js-flags=--max-old-space-size=256"]
+            args=["--disable-blink-features=AutomationControlled", "--no-sandbox"]
         )
         context = browser.new_context(
             user_agent="Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36",
@@ -940,20 +937,6 @@ def main():
         )
         context.add_cookies(cookies)
         page = context.new_page()
-
-        def _block_heavy(route):
-            try:
-                rt = route.request.resource_type
-                if rt in ("font", "media") or (BLOCK_IMAGES and rt == "image"):
-                    return route.abort()
-            except Exception:
-                pass
-            return route.continue_()
-
-        try:
-            page.route("**/*", _block_heavy)
-        except Exception as e:
-            print("route setup failed:", e)
         page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
 
         no_repeat_asins = build_no_repeat_asins(page)

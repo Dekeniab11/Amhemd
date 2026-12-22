@@ -1,1 +1,399 @@
-{}
+{
+  "__LAST_STATS__": {
+    "group": "b",
+    "cats_done": 17,
+    "cats_total": 17,
+    "items": 1952,
+    "sent": 0,
+    "max_disc": 55,
+    "session_healthy": true,
+    "run_id": "50893534728",
+    "stats_written_at": 1797886079,
+    "stats_source": "bot",
+    "area": "الجيزة"
+  },
+  "ASIN_B0G1YPVLD8": {
+    "price": 44.06,
+    "ts": 1797529949
+  },
+  "PROD_B0G1YPVLD8": {
+    "price": 44.06,
+    "ts": 1797529949
+  },
+  "IMG_31RM6QQaX0L": {
+    "price": 44.06,
+    "ts": 1797529949
+  },
+  "TITLE_hipro cookies yogurt drink": {
+    "price": 44.06,
+    "ts": 1797529949
+  },
+  "ASIN_B08X5YTBFW": {
+    "price": 28.5,
+    "ts": 1797530037
+  },
+  "PROD_B08X5YTBFW": {
+    "price": 28.5,
+    "ts": 1797530037
+  },
+  "IMG_318B51FokDL": {
+    "price": 28.5,
+    "ts": 1797530037
+  },
+  "TITLE_fuchs interdent toothbrush f": {
+    "price": 28.5,
+    "ts": 1797530037
+  },
+  "ASIN_B085D3QHQX": {
+    "price": 28.5,
+    "ts": 1797530039
+  },
+  "PROD_B085D3QHQX": {
+    "price": 28.5,
+    "ts": 1797530039
+  },
+  "IMG_31qJjFJ8BrL": {
+    "price": 28.5,
+    "ts": 1797530039
+  },
+  "TITLE_fuchs tooth brushes bi level": {
+    "price": 28.5,
+    "ts": 1797530039
+  },
+  "ASIN_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1797530122
+  },
+  "PROD_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1797530122
+  },
+  "IMG_4135CE8KF1S": {
+    "price": 28,
+    "ts": 1797530122
+  },
+  "TITLE_loacker crispy wafers": {
+    "price": 28,
+    "ts": 1797530122
+  },
+  "ASIN_B0FKN2KNLS": {
+    "price": 37.6,
+    "ts": 1797530123
+  },
+  "PROD_B0FKN2KNLS": {
+    "price": 37.6,
+    "ts": 1797530123
+  },
+  "IMG_314r6KTe04L": {
+    "price": 37.6,
+    "ts": 1797530123
+  },
+  "TITLE_norica white sesame seeds": {
+    "price": 37.6,
+    "ts": 1797530123
+  },
+  "ASIN_B08WJLGH2H": {
+    "price": 130.19,
+    "ts": 1797530126
+  },
+  "PROD_B08WJLGH2H": {
+    "price": 130.19,
+    "ts": 1797530126
+  },
+  "IMG_41cgPf827ML": {
+    "price": 130.19,
+    "ts": 1797530126
+  },
+  "TITLE_abu auf mixed nuts": {
+    "price": 130.19,
+    "ts": 1797530126
+  },
+  "ASIN_B0BBDF2GCH": {
+    "price": 71.4,
+    "ts": 1797530235
+  },
+  "PROD_B0BBDF2GCH": {
+    "price": 71.4,
+    "ts": 1797530235
+  },
+  "IMG_31bnuwO4PgL": {
+    "price": 71.4,
+    "ts": 1797530235
+  },
+  "TITLE_luna eau de cologne twist be": {
+    "price": 71.4,
+    "ts": 1797530235
+  },
+  "ASIN_B00M3IFUMK": {
+    "price": 1432.8,
+    "ts": 1797530236
+  },
+  "PROD_B00M3IFUMK": {
+    "price": 1432.8,
+    "ts": 1797530236
+  },
+  "IMG_41pRN8Xr6GL": {
+    "price": 1432.8,
+    "ts": 1797530236
+  },
+  "TITLE_armaf club de nuit intense m": {
+    "price": 1432.8,
+    "ts": 1797530236
+  },
+  "ASIN_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1797530336
+  },
+  "PROD_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1797530336
+  },
+  "IMG_216OADOxwEL": {
+    "price": 25.2,
+    "ts": 1797530336
+  },
+  "TITLE_waterkind electrolyte sparkl": {
+    "price": 25.2,
+    "ts": 1797530336
+  },
+  "ASIN_B08WJKTV74": {
+    "price": 109.02,
+    "ts": 1797530423
+  },
+  "PROD_B08WJKTV74": {
+    "price": 109.02,
+    "ts": 1797530423
+  },
+  "IMG_41MtvC2qxRL": {
+    "price": 109.02,
+    "ts": 1797530423
+  },
+  "TITLE_cerelac 3 fruits with milk": {
+    "price": 109.02,
+    "ts": 1797530423
+  },
+  "ASIN_B08WJN74WN": {
+    "price": 47.25,
+    "ts": 1797530471
+  },
+  "PROD_B08WJN74WN": {
+    "price": 47.25,
+    "ts": 1797530471
+  },
+  "IMG_413iNVxeiOL": {
+    "price": 47.25,
+    "ts": 1797530471
+  },
+  "TITLE_feba balsam plus sensitive d": {
+    "price": 47.25,
+    "ts": 1797530471
+  },
+  "ASIN_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1797589111
+  },
+  "PROD_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1797589111
+  },
+  "IMG_41iSLxMeJGL": {
+    "price": 18.71,
+    "ts": 1797589111
+  },
+  "TITLE_corona dark chocolate bar": {
+    "price": 18.71,
+    "ts": 1797589111
+  },
+  "ASIN_B0BHZMVKBV": {
+    "price": 18.71,
+    "ts": 1797599542
+  },
+  "PROD_B0BHZMVKBV": {
+    "price": 18.71,
+    "ts": 1797599542
+  },
+  "IMG_31kl4CLAOKL": {
+    "price": 18.71,
+    "ts": 1797599542
+  },
+  "TITLE_corona chocolate extra milk ": {
+    "price": 18.71,
+    "ts": 1797599542
+  },
+  "ASIN_B0G1YLM4PQ": {
+    "price": 44,
+    "ts": 1797608361
+  },
+  "PROD_B0G1YLM4PQ": {
+    "price": 44,
+    "ts": 1797608361
+  },
+  "IMG_31HvyzIq6NL": {
+    "price": 44,
+    "ts": 1797608361
+  },
+  "TITLE_hipro mixed berry yogurt dri": {
+    "price": 44,
+    "ts": 1797608361
+  },
+  "ASIN_B0FWKHY1RD": {
+    "price": 22,
+    "ts": 1797608362
+  },
+  "PROD_B0FWKHY1RD": {
+    "price": 22,
+    "ts": 1797608362
+  },
+  "IMG_41Koa+WQ+GL": {
+    "price": 22,
+    "ts": 1797608362
+  },
+  "TITLE_yopolis greek yoghurt": {
+    "price": 22,
+    "ts": 1797608362
+  },
+  "ASIN_B0854HDBYB": {
+    "price": 78.7,
+    "ts": 1797648403
+  },
+  "PROD_B0854HDBYB": {
+    "price": 78.7,
+    "ts": 1797648403
+  },
+  "IMG_41bIav5qYmL": {
+    "price": 78.7,
+    "ts": 1797648403
+  },
+  "TITLE_lipton yellow label black te": {
+    "price": 78.7,
+    "ts": 1797648403
+  },
+  "ASIN_B00EOLEXD6": {
+    "price": 115.49,
+    "ts": 1797727324
+  },
+  "PROD_B00EOLEXD6": {
+    "price": 115.49,
+    "ts": 1797727324
+  },
+  "IMG_41oTzxSZTdL": {
+    "price": 115.49,
+    "ts": 1797727324
+  },
+  "TITLE_chupa chups milky lollipops": {
+    "price": 115.49,
+    "ts": 1797727324
+  },
+  "ASIN_B0G1HK3PPN": {
+    "price": 59.84,
+    "ts": 1797727325
+  },
+  "PROD_B0G1HK3PPN": {
+    "price": 59.84,
+    "ts": 1797727325
+  },
+  "IMG_41yB-hae49L": {
+    "price": 59.84,
+    "ts": 1797727325
+  },
+  "TITLE_cadbury dairy milk chocolate": {
+    "price": 59.84,
+    "ts": 1797727325
+  },
+  "ASIN_B0BKL3LND8": {
+    "price": 19.99,
+    "ts": 1797727326
+  },
+  "PROD_B0BKL3LND8": {
+    "price": 19.99,
+    "ts": 1797727326
+  },
+  "IMG_41mSma8Xp0L": {
+    "price": 19.99,
+    "ts": 1797727326
+  },
+  "TITLE_cadbury dairy milk oreo choc": {
+    "price": 19.99,
+    "ts": 1797727326
+  },
+  "ASIN_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1797810968
+  },
+  "PROD_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1797810968
+  },
+  "IMG_51JWMJ6zZmL": {
+    "price": 99.99,
+    "ts": 1797810968
+  },
+  "TITLE_cadbury minis chocolate bars": {
+    "price": 99.99,
+    "ts": 1797810968
+  },
+  "ASIN_B0GDMHXQ5P": {
+    "price": 89.99,
+    "ts": 1797810969
+  },
+  "PROD_B0GDMHXQ5P": {
+    "price": 89.99,
+    "ts": 1797810969
+  },
+  "IMG_41Z51iGqL-L": {
+    "price": 89.99,
+    "ts": 1797810969
+  },
+  "TITLE_cadbury selections gifting b": {
+    "price": 89.99,
+    "ts": 1797810969
+  },
+  "ASIN_B0CM1DHQMY": {
+    "price": 55,
+    "ts": 1797831765
+  },
+  "PROD_B0CM1DHQMY": {
+    "price": 55,
+    "ts": 1797831765
+  },
+  "IMG_41GTn-KuB5L": {
+    "price": 55,
+    "ts": 1797831765
+  },
+  "TITLE_classic cookies": {
+    "price": 55,
+    "ts": 1797831765
+  },
+  "ASIN_B073V2N2JG": {
+    "price": 81.9,
+    "ts": 1797857101
+  },
+  "PROD_B073V2N2JG": {
+    "price": 81.9,
+    "ts": 1797857101
+  },
+  "IMG_41ao8aqYaRL": {
+    "price": 81.9,
+    "ts": 1797857101
+  },
+  "TITLE_molfix baby diaper open size": {
+    "price": 81.9,
+    "ts": 1797857101
+  },
+  "ASIN_B0FTMHYKZ7": {
+    "price": 39.99,
+    "ts": 1797869566
+  },
+  "PROD_B0FTMHYKZ7": {
+    "price": 39.99,
+    "ts": 1797869566
+  },
+  "IMG_413O9O2I9RL": {
+    "price": 39.99,
+    "ts": 1797869566
+  },
+  "TITLE_كادبوري لوح شوكولاتة بالبندق": {
+    "price": 39.99,
+    "ts": 1797869566
+  }
+}

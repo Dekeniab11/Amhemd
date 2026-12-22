@@ -512,7 +512,7 @@ def scan_main():
     stats = {"nav_failures": 0, "blocked": False, "areas": {}}
     sent_here = set()
     send_stats = {"alerts": 0, "prio": 0, "fails": [], "sent": []}
-    round_id = (os.environ.get("RADAR_JOB_ID") or "").strip() or str(int(START_TS))
+    round_id = (os.environ.get("GITHUB_RUN_ID") or "").strip() or str(int(START_TS))
     can_send = bool(TELEGRAM_TOKEN and CHAT_ID)
     if not can_send:
         print("send-as-found: no token or chat ids, this group will not send")
@@ -862,7 +862,7 @@ def report_main():
         # Which run wrote these numbers. The report job prints a round's stats
         # only when they carry its own run id, so a round that never reached this
         # line cannot leave the previous round's numbers looking like its own.
-        "run_id": (os.environ.get("RADAR_JOB_ID") or "").strip(),
+        "run_id": (os.environ.get("GITHUB_RUN_ID") or "").strip(),
         "scanned": scanned,
         "deals_30plus": len(deals),
         "alerts_sent": alerts,
