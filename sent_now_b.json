@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1942,
-    "sent": 1,
-    "max_disc": 54,
+    "items": 1991,
+    "sent": 0,
+    "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51094076070",
-    "stats_written_at": 1797954402,
+    "run_id": "51091079803",
+    "stats_written_at": 1797952668,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0G1YPVLD8": {
     "price": 44.06,
@@ -429,20 +428,36 @@
     "price": 20.7,
     "ts": 1797948687
   },
+  "ASIN_B09QJ7PTJG": {
+    "price": 28.08,
+    "ts": 1797954336
+  },
+  "PROD_B09QJ7PTJG": {
+    "price": 28.08,
+    "ts": 1797954336
+  },
+  "IMG_21uDktqZTTL": {
+    "price": 28.08,
+    "ts": 1797954336
+  },
+  "TITLE_agp 13277 قلم جيل من ام جى ب": {
+    "price": 28.08,
+    "ts": 1797954336
+  },
   "ASIN_B083PGNGWB": {
     "price": 54.99,
-    "ts": 1797954349
+    "ts": 1797954417
   },
   "PROD_B083PGNGWB": {
     "price": 54.99,
-    "ts": 1797954349
+    "ts": 1797954417
   },
   "IMG_416I6VFEoQL": {
     "price": 54.99,
-    "ts": 1797954349
+    "ts": 1797954417
   },
-  "TITLE_cadbury chocolate bar": {
+  "TITLE_شوكولاتة كادبوري بالحليب محش": {
     "price": 54.99,
-    "ts": 1797954349
+    "ts": 1797954417
   }
 }
