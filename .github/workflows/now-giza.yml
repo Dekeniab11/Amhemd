@@ -63,7 +63,8 @@ jobs:
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          git add -A addr3 data sent_now_a.json sent_now_b.json sent_now_c.json
+          set +e
+          git add -A .
           if git diff --cached --quiet; then echo "no state change"; exit 0; fi
           git commit -q -m "state: giza ${{ matrix.group }} ${{ github.run_id }}"
           for i in 1 2 3 4 5; do
