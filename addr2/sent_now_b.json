@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1936,
+    "items": 1937,
     "sent": 1,
     "max_disc": 54,
     "session_healthy": true,
-    "run_id": "51096379579",
-    "stats_written_at": 1797954244,
+    "run_id": "51103188982",
+    "stats_written_at": 1797955874,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -539,5 +539,21 @@
   "TITLE_cadbury chocolate bar": {
     "price": 54.99,
     "ts": 1797954191
+  },
+  "ASIN_B0FY2TYKZT": {
+    "price": 89.07,
+    "ts": 1797955360
+  },
+  "PROD_B0FY2TYKZT": {
+    "price": 89.07,
+    "ts": 1797955360
+  },
+  "IMG_41n2qUmogcL": {
+    "price": 89.07,
+    "ts": 1797955360
+  },
+  "TITLE_fresh farm chicken grilled m": {
+    "price": 89.07,
+    "ts": 1797955360
   }
 }

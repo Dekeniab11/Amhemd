@@ -1,21 +1,21 @@
 {
- "ts": 1797954244,
+ "ts": 1797955874,
  "receipts": [
   {
-   "ts": 1797954191,
+   "ts": 1797955359,
    "status": 200,
    "chat": "496",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Cadbury Chocolate Bar\n💰 54.99 جنيه بدل 100\n🏷 القسم: بحث ناو: Oreo\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B083PGNGWB",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Fresh Farm  Chicken Grilled Meal\n💰 89.07 جنيه بدل 145.05\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FY2TYKZT",
    "photo": true,
-   "message_id": 4387
+   "message_id": 4409
   },
   {
-   "ts": 1797954191,
+   "ts": 1797955360,
    "status": 200,
    "chat": "027",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Cadbury Chocolate Bar\n💰 54.99 جنيه بدل 100\n🏷 القسم: بحث ناو: Oreo\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B083PGNGWB",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Fresh Farm  Chicken Grilled Meal\n💰 89.07 جنيه بدل 145.05\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FY2TYKZT",
    "photo": true,
-   "message_id": 28826
+   "message_id": 28851
   }
  ]
 }
