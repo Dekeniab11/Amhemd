@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2156,
-    "sent": 2,
-    "max_disc": 56,
+    "items": 2427,
+    "sent": 0,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51136113739",
-    "stats_written_at": 1797965392,
+    "run_id": "51134471361",
+    "stats_written_at": 1797964699,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -1255,34 +1255,18 @@
   },
   "ASIN_B0G3TRX9KQ": {
     "price": 29.75,
-    "ts": 1797965120
+    "ts": 1797965819
   },
   "PROD_B0G3TRX9KQ": {
     "price": 29.75,
-    "ts": 1797965120
+    "ts": 1797965819
   },
   "IMG_21DRey7j9oL": {
     "price": 29.75,
-    "ts": 1797965120
+    "ts": 1797965819
   },
-  "TITLE_فريش بيك ميكس محشو 350 جرام": {
+  "TITLE_fresh pick mix stuffed": {
     "price": 29.75,
-    "ts": 1797965120
-  },
-  "ASIN_B0FPFRV3WQ": {
-    "price": 52.63,
-    "ts": 1797965253
-  },
-  "PROD_B0FPFRV3WQ": {
-    "price": 52.63,
-    "ts": 1797965253
-  },
-  "IMG_41vPr+ojnmL": {
-    "price": 52.63,
-    "ts": 1797965253
-  },
-  "TITLE_ehrmann high protein pistach": {
-    "price": 52.63,
-    "ts": 1797965253
+    "ts": 1797965819
   }
 }
