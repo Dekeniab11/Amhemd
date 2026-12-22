@@ -41,7 +41,13 @@ def check(label, token, chat_id):
         print("  getChatMember failed: code=%s description=%s"
               % (member.get("error_code"), member.get("description")))
         return
-    print("  bot membership status=%s" % (member.get("result") or {}).get("status"))
+    info = member.get("result") or {}
+    print("  bot membership status=%s" % info.get("status"))
+    rights = {k: info.get(k) for k in
+              ("can_send_messages", "can_post_messages", "can_edit_messages",
+               "can_delete_messages", "is_anonymous")
+              if k in info}
+    print("  rights=%s" % rights)
 
 
 if __name__ == "__main__":
