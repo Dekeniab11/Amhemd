@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2212,
-    "sent": 1,
+    "items": 2207,
+    "sent": 2,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "51071353409",
-    "stats_written_at": 1797947320,
+    "run_id": "51077669154",
+    "stats_written_at": 1797949176,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -734,15 +734,15 @@
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797946930
+    "ts": 1797948783
   },
   "PROD_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797946930
+    "ts": 1797948783
   },
   "IMG_21cKQeRB24L": {
     "price": 28.2,
-    "ts": 1797946930
+    "ts": 1797948783
   },
   "TITLE_norica garlic powder": {
     "price": 28.2,
@@ -830,7 +830,7 @@
   },
   "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
     "price": 28.2,
-    "ts": 1797946930
+    "ts": 1797948783
   },
   "TITLE_ليمون اجروفيت 250 جرام، مصر": {
     "price": 13.5,
@@ -947,5 +947,21 @@
   "TITLE_بلسم تريسمي بوتانيكس لترطيب ": {
     "price": 186.99,
     "ts": 1797934401
+  },
+  "ASIN_B09SLDJS9H": {
+    "price": 697.24,
+    "ts": 1797948878
+  },
+  "PROD_B09SLDJS9H": {
+    "price": 697.24,
+    "ts": 1797948878
+  },
+  "IMG_31cLsrXTYmL": {
+    "price": 697.24,
+    "ts": 1797948878
+  },
+  "TITLE_لاروش بوزيه أنثيليوس يو في م": {
+    "price": 697.24,
+    "ts": 1797948878
   }
 }
