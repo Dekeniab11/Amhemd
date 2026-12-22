@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2186,
-    "sent": 1,
+    "items": 2232,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51107824235",
-    "stats_written_at": 1797957330,
+    "run_id": "51103188982",
+    "stats_written_at": 1797955964,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0FWCVN1R9": {
     "price": 59.75,
@@ -783,114 +782,102 @@
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797956912
+    "ts": 1797957560
   },
   "PROD_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797956912
+    "ts": 1797957560
   },
   "IMG_21cKQeRB24L": {
     "price": 28.2,
-    "ts": 1797956912
+    "ts": 1797957560
   },
   "TITLE_norica garlic powder": {
     "price": 28.2,
-    "ts": 1797956912
-  },
-  "ASIN_B08WJMVXXG": {
-    "price": 132.19,
-    "ts": 1797954880
-  },
-  "PROD_B08WJMVXXG": {
-    "price": 132.19,
-    "ts": 1797954880
-  },
-  "IMG_41Hp4+bnTLL": {
-    "price": 132.19,
-    "ts": 1797954880
-  },
-  "TITLE_magic moments natural carame": {
-    "price": 132.19,
-    "ts": 1797954880
-  },
-  "ASIN_B0DYZYRQRW": {
-    "price": 52.48,
-    "ts": 1797954967
-  },
-  "PROD_B0DYZYRQRW": {
-    "price": 52.48,
-    "ts": 1797954967
-  },
-  "IMG_210lIaPkCkL": {
-    "price": 52.48,
-    "ts": 1797954967
-  },
-  "TITLE_bobana whitening milk mask f": {
-    "price": 52.48,
-    "ts": 1797954967
+    "ts": 1797955535
   },
   "ASIN_B08WJKTV74": {
     "price": 109.02,
-    "ts": 1797956100
+    "ts": 1797953995
   },
   "PROD_B08WJKTV74": {
     "price": 109.02,
-    "ts": 1797956100
+    "ts": 1797953995
   },
   "IMG_41MtvC2qxRL": {
     "price": 109.02,
-    "ts": 1797956100
+    "ts": 1797953995
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 109.02,
-    "ts": 1797956100
+    "ts": 1797953995
   },
   "ASIN_B08WJMNDNB": {
     "price": 212.86,
-    "ts": 1797956101
+    "ts": 1797953996
   },
   "PROD_B08WJMNDNB": {
     "price": 212.86,
-    "ts": 1797956101
+    "ts": 1797953996
   },
   "IMG_41-I+GcnzNL": {
     "price": 212.86,
-    "ts": 1797956101
+    "ts": 1797953996
   },
   "TITLE_hero baby follow on formula ": {
     "price": 212.86,
-    "ts": 1797956101
+    "ts": 1797953996
   },
   "ASIN_B08WJJNGWH": {
     "price": 92.57,
-    "ts": 1797956103
+    "ts": 1797953998
   },
   "PROD_B08WJJNGWH": {
     "price": 92.57,
-    "ts": 1797956103
+    "ts": 1797953998
   },
   "IMG_31crP8RQYrL": {
     "price": 92.57,
-    "ts": 1797956103
+    "ts": 1797953998
   },
   "TITLE_johnson s baby bath sleep ti": {
     "price": 92.57,
-    "ts": 1797956103
+    "ts": 1797953998
   },
   "ASIN_B09MKDQKCN": {
     "price": 329.78,
-    "ts": 1797956105
+    "ts": 1797953999
   },
   "PROD_B09MKDQKCN": {
     "price": 329.78,
-    "ts": 1797956105
+    "ts": 1797953999
   },
   "IMG_41pZsQMeA1L": {
     "price": 329.78,
-    "ts": 1797956105
+    "ts": 1797953999
   },
   "TITLE_hero baby nutrasense 2 milk ": {
     "price": 329.78,
-    "ts": 1797956105
+    "ts": 1797953999
+  },
+  "ASIN_B0G1ZFXCXR": {
+    "price": 52.5,
+    "ts": 1797955519
+  },
+  "PROD_B0G1ZFXCXR": {
+    "price": 52.5,
+    "ts": 1797955519
+  },
+  "IMG_41isfoVxOGL": {
+    "price": 52.5,
+    "ts": 1797955519
+  },
+  "TITLE_mafa mixed capsicum 1 kg": {
+    "price": 52.5,
+    "ts": 1797955519
+  },
+  "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
+    "price": 28.2,
+    "ts": 1797957560
   }
 }
