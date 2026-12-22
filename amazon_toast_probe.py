@@ -94,7 +94,11 @@ def main():
             print("PROBE: url = %s" % page.url[:120])
             print("PROBE: title = %r" % (page.title() or "")[:120])
             body = page.inner_text("body") or ""
-            print("PROBE: body_chars = %d | body_start = %r" % (len(body), " ".join(body.split())[:200]))
+            flat = " ".join(body.split())
+            print("PROBE: body_chars = %d" % len(flat))
+            print("PROBE: BODY >>> %s" % flat[:1200])
+            print("PROBE: egp_prices = %d | percent_signs = %d"
+                  % (flat.count("EGP"), flat.count("%")))
             diag = page.evaluate(
                 "() => ({a: document.querySelectorAll('a').length,"
                 " dp: document.querySelectorAll(\"a[href*='/dp/']\").length,"
