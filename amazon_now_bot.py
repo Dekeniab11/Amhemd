@@ -241,33 +241,22 @@ def get_saved_price(sent_deals, key):
     return None
 
 
-def in_24h_cooldown(sent_deals, asin, keys):
-    """True when this ASIN already went out in the last 24 h in ANY area.
+def claim_24h_cooldown(asin):
+    """True when this ASIN may go out now (and the window is now claimed).
 
-    The stamp lives in the shared private store (tg_subs), not in the per-area
-    sent files, so the three area runs see each other's sends.
+    For the ASINs in COOLDOWN_24H_ASINS the stamp lives in the shared private
+    store (tg_subs), not in the per-area sent files, so the three area runs see
+    each other: one atomic claim per 24 h across the whole bot. A claim that
+    cannot be made is a no-send for that ASIN only.
     """
     if not asin or asin.strip().upper() not in COOLDOWN_24H_ASINS:
-        return False
-    key = "asin:" + asin.strip().upper()
+        return True
     try:
         import tg_subs
-        last = tg_subs.cooldown_last("now", key, COOLDOWN_24H_HOURS)
+        return tg_subs.cooldown_claim("now", "asin:" + asin.strip().upper(), COOLDOWN_24H_HOURS)
     except Exception as e:
         print(f"   ⚠️ cooldown store unreachable ({type(e).__name__}); holding {asin} this round")
-        return True
-    return last and (time.time() - last) < COOLDOWN_24H_HOURS * 3600
-
-
-def mark_24h_cooldown(asin):
-    """Record a successful send of a cooldown ASIN in the shared store."""
-    if not asin or asin.strip().upper() not in COOLDOWN_24H_ASINS:
-        return
-    try:
-        import tg_subs
-        tg_subs.cooldown_mark("now", "asin:" + asin.strip().upper())
-    except Exception as e:
-        print(f"   ⚠️ could not record cooldown for {asin} ({type(e).__name__})")
+        return False
 
 
 def record_deal_keys(sent_deals, keys, price):
@@ -1189,7 +1178,7 @@ def main():
                             else:
                                 final_link = f"https://www.amazon.eg/s?k={urllib.parse.quote_plus(title_str)}"
 
-                            if in_24h_cooldown(sent_deals, asin, candidate_keys):
+                            if not claim_24h_cooldown(asin):
                                 cached_skip_cnt += 1
                                 continue
 
@@ -1226,7 +1215,6 @@ def main():
 
                             if send_telegram_deal(caption, img_url=img_url, buttons=buttons):
                                 record_deal_keys(sent_deals, candidate_keys, curr_p)
-                                mark_24h_cooldown(asin)
                                 sent_now_cnt += 1
                                 time.sleep(0.4)
                         else:
