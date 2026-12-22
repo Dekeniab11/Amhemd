@@ -1,0 +1,21 @@
+name: mint-guest-jar
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+env:
+  SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
+  SUBS_REPO: Dekeniab11/radar-subscribers
+  JAR_PATH: jars/alexandria.json
+jobs:
+  mint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: playwright install --with-deps chromium
+      - run: python mint_guest_jar.py
