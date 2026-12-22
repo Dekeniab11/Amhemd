@@ -1,14 +1,14 @@
 {
   "__LAST_STATS__": {
     "group": "c",
-    "cats_done": 16,
-    "cats_total": 16,
-    "items": 2554,
-    "sent": 0,
+    "cats_done": 17,
+    "cats_total": 17,
+    "items": 2559,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51089482001",
-    "stats_written_at": 1797952450,
+    "run_id": "51096379579",
+    "stats_written_at": 1797954263,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -1203,5 +1203,37 @@
   "TITLE_almarai plain 5 fat greek yo": {
     "price": 21,
     "ts": 1797869614
+  },
+  "ASIN_B0F8JGNHST": {
+    "price": 172.5,
+    "ts": 1797954075
+  },
+  "PROD_B0F8JGNHST": {
+    "price": 172.5,
+    "ts": 1797954075
+  },
+  "IMG_41gu4xPGS7L": {
+    "price": 172.5,
+    "ts": 1797954075
+  },
+  "TITLE_velveta automatic laundry ge": {
+    "price": 172.5,
+    "ts": 1797954075
+  },
+  "ASIN_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1797954099
+  },
+  "PROD_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1797954099
+  },
+  "IMG_216OADOxwEL": {
+    "price": 25.2,
+    "ts": 1797954099
+  },
+  "TITLE_waterkind electrolyte sparkl": {
+    "price": 25.2,
+    "ts": 1797954099
   }
 }

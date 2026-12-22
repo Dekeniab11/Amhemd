@@ -1,4 +1,37 @@
 {
- "ts": 1797952450,
- "receipts": []
+ "ts": 1797954263,
+ "receipts": [
+  {
+   "ts": 1797954074,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 47% في أمازون ناو\n📦 Velveta Automatic Laundry Gel for White & Coloured Clothes, Oriental Oud Scent, 3 L\n💰 172.5 جنيه بدل 327.9\n🏷 القسم: بحث ناو: تايد (Tide AR)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0F8JGNHST",
+   "photo": true,
+   "message_id": 4384
+  },
+  {
+   "ts": 1797954075,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 47% في أمازون ناو\n📦 Velveta Automatic Laundry Gel for White & Coloured Clothes, Oriental Oud Scent, 3 L\n💰 172.5 جنيه بدل 327.9\n🏷 القسم: بحث ناو: تايد (Tide AR)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0F8JGNHST",
+   "photo": true,
+   "message_id": 28823
+  },
+  {
+   "ts": 1797954099,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Waterkind Electrolyte Sparkling Drink\n💰 25.2 جنيه بدل 40\n🏷 القسم: قسم ناو (223612209031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FXH2PZ4Q",
+   "photo": true,
+   "message_id": 4385
+  },
+  {
+   "ts": 1797954099,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Waterkind Electrolyte Sparkling Drink\n💰 25.2 جنيه بدل 40\n🏷 القسم: قسم ناو (223612209031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FXH2PZ4Q",
+   "photo": true,
+   "message_id": 28824
+  }
+ ]
 }
