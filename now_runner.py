@@ -106,6 +106,35 @@ _REQUIRE_BUCKET = (os.environ.get("NOW_REQUIRE_BUCKET") or "").strip().upper()
 _RUN_ID = (os.environ.get("GITHUB_RUN_ID") or "").strip()
 
 
+# The address can move while a round is reading: the header is one stored value
+# in a session other runs also write. So the send path re-reads the header at
+# most once a minute and stops the round the moment it stops matching the area
+# this workflow is pinned to. A dropped offer is cheap; a wrong-city offer is not.
+_ALEX_KEYS = ("alexandria", "الإسكندرية", "الاسكندرية", "اسكندرية", "إسكندرية", "alex")
+_AREA_PAGE = {"page": None}
+_DRIFT = {"checked": 0.0, "bad": False}
+
+
+def _mask_area(text):
+    import re as _re
+    safe = _re.sub(r"(?i)mohamed|muhammed|mohammed|kamal|محمد|كمال", "<name>", text or "")
+    return _re.sub(r"\d", "#", safe).replace("\n", " | ")[:60]
+
+
+def _area_still_right(page):
+    txt = _area_header_text(page).lower()
+    if not txt:
+        return True, txt
+    if _REQUIRE_GIZA:
+        return (any(k in txt for k in _GIZA_KEYS)
+                and not any(k in txt for k in _CAIRO_KEYS)), txt
+    if _REQUIRE_BUCKET == "ALEXANDRIA":
+        return any(k in txt for k in _ALEX_KEYS), txt
+    if _REQUIRE_BUCKET == "CAIRO_OR_GIZA":
+        return any(k in txt for k in _GIZA_KEYS + _CAIRO_KEYS), txt
+    return True, txt
+
+
 def _abort_wrong_area(bucket, header_text=""):
     try:
         os.makedirs("addr3", exist_ok=True)
@@ -136,6 +165,7 @@ if _AREA_LABEL_IF_OTHER or _REQUIRE_BUCKET or _REQUIRE_GIZA:
     _orig_check_area = bot.check_area
 
     def _check_area_guarded(page):
+        _AREA_PAGE["page"] = page
         _orig_check_area(page)
         try:
             bucket = ((getattr(bot, "AREA_INFO", {}) or {}).get("bucket") or "")
@@ -155,6 +185,30 @@ if _AREA_LABEL_IF_OTHER or _REQUIRE_BUCKET or _REQUIRE_GIZA:
 
     _check_area_guarded.__name__ = "check_area"
     bot.check_area = _check_area_guarded
+
+    # Mid-round drift guard: before each send, at most once a minute, confirm the
+    # header still names this workflow's area. Once it stops matching, no further
+    # offer leaves the runner for the rest of the round.
+    _orig_send_deal = bot.send_telegram_deal
+
+    def _send_deal_guarded(*args, **kwargs):
+        if _DRIFT["bad"]:
+            return False
+        now = time.time()
+        if now - _DRIFT["checked"] > 60:
+            _DRIFT["checked"] = now
+            page = _AREA_PAGE.get("page")
+            if page is not None:
+                ok, txt = _area_still_right(page)
+                if not ok:
+                    _DRIFT["bad"] = True
+                    print("AREA DRIFT: header changed mid-round (text=%r); sends stopped"
+                          % _mask_area(txt))
+                    return False
+        return _orig_send_deal(*args, **kwargs)
+
+    _send_deal_guarded.__name__ = "send_telegram_deal"
+    bot.send_telegram_deal = _send_deal_guarded
 
 
 def _owners_only(fn):
