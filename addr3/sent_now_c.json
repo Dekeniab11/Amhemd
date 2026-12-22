@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2543,
+    "items": 2506,
     "sent": 1,
-    "max_disc": 69,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51024064702",
-    "stats_written_at": 1797933019,
+    "run_id": "51029935679",
+    "stats_written_at": 1797934792,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -478,15 +478,15 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797885885
+    "ts": 1797934432
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797885885
+    "ts": 1797934432
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797885885
+    "ts": 1797934432
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
@@ -1119,5 +1119,9 @@
   "TITLE_كادبوري لوح شوكولاتة اوريو م": {
     "price": 19.99,
     "ts": 1797930842
+  },
+  "TITLE_فلفل احمر حار من اجروفيت 250": {
+    "price": 17.75,
+    "ts": 1797934432
   }
 }
