@@ -59,6 +59,14 @@ def _post_logging_telegram(url=None, *args, **kwargs):
             ok = False
         if not ok:
             _RECEIPTS["telegram_errors"] += 1
+            # Telegram's own words, minus anything that could carry a secret:
+            # the method, the status and the first 120 characters of its reply.
+            try:
+                detail = str((resp.json() or {}).get("description") or "")[:120]
+            except Exception:
+                detail = ""
+            method = str(url).rsplit("/", 1)[-1]
+            print("TG ERROR %s status=%s desc=%s" % (method, resp.status_code, detail))
         if _CURRENT_OFFER_RESULTS[0] is not None and cid:
             _CURRENT_OFFER_RESULTS[0][cid] = _CURRENT_OFFER_RESULTS[0].get(cid, False) or ok
         if ok and "sendPhoto" in str(url):
