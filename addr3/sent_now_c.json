@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2532,
-    "sent": 0,
-    "max_disc": 68,
+    "items": 2549,
+    "sent": 1,
+    "max_disc": 54,
     "session_healthy": true,
-    "run_id": "51059188944",
-    "stats_written_at": 1797943766,
+    "run_id": "51065149125",
+    "stats_written_at": 1797945620,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -1123,5 +1123,21 @@
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
     "ts": 1797934432
+  },
+  "ASIN_B0G3V8FMSD": {
+    "price": 15,
+    "ts": 1797945255
+  },
+  "PROD_B0G3V8FMSD": {
+    "price": 15,
+    "ts": 1797945255
+  },
+  "IMG_21fY2ln+sSL": {
+    "price": 15,
+    "ts": 1797945255
+  },
+  "TITLE_خس ايسبيرغ من فريش بيك": {
+    "price": 15,
+    "ts": 1797945255
   }
 }
