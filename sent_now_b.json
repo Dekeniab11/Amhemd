@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2040,
+    "items": 1996,
     "sent": 0,
-    "max_disc": 54,
+    "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51076148106",
-    "stats_written_at": 1797948728,
+    "run_id": "51071353409",
+    "stats_written_at": 1797947274,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0G1YPVLD8": {
     "price": 44.06,
@@ -413,20 +412,20 @@
     "price": 14.99,
     "ts": 1797919637
   },
-  "ASIN_B0FX2S9ZWG": {
-    "price": 153.25,
-    "ts": 1797937396
+  "ASIN_B08WJJJCCG": {
+    "price": 20.7,
+    "ts": 1797948687
   },
-  "PROD_B0FX2S9ZWG": {
-    "price": 153.25,
-    "ts": 1797937396
+  "PROD_B08WJJJCCG": {
+    "price": 20.7,
+    "ts": 1797948687
   },
-  "IMG_51HqzBx7NsL": {
-    "price": 153.25,
-    "ts": 1797937396
+  "IMG_31-1feco3QL": {
+    "price": 20.7,
+    "ts": 1797948687
   },
-  "TITLE_temry chicken nuggets": {
-    "price": 153.25,
-    "ts": 1797937396
+  "TITLE_معجون أسنان تبييض الأسنان في": {
+    "price": 20.7,
+    "ts": 1797948687
   }
 }
