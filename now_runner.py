@@ -228,7 +228,7 @@ bot.maybe_send_cookie_alert = _owners_only(bot.maybe_send_cookie_alert)
 # at the send itself so every area (Alexandria, Cairo, Giza) obeys it, and a
 # skipped product is not counted as sent and not written to the state file:
 # delete its ASIN here and a later round can send it again.
-NO_SEND_ASINS = {"B07YP1DG5T", "B0BVBQN7WN", "B08WJNQFVH"}
+NO_SEND_ASINS = {"B07YP1DG5T", "B0BVBQN7WN", "B08WJNQFVH", "B0FKN4XL1R"}
 
 _orig_send_telegram_deal = bot.send_telegram_deal
 
