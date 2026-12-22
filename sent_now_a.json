@@ -1,14 +1,15 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2292,
+    "items": 2307,
     "sent": 1,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "51118437632",
-    "stats_written_at": 1797960110,
+    "run_id": "51111716055",
+    "stats_written_at": 1797958127,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -734,19 +735,19 @@
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797961507
+    "ts": 1797961273
   },
   "PROD_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797961507
+    "ts": 1797961273
   },
   "IMG_21cKQeRB24L": {
     "price": 28.2,
-    "ts": 1797961507
+    "ts": 1797961273
   },
   "TITLE_norica garlic powder": {
     "price": 28.2,
-    "ts": 1797885736
+    "ts": 1797961273
   },
   "ASIN_B0FWC4T3VZ": {
     "price": 12,
@@ -830,7 +831,7 @@
   },
   "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
     "price": 28.2,
-    "ts": 1797961507
+    "ts": 1797959694
   },
   "TITLE_ليمون اجروفيت 250 جرام، مصر": {
     "price": 13.5,
@@ -995,5 +996,21 @@
   "TITLE_بلسم للاطفال من جونسون 300 م": {
     "price": 77.12,
     "ts": 1797954417
+  },
+  "ASIN_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1797961537
+  },
+  "PROD_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1797961537
+  },
+  "IMG_216OADOxwEL": {
+    "price": 25.2,
+    "ts": 1797961537
+  },
+  "TITLE_waterkind electrolyte sparkl": {
+    "price": 25.2,
+    "ts": 1797961537
   }
 }
