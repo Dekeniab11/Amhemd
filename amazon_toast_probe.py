@@ -1,68 +1,30 @@
 #!/usr/bin/env python3
-"""Throwaway: what does the توست search page really show, and what do we read?
-
-Opens the exact brand-search URL the radar uses, with the same jar and the same
-browser fingerprint, scrolls until the page stops growing, then reads every card
-three ways: visible current price, struck-through old price, and the discount
-badge drawn over the image. Prints counts and the top discounts so the bot's own
-number can be compared against the page.
-"""
+"""Throwaway: read the توست page with the bot's OWN extractor, and check whether
+the jar is a signed-in session. Prints every card with its prices, then counts."""
 import json
 import os
-import re
 import sys
 import time
 
 from playwright.sync_api import sync_playwright
 
+from amazon_now_bot import EXTRACT_JS, SCROLL_JS
+
 URL = ("https://www.amazon.eg/tez/browse/search?qcbrand=sAuWWBROaG"
        "&searchKeyword=%D8%AA%D9%88%D8%B3%D8%AA")
+HOME = "https://www.amazon.eg/"
 UA = ("Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36")
 
-READ_JS = r"""
-() => {
-  const cards = [...document.querySelectorAll('a[href*="/dp/"]')]
-    .map(a => a.closest('div,li') || a);
-  const seen = new Set();
-  const out = [];
-  for (const a of document.querySelectorAll('a[href*="/dp/"]')) {
-    const card = a.closest('div,li') || a;
-    if (!card || seen.has(card)) continue;
-    seen.add(card);
-    const text = (card.innerText || '').replace(/\s+/g, ' ').trim();
-    const href = a.getAttribute('href') || '';
-    const m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
-    const asin = m ? m[1].toUpperCase() : '';
-    if (!asin) continue;
-    // old price: a span that carries a line-through, or a sibling of the current price
-    let oldPrice = '';
-    for (const el of card.querySelectorAll('span,div')) {
-      const st = (el.getAttribute('style') || '').toLowerCase();
-      const cls = (el.className || '').toString().toLowerCase();
-      if ((st.includes('line-through') || cls.includes('text-price')) && /EGP|\d/.test(el.innerText || '')) {
-        const t = (el.innerText || '').trim();
-        if (t && t !== text) { oldPrice = t; break; }
-      }
-    }
-    // badge drawn over the image: short text containing a percentage
-    let badge = '';
-    for (const el of card.querySelectorAll('span,div,img[alt]')) {
-      const t = (el.innerText || el.getAttribute('alt') || '').trim();
-      if (t && t.length <= 18 && /%/.test(t)) { badge = t; break; }
-    }
-    out.push({asin, text: text.slice(0, 160), oldPrice, badge});
-  }
-  return out;
-}
-"""
 
-NUM = re.compile(r"(\d[\d,]*\.?\d*)")
-
-
-def money(s):
-    m = NUM.search((s or "").replace(",", ""))
-    return float(m.group(1)) if m else None
+def pct(cur, old):
+    try:
+        c, o = float(cur), float(old)
+        if o > c > 0:
+            return round((o - c) / o * 100)
+    except Exception:
+        pass
+    return 0
 
 
 def main():
@@ -80,64 +42,66 @@ def main():
         ctx.add_cookies(cookies)
         page = ctx.new_page()
         page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
-        page.goto(URL, wait_until="domcontentloaded", timeout=60000)
-        time.sleep(4)
-        last = 0
-        for i in range(12):
-            n = page.evaluate("() => document.querySelectorAll('a[href*=\"/dp/\"]').length")
-            if n == last:
-                break
-            last = n
-            page.mouse.wheel(0, 2400)
-            time.sleep(1.5)
+
+        # 1) is this jar signed in?
         try:
-            print("PROBE: url = %s" % page.url[:120])
-            print("PROBE: title = %r" % (page.title() or "")[:120])
-            body = page.inner_text("body") or ""
-            flat = " ".join(body.split())
-            print("PROBE: body_chars = %d" % len(flat))
-            print("PROBE: BODY >>> %s" % flat[:1200])
-            print("PROBE: egp_prices = %d | percent_signs = %d"
-                  % (flat.count("EGP"), flat.count("%")))
-            diag = page.evaluate(
-                "() => ({a: document.querySelectorAll('a').length,"
-                " dp: document.querySelectorAll(\"a[href*='/dp/']\").length,"
-                " imgs: document.querySelectorAll('img').length,"
-                " qa: document.querySelectorAll('[data-qa]').length,"
-                " tez: document.querySelectorAll('[data-tez]').length,"
-                " html: document.documentElement.innerHTML.length})"
-            )
-            print("PROBE: diag = %s" % json.dumps(diag))
+            page.goto(HOME, wait_until="domcontentloaded", timeout=60000)
+            time.sleep(3)
+            acct = page.evaluate(
+                "() => { const e = document.querySelector('#nav-link-accountList');"
+                " return e ? (e.innerText || '').replace(/\\s+/g, ' ').trim().slice(0, 120) : '(no account block)'; }")
+            flat = " ".join((page.inner_text("body") or "").split())
+            print("PROBE: HOME account block = %r" % acct)
+            print("PROBE: HOME signed_in_hint = %s | sign_in_prompt = %s"
+                  % (("تسجيل الخروج" in flat or "Sign Out" in flat or "خروج" in flat),
+                     ("تسجيل الدخول" in flat or "Sign in" in flat)))
+            print("PROBE: HOME hello_line = %r" % (flat[:160]))
         except Exception as e:
-            print("PROBE: diag failed with %s" % type(e).__name__)
-        rows = page.evaluate(READ_JS) or []
-        print("PROBE: cards on page = %d" % len(rows))
-        with_old = 0
-        with_badge = 0
+            print("PROBE: home check failed %s" % type(e).__name__)
+
+        # 2) the توست page, read with the bot's own extractor
+        page.goto(URL, wait_until="domcontentloaded", timeout=60000)
+        time.sleep(3)
+        items = {}
+        last = 0
+        last_h = 0
+        stagnant = 0
+        for _ in range(30):
+            for it in (page.evaluate(EXTRACT_JS) or []):
+                items[it["prodId"]] = it
+            h = page.evaluate(SCROLL_JS)
+            page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+            time.sleep(1.4)
+            for it in (page.evaluate(EXTRACT_JS) or []):
+                items[it["prodId"]] = it
+            if len(items) == last and h == last_h:
+                stagnant += 1
+            else:
+                stagnant = 0
+            last, last_h = len(items), h
+            if stagnant >= (2 if len(items) < 15 else 5) and items:
+                break
+        print("PROBE: cards read = %d" % len(items))
+        disc_count = 0
         best = 0
-        top = []
-        for r in rows:
-            cur = money(r["text"].split("EGP")[-1]) if "EGP" in r["text"] else None
-            # current price: the first EGP figure after the title block
-            prices = [money(x) for x in re.findall(r"EGP\s*[\d.,]+", r["text"])]
-            prices = [x for x in prices if x]
-            old = money(r["oldPrice"]) if r["oldPrice"] else None
-            badge = money(r["badge"]) if r["badge"] else None
-            disc = None
-            if len(prices) >= 2 and prices[0] and prices[1] and prices[1] > prices[0]:
-                disc = round((prices[1] - prices[0]) / prices[1] * 100)
-                with_old += 1
-            elif badge:
-                disc = int(badge)
-                with_badge += 1
-            if disc:
-                top.append((disc, r["asin"], r["text"][:70]))
-                best = max(best, disc)
-        top.sort(reverse=True)
-        print("PROBE: with two prices = %d | with badge = %d | best discount = %d%%"
-              % (with_old, with_badge, best))
-        for disc, asin, txt in top[:8]:
-            print("PROBE: %3d%%  %s  %s" % (disc, asin, txt))
+        rows = []
+        for it in items.values():
+            cur = it.get("currPrices") or []
+            old = it.get("oldPrices") or []
+            c = cur[0] if cur else None
+            o = old[0] if old else None
+            d = pct(c, o) if (c and o) else 0
+            if d:
+                disc_count += 1
+                best = max(best, d)
+            rows.append((d, it.get("title", "")[:62], c, o))
+        rows.sort(key=lambda r: -r[0])
+        for d, t, c, o in rows:
+            print("PROBE: %3d%% | cur=%-8s old=%-8s | %s" % (d, c, o, t))
+        print("PROBE: SUMMARY cards=%d discounted=%d best=%d%%"
+              % (len(items), disc_count, best))
+        flat = " ".join((page.inner_text("body") or "").split())
+        print("PROBE: page_has_signin_banner = %s" % ("Sign in to see products" in flat))
         browser.close()
     return 0
 
