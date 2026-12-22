@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2524,
-    "sent": 2,
-    "max_disc": 52,
+    "items": 2513,
+    "sent": 3,
+    "max_disc": 58,
     "session_healthy": true,
-    "run_id": "51097991151",
-    "stats_written_at": 1797954609,
+    "run_id": "51104813604",
+    "stats_written_at": 1797956412,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -1171,5 +1171,53 @@
   "TITLE_مشروب فوار الكترولايت اصلي م": {
     "price": 25.2,
     "ts": 1797954456
+  },
+  "ASIN_B0FY2TYKZT": {
+    "price": 89.07,
+    "ts": 1797955894
+  },
+  "PROD_B0FY2TYKZT": {
+    "price": 89.07,
+    "ts": 1797955894
+  },
+  "IMG_41n2qUmogcL": {
+    "price": 89.07,
+    "ts": 1797955894
+  },
+  "TITLE_وجبة دجاج مشوية من فريش فارم": {
+    "price": 89.07,
+    "ts": 1797955894
+  },
+  "ASIN_B0G3VD6K1V": {
+    "price": 24.85,
+    "ts": 1797956042
+  },
+  "PROD_B0G3VD6K1V": {
+    "price": 24.85,
+    "ts": 1797956042
+  },
+  "IMG_31j2o9jkrkL": {
+    "price": 24.85,
+    "ts": 1797956042
+  },
+  "TITLE_سلطة كرنب مقطع مشكلة من فريش": {
+    "price": 24.85,
+    "ts": 1797956042
+  },
+  "ASIN_B0G1ZFXCXR": {
+    "price": 52.5,
+    "ts": 1797956044
+  },
+  "PROD_B0G1ZFXCXR": {
+    "price": 52.5,
+    "ts": 1797956044
+  },
+  "IMG_41isfoVxOGL": {
+    "price": 52.5,
+    "ts": 1797956044
+  },
+  "TITLE_مافا فليفلة مشكلة 1 كجم": {
+    "price": 52.5,
+    "ts": 1797956044
   }
 }
