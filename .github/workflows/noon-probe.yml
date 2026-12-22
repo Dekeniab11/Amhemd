@@ -1,0 +1,19 @@
+name: noon-probe
+# Throwaway: does GitHub's runner IP pass noon's Cloudflare with a full Chromium?
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install playwright
+      - run: playwright install --with-deps chromium
+      - name: Probe noon
+        run: python noon_probe.py
