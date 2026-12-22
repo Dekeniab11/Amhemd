@@ -35,8 +35,21 @@ jobs:
       SCAN_GROUP: ${{ matrix.group }}
       NOW_OWNER_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
       PYTHONPATH: ${{ github.workspace }}
+      # Alexandria only, for now: one persistent browser profile per scan group.
+      # Separate dirs and separate cache keys so the three groups of a round can
+      # never write over each other's profile or share one live session at once.
+      NOW_PROFILE_DIR: /home/runner/now-profile-alex-${{ matrix.group }}
     steps:
       - uses: actions/checkout@v4
+      - name: Restore the browser profile (Alexandria, group ${{ matrix.group }})
+        # The newest saved profile for this group; the run id in the key makes a
+        # fresh entry every round, so the save at the end of the job always lands.
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/now-profile-alex-${{ matrix.group }}
+          key: nowprofile-alex-${{ matrix.group }}-${{ github.run_id }}
+          restore-keys: |
+            nowprofile-alex-${{ matrix.group }}-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -98,6 +111,20 @@ jobs:
         run: python set_area.py --area "$NOW_SET_AREA"
       - name: Radar scan (group ${{ matrix.group }})
         run: python now_runner.py
+      - name: Prune the browser profile before it is cached
+        # A Chromium profile carries hundreds of MB of HTTP cache we never want
+        # to restore. Keep the session databases, drop the caches.
+        if: ${{ always() }}
+        run: |
+          P="$NOW_PROFILE_DIR"
+          [ -d "$P" ] || exit 0
+          echo "profile before: $(du -sh "$P" | cut -f1)"
+          rm -rf "$P"/Default/Cache "$P"/Default/Code\ Cache "$P"/Default/GPUCache \
+                 "$P"/Default/Service\ Worker "$P"/Default/DawnGraphiteCache \
+                 "$P"/Default/DawnWebGPUCache "$P"/GrShaderCache "$P"/ShaderCache \
+                 "$P"/GraphiteDawnCache 2>/dev/null || true
+          find "$P" -name '*.log' -delete 2>/dev/null || true
+          echo "profile after: $(du -sh "$P" | cut -f1)"
       - name: Save state
         if: ${{ always() }}
         run: |
