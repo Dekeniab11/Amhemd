@@ -88,6 +88,52 @@ def click_js(page, selector):
         return False
 
 
+def try_mobile_city(page, cfg):
+    """The guest bottom sheet: choose the governorate from #GLUXMobilePrimaryCityList.
+
+    A signed-out session gets a mobile sheet with no address form at all: a sign-in
+    prompt, "use my current location", and a city link that opens a plain list of
+    governorates. Both older routes (panel input, panel endpoint) are dead there, so
+    this is the route that works for a visitor jar.
+    """
+    try:
+        link = page.query_selector("#GLUXMobileCityLink")
+        if not (link and link.is_visible()):
+            for opener in ("#glow-ingress-block", "#nav-global-location-popover-link"):
+                try:
+                    el = page.query_selector(opener)
+                    if el and el.is_visible():
+                        el.click(timeout=5000)
+                        time.sleep(2.5)
+                        break
+                except Exception:
+                    continue
+            link = page.query_selector("#GLUXMobileCityLink")
+        if not (link and link.is_visible()):
+            return False
+        link.click(timeout=5000)
+        time.sleep(2.5)
+        box = page.query_selector("#GLUXMobilePrimaryCityList")
+        if not box:
+            return False
+        for hint in cfg["hints"]:
+            for el in box.query_selector_all("*"):
+                try:
+                    t = (el.inner_text() or "").strip()
+                except Exception:
+                    continue
+                if t and len(t) < 30 and hint.lower() in t.lower():
+                    el.click(timeout=5000)
+                    time.sleep(2.5)
+                    print("AREA SET: mobile city list -> clicked %r" % t[:40])
+                    return True
+        print("AREA SET: mobile city list opened but no entry matched")
+        return False
+    except Exception as e:
+        print("AREA SET: mobile city route failed with %s" % type(e).__name__)
+        return False
+
+
 def try_panel(page, context, cfg):
     """Route 1: open the panel and drive it. Returns the page it ended on."""
     opened = ""
@@ -267,7 +313,9 @@ def main():
                 except Exception:
                     continue
 
-            target, moved = try_panel(page, context, cfg)
+            target, moved = None, try_mobile_city(page, cfg)
+            if not moved:
+                target, moved = try_panel(page, context, cfg)
             if not moved:
                 moved = try_endpoint(target, cfg)
 
