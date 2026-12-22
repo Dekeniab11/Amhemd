@@ -1,21 +1,4 @@
 {
- "ts": 1797974034,
- "receipts": [
-  {
-   "ts": 1797973681,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Mafa Golden Oniona\n💰 30.75 جنيه بدل 49\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZL42K8",
-   "photo": true,
-   "message_id": 4542
-  },
-  {
-   "ts": 1797973682,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Mafa Golden Oniona\n💰 30.75 جنيه بدل 49\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZL42K8",
-   "photo": true,
-   "message_id": 29021
-  }
- ]
+ "ts": 1797975816,
+ "receipts": []
 }
