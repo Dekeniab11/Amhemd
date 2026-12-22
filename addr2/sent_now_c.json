@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2559,
+    "items": 2582,
     "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51096379579",
-    "stats_written_at": 1797954263,
+    "run_id": "51103188982",
+    "stats_written_at": 1797956058,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -1235,5 +1235,37 @@
   "TITLE_waterkind electrolyte sparkl": {
     "price": 25.2,
     "ts": 1797954099
+  },
+  "ASIN_B0FY2TYKZT": {
+    "price": 89.07,
+    "ts": 1797955505
+  },
+  "PROD_B0FY2TYKZT": {
+    "price": 89.07,
+    "ts": 1797955505
+  },
+  "IMG_41n2qUmogcL": {
+    "price": 89.07,
+    "ts": 1797955505
+  },
+  "TITLE_fresh farm chicken grilled m": {
+    "price": 89.07,
+    "ts": 1797955505
+  },
+  "ASIN_B0G1ZFXCXR": {
+    "price": 52.5,
+    "ts": 1797955667
+  },
+  "PROD_B0G1ZFXCXR": {
+    "price": 52.5,
+    "ts": 1797955667
+  },
+  "IMG_41isfoVxOGL": {
+    "price": 52.5,
+    "ts": 1797955667
+  },
+  "TITLE_mafa mixed capsicum 1 kg": {
+    "price": 52.5,
+    "ts": 1797955667
   }
 }
