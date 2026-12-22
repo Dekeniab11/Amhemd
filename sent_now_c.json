@@ -1204,5 +1204,21 @@
   "TITLE_mafa mixed capsicum 1 kg": {
     "price": 52.5,
     "ts": 1797955938
+  },
+  "ASIN_B0HLFJGQM6": {
+    "price": 47.5,
+    "ts": 1797958285
+  },
+  "PROD_B0HLFJGQM6": {
+    "price": 47.5,
+    "ts": 1797958285
+  },
+  "IMG_31qWRSgwS7L": {
+    "price": 47.5,
+    "ts": 1797958285
+  },
+  "TITLE_yareen local bananas": {
+    "price": 47.5,
+    "ts": 1797958285
   }
 }
