@@ -17,3 +17,17 @@ jobs:
       - run: pip install -r requirements.txt
       - run: playwright install --with-deps chromium
       - run: python amazon_toast_probe.py
+        continue-on-error: true
+        env:
+          PROBE_LABEL: ALEX
+          AMAZON_COOKIES: ${{ secrets.AMAZON_COOKIES }}
+      - run: python amazon_toast_probe.py
+        continue-on-error: true
+        env:
+          PROBE_LABEL: CAIRO
+          AMAZON_COOKIES: ${{ secrets.AMAZON_COOKIES_CAIRO }}
+      - run: python amazon_toast_probe.py
+        continue-on-error: true
+        env:
+          PROBE_LABEL: GIZA
+          AMAZON_COOKIES: ${{ secrets.AMAZON_COOKIES_GIZA }}
