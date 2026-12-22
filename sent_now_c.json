@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 0,
+    "items": 2460,
     "sent": 0,
-    "max_disc": 0,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51151697916",
-    "stats_written_at": 1797968518,
+    "run_id": "51153732073",
+    "stats_written_at": 1797969851,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -1284,6 +1284,5 @@
   "TITLE_ehrmann high protein pistach": {
     "price": 52.63,
     "ts": 1797966847
-  },
-  "__COOKIE_ALERT_TS__": 1797967251
+  }
 }
