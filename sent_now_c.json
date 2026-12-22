@@ -1051,5 +1051,21 @@
   "TITLE_other fresh keeping bags foo": {
     "price": 20.85,
     "ts": 1797919455
+  },
+  "ASIN_B0G1ZGGVNW": {
+    "price": 82.5,
+    "ts": 1797919537
+  },
+  "PROD_B0G1ZGGVNW": {
+    "price": 82.5,
+    "ts": 1797919537
+  },
+  "IMG_31euPQrgKcL": {
+    "price": 82.5,
+    "ts": 1797919537
+  },
+  "TITLE_pico black seed honey": {
+    "price": 82.5,
+    "ts": 1797919537
   }
 }
