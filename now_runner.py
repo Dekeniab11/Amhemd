@@ -69,6 +69,8 @@ _AREA_LABEL_IF_OTHER = (os.environ.get("NOW_AREA_LABEL_IF_OTHER") or "").strip()
 # and must not name Cairo, and only then is the area relabelled.
 _REQUIRE_GIZA = (os.environ.get("NOW_AREA_REQUIRE_GIZA") or "").strip()
 _AREA_LABEL_IF_GIZA = (os.environ.get("NOW_AREA_LABEL_IF_GIZA") or "").strip()
+# A plain expected-area label, for a workflow that pins one area (Alexandria).
+_AREA_LABEL = (os.environ.get("NOW_AREA_LABEL") or "").strip()
 
 _GIZA_KEYS = (
     "giza", "الجيزة", "جيزة", "الدقي", "dokki", "المهندسين", "mohandessin",
@@ -113,7 +115,7 @@ def _abort_wrong_area(bucket, header_text=""):
         print("could not write the area marker:", e)
     token = (os.environ.get("NOW_TELEGRAM_TOKEN") or "").strip()
     owners = (os.environ.get("NOW_OWNER_CHAT_ID") or bot.CHAT_ID or "").strip()
-    want = _AREA_LABEL_IF_OTHER or _AREA_LABEL_IF_GIZA or "الجيزة"
+    want = _AREA_LABEL_IF_OTHER or _AREA_LABEL_IF_GIZA or _AREA_LABEL or "الجيزة"
     text = ("⚠️ Amazon Now (%s):\n"
             "• الكوكيز محفوظة على عنوان مختلف (%s).\n"
             "• الجولة لم تُشغّل، فلم تُرسل عروض مدينة أخرى باسم %s.\n"
