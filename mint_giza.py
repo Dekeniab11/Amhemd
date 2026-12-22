@@ -119,10 +119,28 @@ def main():
                     continue
             time.sleep(2)
             page.goto("https://www.amazon.eg/?language=ar_AE", wait_until="domcontentloaded", timeout=45000)
-            time.sleep(2)
-            after = header(page)
+            after = ""
+            for _ in range(12):
+                time.sleep(1.5)
+                after = header(page)
+                if after:
+                    break
+            if not after:
+                # The header can be empty while the page is still painting, so
+                # fall back to the location cookie the site itself keeps.
+                try:
+                    lc = [c for c in ctx.cookies() if c.get("name") == "lc-acbeg"]
+                    print("MINT: lc cookie present = %s" % ("yes" if lc else "no"))
+                except Exception:
+                    pass
+                try:
+                    body = page.evaluate("() => (document.body.innerText || '').slice(0, 160)")
+                    print("MINT: page text = %r" % mask(body))
+                except Exception:
+                    pass
             print("MINT: header after = %r" % mask(after))
-            if not any(h in after.lower() for h in HINTS):
+            ok_header = any(h in after.lower() for h in HINTS)
+            if not ok_header:
                 print("MINT: header is not Giza, not saving")
                 return 4
             jar = ctx.cookies()
