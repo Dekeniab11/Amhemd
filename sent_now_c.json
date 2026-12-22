@@ -1269,5 +1269,20 @@
     "price": 52.63,
     "ts": 1797974605
   },
-  "__COOKIE_ALERT_TS__": 1797974754
+  "ASIN_B0HLFJGQM6": {
+    "price": 47.5,
+    "ts": 1797976806
+  },
+  "PROD_B0HLFJGQM6": {
+    "price": 47.5,
+    "ts": 1797976806
+  },
+  "IMG_31qWRSgwS7L": {
+    "price": 47.5,
+    "ts": 1797976806
+  },
+  "TITLE_yareen local bananas": {
+    "price": 47.5,
+    "ts": 1797976806
+  }
 }
