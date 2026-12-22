@@ -64,6 +64,10 @@ DONE_SELECTORS = [
     "button:has-text('Done')",
     "button:has-text('تم')",
     "button:has-text('تسليم')",
+    "input[type='submit']",
+    "[data-csa-c-content-id*='glow'] button",
+    "button:has-text('احفظ')",
+    "button:has-text('تحديث')",
 ]
 
 
@@ -130,7 +134,19 @@ def main():
             before = header_text(page)
             print("AREA SET: header before = %r" % mask(before))
 
-            opened = click_first(page, TRIGGER_SELECTORS)
+            opened = ""
+            try:
+                opened = page.evaluate(
+                    "() => { const qs = ['#nav-global-location-popover-link',"
+                    "'#glow-ingress-block','#glow-ingress-line2','[id*=glow-ingress]',"
+                    "'[data-csa-c-content-id*=location]'];"
+                    " for (const q of qs) { const e = document.querySelector(q);"
+                    " if (e) { e.click(); return q; } } return ''; }"
+                ) or ""
+            except Exception:
+                opened = ""
+            if not opened:
+                opened = click_first(page, TRIGGER_SELECTORS)
             print("AREA SET: picker trigger = %s" % (opened or "not found"))
             if not opened:
                 print("AREA SET: could not open the address picker")
@@ -169,6 +185,19 @@ def main():
                     continue
             print("AREA SET: search box = %s" % (typed or "not found"))
             if not typed:
+                try:
+                    boxes = page.evaluate(
+                        "() => [...document.querySelectorAll('input,textarea')]"
+                        ".filter(e => e.offsetParent !== null)"
+                        ".slice(0, 10)"
+                        ".map(e => [e.tagName, e.id || '', e.type || '',"
+                        " (e.placeholder || '').slice(0, 30), e.name || ''])"
+                    ) or []
+                    for row in boxes:
+                        print("AREA SET: input = %s" % mask(" | ".join([str(x) for x in row])))
+                except Exception as e:
+                    print("AREA SET: input dump failed with %s" % type(e).__name__)
+            if not typed:
                 print("AREA SET: no address search box appeared")
                 return 3
             time.sleep(3.0)
@@ -177,8 +206,9 @@ def main():
             for hint in cfg["hints"]:
                 try:
                     cand = page.locator(
-                        "li:has-text('%s'), [role='option']:has-text('%s'), a:has-text('%s')"
-                        % (hint, hint, hint)
+                        "li:has-text('%s'), [role='option']:has-text('%s'), a:has-text('%s'),"
+                        " div[role='button']:has-text('%s'), button:has-text('%s')"
+                        % (hint, hint, hint, hint, hint)
                     ).first
                     if cand.count() and cand.is_visible():
                         picked = hint
