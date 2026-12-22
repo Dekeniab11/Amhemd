@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2215,
-    "sent": 5,
+    "items": 2232,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51096379579",
-    "stats_written_at": 1797954152,
+    "run_id": "51103188982",
+    "stats_written_at": 1797955964,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -782,19 +782,19 @@
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797953738
+    "ts": 1797955535
   },
   "PROD_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797953738
+    "ts": 1797955535
   },
   "IMG_21cKQeRB24L": {
     "price": 28.2,
-    "ts": 1797953738
+    "ts": 1797955535
   },
   "TITLE_norica garlic powder": {
     "price": 28.2,
-    "ts": 1797953738
+    "ts": 1797955535
   },
   "ASIN_B08WJKTV74": {
     "price": 109.02,
@@ -859,5 +859,21 @@
   "TITLE_hero baby nutrasense 2 milk ": {
     "price": 329.78,
     "ts": 1797953999
+  },
+  "ASIN_B0G1ZFXCXR": {
+    "price": 52.5,
+    "ts": 1797955519
+  },
+  "PROD_B0G1ZFXCXR": {
+    "price": 52.5,
+    "ts": 1797955519
+  },
+  "IMG_41isfoVxOGL": {
+    "price": 52.5,
+    "ts": 1797955519
+  },
+  "TITLE_mafa mixed capsicum 1 kg": {
+    "price": 52.5,
+    "ts": 1797955519
   }
 }

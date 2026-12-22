@@ -1,85 +1,37 @@
 {
- "ts": 1797954152,
+ "ts": 1797955964,
  "receipts": [
   {
-   "ts": 1797953738,
+   "ts": 1797955518,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 MAFA Mixed Capsicum 1 Kg\n💰 52.5 جنيه بدل 82.5\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZFXCXR",
+   "photo": true,
+   "message_id": 4411
+  },
+  {
+   "ts": 1797955519,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 MAFA Mixed Capsicum 1 Kg\n💰 52.5 جنيه بدل 82.5\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZFXCXR",
+   "photo": true,
+   "message_id": 28854
+  },
+  {
+   "ts": 1797955535,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Norica Garlic Powder\n💰 28.2 جنيه بدل 70\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN4XL1R",
-   "photo": true,
-   "message_id": 4378
+   "photo": false,
+   "message_id": 4412
   },
   {
-   "ts": 1797953738,
+   "ts": 1797955535,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Norica Garlic Powder\n💰 28.2 جنيه بدل 70\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN4XL1R",
    "photo": true,
-   "message_id": 28817
-  },
-  {
-   "ts": 1797953995,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Cerelac 3 Fruits with Milk\n💰 109.02 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
-   "photo": true,
-   "message_id": 4379
-  },
-  {
-   "ts": 1797953995,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Cerelac 3 Fruits with Milk\n💰 109.02 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
-   "photo": true,
-   "message_id": 28818
-  },
-  {
-   "ts": 1797953996,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Hero Baby Follow-on Formula Milk Stage2-400g\n💰 212.86 جنيه بدل 349.75\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJMNDNB",
-   "photo": true,
-   "message_id": 4380
-  },
-  {
-   "ts": 1797953996,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Hero Baby Follow-on Formula Milk Stage2-400g\n💰 212.86 جنيه بدل 349.75\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJMNDNB",
-   "photo": true,
-   "message_id": 28819
-  },
-  {
-   "ts": 1797953998,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 JOHNSON’S Baby Bath, Sleep Time, 300ml | Gentle Formula with Lavender and Chamomile to Help Calm and Relax Your Baby, Soothing Nighttime Bath for a Peaceful Sleep\n💰 92.57 جنيه بدل 146\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJJNGWH",
-   "photo": true,
-   "message_id": 4381
-  },
-  {
-   "ts": 1797953998,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 JOHNSON’S Baby Bath, Sleep Time, 300ml | Gentle Formula with Lavender and Chamomile to Help Calm and Relax Your Baby, Soothing Nighttime Bath for a Peaceful Sleep\n💰 92.57 جنيه بدل 146\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJJNGWH",
-   "photo": true,
-   "message_id": 28820
-  },
-  {
-   "ts": 1797953999,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Hero baby Nutrasense 2 milk- 400g\n💰 329.78 جنيه بدل 542\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B09MKDQKCN",
-   "photo": true,
-   "message_id": 4382
-  },
-  {
-   "ts": 1797953999,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Hero baby Nutrasense 2 milk- 400g\n💰 329.78 جنيه بدل 542\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B09MKDQKCN",
-   "photo": true,
-   "message_id": 28821
+   "message_id": 28855
   }
  ]
 }
