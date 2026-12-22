@@ -4,11 +4,11 @@
     "cats_done": 17,
     "cats_total": 17,
     "items": 2427,
-    "sent": 0,
+    "sent": 1,
     "max_disc": 56,
     "session_healthy": true,
-    "run_id": "51163761927",
-    "stats_written_at": 1797972633,
+    "run_id": "51170016924",
+    "stats_written_at": 1797974404,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -1235,5 +1235,21 @@
   "TITLE_agp 13277 قلم جيل من ام جى ب": {
     "price": 28.08,
     "ts": 1797961687
+  },
+  "ASIN_B0G1ZL42K8": {
+    "price": 30.75,
+    "ts": 1797974046
+  },
+  "PROD_B0G1ZL42K8": {
+    "price": 30.75,
+    "ts": 1797974046
+  },
+  "IMG_41lRgFChKgL": {
+    "price": 30.75,
+    "ts": 1797974046
+  },
+  "TITLE_مافا كيس بصل ذهبي، 1 كجم": {
+    "price": 30.75,
+    "ts": 1797974046
   }
 }
