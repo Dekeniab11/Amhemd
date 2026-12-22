@@ -1,14 +1,15 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2244,
+    "items": 2250,
     "sent": 1,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "51151076491",
-    "stats_written_at": 1797968947,
+    "run_id": "51144598194",
+    "stats_written_at": 1797967409,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -734,19 +735,19 @@
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797970314
+    "ts": 1797970636
   },
   "PROD_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797970314
+    "ts": 1797970636
   },
   "IMG_21cKQeRB24L": {
     "price": 28.2,
-    "ts": 1797970314
+    "ts": 1797970636
   },
   "TITLE_norica garlic powder": {
     "price": 28.2,
-    "ts": 1797885736
+    "ts": 1797970636
   },
   "ASIN_B0FWC4T3VZ": {
     "price": 12,
@@ -830,7 +831,7 @@
   },
   "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
     "price": 28.2,
-    "ts": 1797970314
+    "ts": 1797968531
   },
   "TITLE_ليمون اجروفيت 250 جرام، مصر": {
     "price": 13.5,
@@ -1011,5 +1012,21 @@
   "TITLE_مشروب فوار الكترولايت اصلي م": {
     "price": 25.2,
     "ts": 1797961757
+  },
+  "ASIN_B0G1ZFXCXR": {
+    "price": 52.5,
+    "ts": 1797969337
+  },
+  "PROD_B0G1ZFXCXR": {
+    "price": 52.5,
+    "ts": 1797969337
+  },
+  "IMG_41isfoVxOGL": {
+    "price": 52.5,
+    "ts": 1797969337
+  },
+  "TITLE_mafa mixed capsicum 1 kg": {
+    "price": 52.5,
+    "ts": 1797969337
   }
 }
