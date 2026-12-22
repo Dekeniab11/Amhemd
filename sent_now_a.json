@@ -1028,5 +1028,21 @@
   "TITLE_mafa mixed capsicum 1 kg": {
     "price": 52.5,
     "ts": 1797969337
+  },
+  "ASIN_B08WJKTV74": {
+    "price": 64,
+    "ts": 1797970973
+  },
+  "PROD_B08WJKTV74": {
+    "price": 64,
+    "ts": 1797970973
+  },
+  "IMG_41MtvC2qxRL": {
+    "price": 64,
+    "ts": 1797970973
+  },
+  "TITLE_cerelac 3 fruits with milk": {
+    "price": 64,
+    "ts": 1797970973
   }
 }
