@@ -136,29 +136,21 @@ def _area_still_right(page):
 
 
 def _abort_wrong_area(bucket, header_text=""):
+    """A round on the wrong city does not run. It says so once, in one line, and
+    exits green: the owner reads the Actions page, and a wall of red runs for
+    something the guard handled is noise, not information."""
     try:
         os.makedirs("addr3", exist_ok=True)
         with open(os.path.join("addr3", "abort_area.txt"), "w", encoding="utf-8") as fh:
             fh.write("%s %s %s\n" % (_RUN_ID, getattr(bot, "SCAN_GROUP", ""), bucket))
     except Exception as e:
         print("could not write the area marker:", e)
-    # A wrong-city abort is an internal event: it goes to the run log, which the
-    # owner's assistant reads, and never to his chats. He should not wake up to a
-    # stream of warnings for something the guard handled on its own.
     want = _AREA_LABEL_IF_OTHER or _AREA_LABEL_IF_GIZA or _AREA_LABEL or "الجيزة"
-    print("AREA ABORT: expected %s, session reads %s" % (want, bucket))
-    print("ABORT: delivery area is %r, expected %r - round not run" % (bucket, _REQUIRE_BUCKET))
-    if header_text:
-        import re as _re
-        safe = _re.sub(r"(?i)mohamed|muhammed|mohammed|kamal|محمد|كمال", "<name>", header_text)
-        safe = _re.sub(r"\d", "#", safe).replace("\n", " | ")[:60]
-        print("ABORT: header_len=%d giza=%r cairo=%r text=%r"
-              % (len(header_text),
-                 any(k in header_text for k in _GIZA_KEYS),
-                 any(k in header_text for k in _CAIRO_KEYS),
-                 safe))
+    safe = _mask_area(header_text)
+    print("AREA SKIP: %s | session reads %s | header=%r | round skipped, nothing sent"
+          % (want, bucket, safe))
     sys.stdout.flush()
-    os._exit(3)
+    os._exit(0)
 
 
 if _AREA_LABEL_IF_OTHER or _REQUIRE_BUCKET or _REQUIRE_GIZA:
