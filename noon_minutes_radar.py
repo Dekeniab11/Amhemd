@@ -118,6 +118,7 @@ def set_cookie_consent(page):
 
 def choose_location(page, area):
     cfg = AREAS[area]
+    print("NOON_PAGE_URL", page.url, "NOON_PAGE_TITLE", page.title(), "NOON_PAGE_BODY", (page.inner_text("body") or "")[:200].replace("\n", " "), flush=True)
     # Open Noon’s normal delivery-location picker, never sign in or use GPS.
     header = page.get_by_role("button", name=re.compile(r"Cairo|Nasr|New Cairo|Shorouk|Giza|October", re.I))
     if not header.count():
