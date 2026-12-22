@@ -1,37 +1,4 @@
 {
- "ts": 1797886120,
- "receipts": [
-  {
-   "ts": 1797885736,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Norica Garlic Powder\n💰 28.2 جنيه بدل 70\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FKN4XL1R",
-   "photo": true,
-   "message_id": 4168
-  },
-  {
-   "ts": 1797885736,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Norica Garlic Powder\n💰 28.2 جنيه بدل 70\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FKN4XL1R",
-   "photo": true,
-   "message_id": 28491
-  },
-  {
-   "ts": 1797885911,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
-   "photo": true,
-   "message_id": 4174
-  },
-  {
-   "ts": 1797885912,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
-   "photo": true,
-   "message_id": 28497
-  }
- ]
+ "ts": 1797918357,
+ "receipts": []
 }
