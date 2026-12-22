@@ -317,7 +317,7 @@ if _AREA_LABEL_IF_OTHER or _REQUIRE_BUCKET or _REQUIRE_GIZA:
             if alex_hit and not other_hit:
                 bot.AREA_INFO = {"bucket": _AREA_LABEL_IF_OTHER or "\u0627\u0644\u0625\u0633\u0643\u0646\u062f\u0631\u064a\u0629"}
                 print("AREA LABEL: %s -> %s (Alexandria district in the header)" % (bucket, bot.AREA_INFO["bucket"]))
-                bucket = bot.AREA_INFO["bucket"]
+                bucket = "ALEXANDRIA"
         if _REQUIRE_BUCKET and bucket != _REQUIRE_BUCKET:
             _abort_wrong_area(bucket, _area_header_text(page))
         if _REQUIRE_GIZA:
