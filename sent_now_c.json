@@ -1067,5 +1067,21 @@
   "TITLE_pico black seed honey": {
     "price": 82.5,
     "ts": 1797919537
+  },
+  "ASIN_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1797919994
+  },
+  "PROD_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1797919994
+  },
+  "IMG_31crP8RQYrL": {
+    "price": 92.57,
+    "ts": 1797919994
+  },
+  "TITLE_johnson s baby bath sleep ti": {
+    "price": 92.57,
+    "ts": 1797919994
   }
 }
