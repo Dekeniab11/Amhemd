@@ -57,6 +57,9 @@ def main():
         time.sleep(3)
         env = dict(os.environ)
         env["NOW_CDP_URL"] = f"http://127.0.0.1:{port}"
+        # set_area only parses a jar for a standalone run; attached over CDP the
+        # session lives in the browser, so hand it an empty list to parse.
+        env["AMAZON_COOKIES"] = env.get("AMAZON_COOKIES") or "[]"
         import subprocess
         rc = subprocess.call([sys.executable, "set_area.py", "--area", area], env=env)
         print(f"MINT: set_area for {area} finished with {rc}")
