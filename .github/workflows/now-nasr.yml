@@ -39,6 +39,10 @@ env:
   MIN_DISCOUNT_PERCENT: "35"
   REPEAT_HIGH_DISCOUNT_MIN: "60"
   MAX_RUN_SECONDS: "1140"
+  # Shared private store (SUBS_REPO) also holds the bot-wide 24 h cooldown for
+  # ASINs that must not repeat across areas, not just the chat targets.
+  SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
+  SUBS_REPO: Dekeniab11/radar-subscribers
   # The bot's own detector knows Giza only as part of its CAIRO_OR_GIZA bucket,
   # so a Cairo session and a Giza session read the same bucket. now_runner.py
   # reads the header text itself: it must name Giza and must not name Cairo,
