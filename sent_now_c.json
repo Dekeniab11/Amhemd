@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2543,
+    "items": 2508,
     "sent": 0,
-    "max_disc": 52,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51091079803",
-    "stats_written_at": 1797952844,
+    "run_id": "51094061235",
+    "stats_written_at": 1797953660,
     "stats_source": "bot",
-    "area": "الجيزة"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -1140,36 +1141,20 @@
     "price": 15,
     "ts": 1797945255
   },
-  "ASIN_B0F8JGNHST": {
-    "price": 172.5,
-    "ts": 1797954431
-  },
-  "PROD_B0F8JGNHST": {
-    "price": 172.5,
-    "ts": 1797954431
-  },
-  "IMG_41gu4xPGS7L": {
-    "price": 172.5,
-    "ts": 1797954431
-  },
-  "TITLE_مسحوق غسيل من فيلفيتا، جل بر": {
-    "price": 172.5,
-    "ts": 1797954431
-  },
   "ASIN_B0FXH2PZ4Q": {
     "price": 25.2,
-    "ts": 1797954456
+    "ts": 1797955265
   },
   "PROD_B0FXH2PZ4Q": {
     "price": 25.2,
-    "ts": 1797954456
+    "ts": 1797955265
   },
   "IMG_216OADOxwEL": {
     "price": 25.2,
-    "ts": 1797954456
+    "ts": 1797955265
   },
-  "TITLE_مشروب فوار الكترولايت اصلي م": {
+  "TITLE_waterkind electrolyte sparkl": {
     "price": 25.2,
-    "ts": 1797954456
+    "ts": 1797955265
   }
 }
