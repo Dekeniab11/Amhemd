@@ -90,6 +90,22 @@ def main():
             last = n
             page.mouse.wheel(0, 2400)
             time.sleep(1.5)
+        try:
+            print("PROBE: url = %s" % page.url[:120])
+            print("PROBE: title = %r" % (page.title() or "")[:120])
+            body = page.inner_text("body") or ""
+            print("PROBE: body_chars = %d | body_start = %r" % (len(body), " ".join(body.split())[:200]))
+            diag = page.evaluate(
+                "() => ({a: document.querySelectorAll('a').length,"
+                " dp: document.querySelectorAll(\"a[href*='/dp/']\").length,"
+                " imgs: document.querySelectorAll('img').length,"
+                " qa: document.querySelectorAll('[data-qa]').length,"
+                " tez: document.querySelectorAll('[data-tez]').length,"
+                " html: document.documentElement.innerHTML.length})"
+            )
+            print("PROBE: diag = %s" % json.dumps(diag))
+        except Exception as e:
+            print("PROBE: diag failed with %s" % type(e).__name__)
         rows = page.evaluate(READ_JS) or []
         print("PROBE: cards on page = %d" % len(rows))
         with_old = 0
