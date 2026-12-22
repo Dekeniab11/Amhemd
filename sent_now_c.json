@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2524,
-    "sent": 1,
-    "max_disc": 69,
+    "items": 2560,
+    "sent": 0,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51009287047",
-    "stats_written_at": 1797928570,
+    "run_id": "51005761339",
+    "stats_written_at": 1797927223,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -543,19 +542,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797922051
+    "ts": 1797921438
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797922051
+    "ts": 1797921438
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797922051
+    "ts": 1797921438
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797922051
+    "ts": 1797921438
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
@@ -967,19 +966,19 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1797928201
+    "ts": 1797928649
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1797928201
+    "ts": 1797928649
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1797928201
+    "ts": 1797928649
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
-    "ts": 1797928201
+    "ts": 1797928649
   },
   "ASIN_B0G648P62J": {
     "price": 38,
