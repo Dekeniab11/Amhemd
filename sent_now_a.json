@@ -960,5 +960,53 @@
   "TITLE_قناع حليب للتبييض مع المنثول": {
     "price": 49.32,
     "ts": 1797965123
+  },
+  "ASIN_B0FPFRV3WQ": {
+    "price": 52.63,
+    "ts": 1797965192
+  },
+  "PROD_B0FPFRV3WQ": {
+    "price": 52.63,
+    "ts": 1797965192
+  },
+  "IMG_41vPr+ojnmL": {
+    "price": 52.63,
+    "ts": 1797965192
+  },
+  "TITLE_ehrmann high protein pistach": {
+    "price": 52.63,
+    "ts": 1797965192
+  },
+  "ASIN_B07PDTP1TP": {
+    "price": 29.98,
+    "ts": 1797965241
+  },
+  "PROD_B07PDTP1TP": {
+    "price": 29.98,
+    "ts": 1797965241
+  },
+  "IMG_31Di-czT7tL": {
+    "price": 29.98,
+    "ts": 1797965241
+  },
+  "TITLE_توست بالردة 500 جرام": {
+    "price": 29.98,
+    "ts": 1797965241
+  },
+  "ASIN_B0G1ZFLCB9": {
+    "price": 23.98,
+    "ts": 1797965243
+  },
+  "PROD_B0G1ZFLCB9": {
+    "price": 23.98,
+    "ts": 1797965243
+  },
+  "IMG_41ZR20ZGK9L": {
+    "price": 23.98,
+    "ts": 1797965243
+  },
+  "TITLE_توست بني مربع من برنش، 425 ج": {
+    "price": 23.98,
+    "ts": 1797965243
   }
 }
