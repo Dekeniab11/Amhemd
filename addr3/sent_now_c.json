@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2500,
-    "sent": 0,
-    "max_disc": 58,
+    "items": 2433,
+    "sent": 1,
+    "max_disc": 56,
     "session_healthy": true,
-    "run_id": "51118437632",
-    "stats_written_at": 1797960269,
+    "run_id": "51125117206",
+    "stats_written_at": 1797961821,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -1219,5 +1219,21 @@
   "TITLE_مافا فليفلة مشكلة 1 كجم": {
     "price": 52.5,
     "ts": 1797956044
+  },
+  "ASIN_B09QJ7PTJG": {
+    "price": 28.08,
+    "ts": 1797961687
+  },
+  "PROD_B09QJ7PTJG": {
+    "price": 28.08,
+    "ts": 1797961687
+  },
+  "IMG_21uDktqZTTL": {
+    "price": 28.08,
+    "ts": 1797961687
+  },
+  "TITLE_agp 13277 قلم جيل من ام جى ب": {
+    "price": 28.08,
+    "ts": 1797961687
   }
 }
