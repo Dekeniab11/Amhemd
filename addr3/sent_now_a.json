@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2214,
+    "items": 2190,
     "sent": 1,
-    "max_disc": 68,
+    "max_disc": 60,
     "session_healthy": true,
-    "run_id": "51059188944",
-    "stats_written_at": 1797943716,
+    "run_id": "51065149125",
+    "stats_written_at": 1797945522,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -734,15 +734,15 @@
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797943327
+    "ts": 1797945134
   },
   "PROD_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797943327
+    "ts": 1797945134
   },
   "IMG_21cKQeRB24L": {
     "price": 28.2,
-    "ts": 1797943327
+    "ts": 1797945134
   },
   "TITLE_norica garlic powder": {
     "price": 28.2,
@@ -830,7 +830,7 @@
   },
   "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
     "price": 28.2,
-    "ts": 1797943327
+    "ts": 1797945134
   },
   "TITLE_ليمون اجروفيت 250 جرام، مصر": {
     "price": 13.5,
