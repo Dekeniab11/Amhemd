@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1912,
+    "items": 1936,
     "sent": 0,
-    "max_disc": 57,
+    "max_disc": 54,
     "session_healthy": true,
-    "run_id": "51118437632",
-    "stats_written_at": 1797959849,
+    "run_id": "51116826903",
+    "stats_written_at": 1797959509,
     "stats_source": "bot",
-    "area": "الجيزة"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0G1YPVLD8": {
     "price": 44.06,
@@ -157,20 +158,20 @@
     "ts": 1797530336
   },
   "ASIN_B08WJKTV74": {
-    "price": 109.02,
-    "ts": 1797530423
+    "price": 64,
+    "ts": 1797961483
   },
   "PROD_B08WJKTV74": {
-    "price": 109.02,
-    "ts": 1797530423
+    "price": 64,
+    "ts": 1797961483
   },
   "IMG_41MtvC2qxRL": {
-    "price": 109.02,
-    "ts": 1797530423
+    "price": 64,
+    "ts": 1797961483
   },
   "TITLE_cerelac 3 fruits with milk": {
-    "price": 109.02,
-    "ts": 1797530423
+    "price": 64,
+    "ts": 1797961483
   },
   "ASIN_B08WJN74WN": {
     "price": 47.25,
@@ -462,50 +463,66 @@
   },
   "ASIN_B0FY2TYKZT": {
     "price": 89.07,
-    "ts": 1797955752
+    "ts": 1797955653
   },
   "PROD_B0FY2TYKZT": {
     "price": 89.07,
-    "ts": 1797955752
+    "ts": 1797955653
   },
   "IMG_41n2qUmogcL": {
     "price": 89.07,
-    "ts": 1797955752
+    "ts": 1797955653
   },
-  "TITLE_وجبة دجاج مشوية من فريش فارم": {
+  "TITLE_fresh farm chicken grilled m": {
     "price": 89.07,
-    "ts": 1797955752
+    "ts": 1797955653
+  },
+  "ASIN_B08WJMNDNB": {
+    "price": 212.86,
+    "ts": 1797961485
+  },
+  "PROD_B08WJMNDNB": {
+    "price": 212.86,
+    "ts": 1797961485
+  },
+  "IMG_41-I+GcnzNL": {
+    "price": 212.86,
+    "ts": 1797961485
+  },
+  "TITLE_hero baby follow on formula ": {
+    "price": 212.86,
+    "ts": 1797961485
+  },
+  "ASIN_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1797961486
+  },
+  "PROD_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1797961486
+  },
+  "IMG_31crP8RQYrL": {
+    "price": 92.57,
+    "ts": 1797961486
+  },
+  "TITLE_johnson s baby bath sleep ti": {
+    "price": 92.57,
+    "ts": 1797961486
   },
   "ASIN_B09MKDQKCN": {
     "price": 329.78,
-    "ts": 1797961525
+    "ts": 1797961488
   },
   "PROD_B09MKDQKCN": {
     "price": 329.78,
-    "ts": 1797961525
+    "ts": 1797961488
   },
   "IMG_41pZsQMeA1L": {
     "price": 329.78,
-    "ts": 1797961525
+    "ts": 1797961488
   },
-  "TITLE_هيرو بيبي نيوتراسينس 2 400 ج": {
+  "TITLE_hero baby nutrasense 2 milk ": {
     "price": 329.78,
-    "ts": 1797961525
-  },
-  "ASIN_B07T2CBVZD": {
-    "price": 77.12,
-    "ts": 1797961526
-  },
-  "PROD_B07T2CBVZD": {
-    "price": 77.12,
-    "ts": 1797961526
-  },
-  "IMG_413ChOhn9AL": {
-    "price": 77.12,
-    "ts": 1797961526
-  },
-  "TITLE_بلسم للاطفال من جونسون 300 م": {
-    "price": 77.12,
-    "ts": 1797961526
+    "ts": 1797961488
   }
 }
