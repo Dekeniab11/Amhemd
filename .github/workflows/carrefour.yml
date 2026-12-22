@@ -11,6 +11,9 @@ concurrency:
   cancel-in-progress: false
 
 env:
+  # The channel/claim store moved with the account: same private store layout,
+  # new owner. Nothing else about the store changes.
+  SUBS_REPO: Dekeniab11/radar-subscribers
   MIN_DISCOUNT_PERCENT: "30"
   REPEAT_HIGH_DISCOUNT_MIN: "60"
   HEADED: "1"
