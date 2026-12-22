@@ -219,7 +219,9 @@ def main():
     cfg = AREAS[args.area]
 
     raw = (os.environ.get("AMAZON_COOKIES") or "").strip()
-    if not raw:
+    # Attached to a shared browser over CDP there is no jar to need: the session
+    # is already in that browser. Only a standalone run needs the cookies.
+    if not raw and not (os.environ.get("NOW_CDP_URL") or "").strip():
         print("AREA SET: no AMAZON_COOKIES")
         return 2
     try:
