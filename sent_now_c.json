@@ -1,15 +1,14 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
-    "cats_done": 16,
-    "cats_total": 16,
-    "items": 2543,
-    "sent": 0,
+    "cats_done": 17,
+    "cats_total": 17,
+    "items": 2524,
+    "sent": 2,
     "max_disc": 52,
     "session_healthy": true,
-    "run_id": "51091079803",
-    "stats_written_at": 1797952844,
+    "run_id": "51097991151",
+    "stats_written_at": 1797954609,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -1175,34 +1174,18 @@
   },
   "ASIN_B0FY2TYKZT": {
     "price": 89.07,
-    "ts": 1797955774
+    "ts": 1797955894
   },
   "PROD_B0FY2TYKZT": {
     "price": 89.07,
-    "ts": 1797955774
+    "ts": 1797955894
   },
   "IMG_41n2qUmogcL": {
     "price": 89.07,
-    "ts": 1797955774
+    "ts": 1797955894
   },
-  "TITLE_fresh farm chicken grilled m": {
+  "TITLE_وجبة دجاج مشوية من فريش فارم": {
     "price": 89.07,
-    "ts": 1797955774
-  },
-  "ASIN_B0G1ZFXCXR": {
-    "price": 52.5,
-    "ts": 1797955938
-  },
-  "PROD_B0G1ZFXCXR": {
-    "price": 52.5,
-    "ts": 1797955938
-  },
-  "IMG_41isfoVxOGL": {
-    "price": 52.5,
-    "ts": 1797955938
-  },
-  "TITLE_mafa mixed capsicum 1 kg": {
-    "price": 52.5,
-    "ts": 1797955938
+    "ts": 1797955894
   }
 }
