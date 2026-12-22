@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2011,
-    "sent": 2,
+    "items": 2021,
+    "sent": 1,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51188215376",
-    "stats_written_at": 1797979671,
+    "run_id": "51193863931",
+    "stats_written_at": 1797981499,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -539,5 +539,21 @@
   "TITLE_لونا مرطب الشفاه العناية بال": {
     "price": 32.2,
     "ts": 1797979411
+  },
+  "ASIN_B0FSKXJ1FM": {
+    "price": 89.99,
+    "ts": 1797981123
+  },
+  "PROD_B0FSKXJ1FM": {
+    "price": 89.99,
+    "ts": 1797981123
+  },
+  "IMG_41P2YKy1IHL": {
+    "price": 89.99,
+    "ts": 1797981123
+  },
+  "TITLE_قالب شوكولاتة بالبندق ديري م": {
+    "price": 89.99,
+    "ts": 1797981123
   }
 }
