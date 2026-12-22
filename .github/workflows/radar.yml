@@ -26,30 +26,26 @@ env:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    strategy:
-      fail-fast: false
-      matrix:
-        group: [a, b, c]
+    timeout-minutes: 40
     env:
-      SCAN_GROUP: ${{ matrix.group }}
       NOW_OWNER_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
       PYTHONPATH: ${{ github.workspace }}
-      # Alexandria only, for now: one persistent browser profile per scan group.
-      # Separate dirs and separate cache keys so the three groups of a round can
-      # never write over each other's profile or share one live session at once.
-      NOW_PROFILE_DIR: /home/runner/now-profile-alex-${{ matrix.group }}
+      # One profile, one browser, one session for the whole round. The three scan
+      # groups attach to it over CDP and open their own pages, so the round keeps
+      # its speed without putting three rotating token sets on one account.
+      NOW_PROFILE_DIR: /home/runner/now-profile-alex
+      NOW_CDP_URL: http://127.0.0.1:9222
     steps:
       - uses: actions/checkout@v4
-      - name: Restore the browser profile (Alexandria, group ${{ matrix.group }})
-        # The newest saved profile for this group; the run id in the key makes a
-        # fresh entry every round, so the save at the end of the job always lands.
+      - name: Restore the browser profile (Alexandria)
+        # The newest saved profile; the run id in the key makes a fresh entry every
+        # round, so the save at the end of the job always lands.
         uses: actions/cache@v4
         with:
-          path: /home/runner/now-profile-alex-${{ matrix.group }}
-          key: nowprofile-alex-${{ matrix.group }}-${{ github.run_id }}
+          path: /home/runner/now-profile-alex
+          key: nowprofile-alex-${{ github.run_id }}
           restore-keys: |
-            nowprofile-alex-${{ matrix.group }}-
+            nowprofile-alex-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -89,7 +85,7 @@ jobs:
             fi
           done
           [ "$ok" = 1 ] || exit 1
-      - name: Load latest Telegram settings into this group
+      - name: Load latest Telegram settings into every group
         run: |
           cat > /tmp/sync.py <<'PY'
           import json,os,sys
@@ -103,14 +99,53 @@ jobs:
               else: d.pop(k,None)
           json.dump(d,open(f,"w"),ensure_ascii=False,indent=2)
           PY
-          python /tmp/sync.py sent_now.json
+          for g in a b c; do
+            SCAN_GROUP=$g python /tmp/sync.py sent_now.json || true
+          done
+      - name: Start the shared browser
+        run: |
+          rm -f /tmp/now_groups_done
+          nohup python now_owner.py > /tmp/owner.log 2>&1 &
+          for i in $(seq 1 60); do
+            if (echo > /dev/tcp/127.0.0.1/9222) >/dev/null 2>&1; then
+              echo "shared browser is up on 9222"
+              break
+            fi
+            sleep 2
+          done
+          if ! (echo > /dev/tcp/127.0.0.1/9222) >/dev/null 2>&1; then
+            echo "the shared browser never opened port 9222"
+            cat /tmp/owner.log
+            exit 1
+          fi
       - name: Set the delivery address to Alexandria
         # Not fatal: if the address cannot be set the scan still runs and the
         # guard aborts it, which is the outcome we want to see in the log.
         continue-on-error: true
         run: python set_area.py --area "$NOW_SET_AREA"
-      - name: Radar scan (group ${{ matrix.group }})
-        run: python now_runner.py
+      - name: Radar scan (groups a, b and c in one session)
+        run: |
+          pids=""
+          for g in a b c; do
+            SCAN_GROUP=$g python now_runner.py > "/tmp/group_$g.log" 2>&1 &
+            pids="$pids $!"
+          done
+          rc=0
+          for pid in $pids; do
+            wait "$pid" || rc=1
+          done
+          for g in a b c; do
+            echo "===== group $g ====="
+            cat "/tmp/group_$g.log" || true
+          done
+          exit $rc
+      - name: Stop the shared browser
+        if: ${{ always() }}
+        run: |
+          touch /tmp/now_groups_done
+          sleep 5
+          echo "===== shared browser ====="
+          cat /tmp/owner.log || true
       - name: Prune the browser profile before it is cached
         # A Chromium profile carries hundreds of MB of HTTP cache we never want
         # to restore. Keep the session databases, drop the caches.
@@ -132,9 +167,9 @@ jobs:
           git config user.email "radar-bot@users.noreply.github.com"
           git fetch -q origin main
           if git show origin/main:sent_now.json > /tmp/shared.json 2>/dev/null; then
-            python /tmp/sync.py /tmp/shared.json
+            for g in a b c; do SCAN_GROUP=$g python /tmp/sync.py /tmp/shared.json || true; done
           fi
-          files="sent_now_${SCAN_GROUP}.json"
+          files="sent_now_a.json sent_now_b.json sent_now_c.json"
           pushed=0
           for i in 1 2 3 4 5 6; do
             # Carry this round's state files outside git, then rebuild the attempt
@@ -158,7 +193,7 @@ jobs:
               if [ -f "$f" ]; then git add -f "$f" 2>/dev/null || true; fi
             done
             if ! git diff --cached --quiet; then
-              git commit -qm "state ${SCAN_GROUP}" -- . ':(exclude).github'
+              git commit -qm "state a,b,c" -- . ':(exclude).github'
             fi
             if git push -q origin HEAD:main; then pushed=1; break; fi
             sleep $((RANDOM % 8 + 2))
