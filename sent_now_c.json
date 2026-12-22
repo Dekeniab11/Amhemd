@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
@@ -1251,5 +1252,21 @@
   "TITLE_مافا كيس بصل ذهبي، 1 كجم": {
     "price": 30.75,
     "ts": 1797974046
+  },
+  "ASIN_B0FPFRV3WQ": {
+    "price": 52.63,
+    "ts": 1797974605
+  },
+  "PROD_B0FPFRV3WQ": {
+    "price": 52.63,
+    "ts": 1797974605
+  },
+  "IMG_41vPr+ojnmL": {
+    "price": 52.63,
+    "ts": 1797974605
+  },
+  "TITLE_ehrmann high protein pistach": {
+    "price": 52.63,
+    "ts": 1797974605
   }
 }
