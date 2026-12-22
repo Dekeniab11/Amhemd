@@ -1,53 +1,37 @@
 {
- "ts": 1797973924,
+ "ts": 1797975747,
  "receipts": [
   {
-   "ts": 1797973301,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Mafa Golden Oniona\n💰 30.75 جنيه بدل 49\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZL42K8",
-   "photo": true,
-   "message_id": 4539
-  },
-  {
-   "ts": 1797973302,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Mafa Golden Oniona\n💰 30.75 جنيه بدل 49\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZL42K8",
-   "photo": true,
-   "message_id": 29018
-  },
-  {
-   "ts": 1797973507,
+   "ts": 1797975317,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Norica Garlic Powder\n💰 28.2 جنيه بدل 70\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN4XL1R",
    "photo": true,
-   "message_id": 4541
+   "message_id": 4554
   },
   {
-   "ts": 1797973508,
+   "ts": 1797975318,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Norica Garlic Powder\n💰 28.2 جنيه بدل 70\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN4XL1R",
    "photo": true,
-   "message_id": 29020
+   "message_id": 29037
   },
   {
-   "ts": 1797973852,
+   "ts": 1797975674,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 4546
+   "message_id": 4556
   },
   {
-   "ts": 1797973853,
+   "ts": 1797975674,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 29025
+   "message_id": 29039
   }
  ]
 }
