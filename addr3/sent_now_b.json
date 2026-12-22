@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2010,
-    "sent": 0,
+    "items": 2011,
+    "sent": 2,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51182275030",
-    "stats_written_at": 1797977860,
+    "run_id": "51188215376",
+    "stats_written_at": 1797979671,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -507,5 +507,37 @@
   "TITLE_بلسم للاطفال من جونسون 300 م": {
     "price": 77.12,
     "ts": 1797961526
+  },
+  "ASIN_B08LM9Y1PX": {
+    "price": 79.99,
+    "ts": 1797979307
+  },
+  "PROD_B08LM9Y1PX": {
+    "price": 79.99,
+    "ts": 1797979307
+  },
+  "IMG_51t-EZRoJ8L": {
+    "price": 79.99,
+    "ts": 1797979307
+  },
+  "TITLE_شوكولاتة كادبوري ديري ميلك ب": {
+    "price": 79.99,
+    "ts": 1797979307
+  },
+  "ASIN_B0DG2MB7DR": {
+    "price": 32.2,
+    "ts": 1797979411
+  },
+  "PROD_B0DG2MB7DR": {
+    "price": 32.2,
+    "ts": 1797979411
+  },
+  "IMG_319H1HdR0kL": {
+    "price": 32.2,
+    "ts": 1797979411
+  },
+  "TITLE_لونا مرطب الشفاه العناية بال": {
+    "price": 32.2,
+    "ts": 1797979411
   }
 }
