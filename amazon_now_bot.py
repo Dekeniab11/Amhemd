@@ -500,6 +500,20 @@ def warmup_session(page):
     try:
         page.goto("https://www.amazon.eg/?language=ar_AE", wait_until="domcontentloaded", timeout=30000)
         time.sleep(2.0)
+        # Say out loud which kind of session this jar is. A guest jar gets a
+        # narrower offer set from amazon.eg than a signed-in one, so a discount
+        # the owner sees in his app can be missing here without any parse error.
+        try:
+            txt = " ".join((page.inner_text("body") or "").split())
+            signed_in = ("تسجيل الخروج" in txt) or ("Sign Out" in txt)
+            guest = ("تسجيل الدخول" in txt) or ("Sign in" in txt) or ("Sign in to see products" in txt)
+            state = "signed-in" if signed_in else ("guest" if guest else "unknown")
+            print(f"SESSION STATE: {state}")
+            if state == "guest":
+                print("SESSION NOTE: jar is not signed in - amazon.eg withholds account offers, "
+                      "so discounts visible in a signed-in app may not appear in this round")
+        except Exception:
+            pass
     except Exception:
         pass
 
