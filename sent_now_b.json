@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2045,
-    "sent": 1,
-    "max_disc": 54,
+    "items": 1952,
+    "sent": 0,
+    "max_disc": 55,
     "session_healthy": true,
-    "run_id": "50981587420",
-    "stats_written_at": 1797918152,
+    "run_id": "50893534728",
+    "stats_written_at": 1797886079,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0G1YPVLD8": {
     "price": 44.06,
@@ -397,36 +396,20 @@
     "price": 39.99,
     "ts": 1797869566
   },
-  "ASIN_B0FX2S9ZWG": {
-    "price": 166.75,
-    "ts": 1797877384
-  },
-  "PROD_B0FX2S9ZWG": {
-    "price": 166.75,
-    "ts": 1797877384
-  },
-  "IMG_51HqzBx7NsL": {
-    "price": 166.75,
-    "ts": 1797877384
-  },
-  "TITLE_temry chicken nuggets": {
-    "price": 166.75,
-    "ts": 1797877384
-  },
   "ASIN_B0GFNTZCKZ": {
     "price": 14.99,
-    "ts": 1797917768
+    "ts": 1797919637
   },
   "PROD_B0GFNTZCKZ": {
     "price": 14.99,
-    "ts": 1797917768
+    "ts": 1797919637
   },
   "IMG_41ou-xwKvWL": {
     "price": 14.99,
-    "ts": 1797917768
+    "ts": 1797919637
   },
   "TITLE_cadbury dairy milk bubbly st": {
     "price": 14.99,
-    "ts": 1797917768
+    "ts": 1797919637
   }
 }
