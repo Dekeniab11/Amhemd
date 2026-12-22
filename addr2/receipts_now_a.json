@@ -1,37 +1,37 @@
 {
- "ts": 1797975747,
+ "ts": 1797977539,
  "receipts": [
   {
-   "ts": 1797975317,
+   "ts": 1797977118,
    "status": 200,
    "chat": "496",
-   "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Norica Garlic Powder\n💰 28.2 جنيه بدل 70\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN4XL1R",
+   "caption": "🛒 خصم 56% في أمازون ناو\n📦 El Maleka Elbow Pasta\n💰 17 جنيه بدل 39\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJNHQYV",
    "photo": true,
-   "message_id": 4554
+   "message_id": 4560
   },
   {
-   "ts": 1797975318,
+   "ts": 1797977118,
    "status": 200,
    "chat": "027",
-   "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Norica Garlic Powder\n💰 28.2 جنيه بدل 70\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN4XL1R",
+   "caption": "🛒 خصم 56% في أمازون ناو\n📦 El Maleka Elbow Pasta\n💰 17 جنيه بدل 39\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJNHQYV",
    "photo": true,
-   "message_id": 29037
+   "message_id": 29045
   },
   {
-   "ts": 1797975674,
+   "ts": 1797977468,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 4556
+   "message_id": 4562
   },
   {
-   "ts": 1797975674,
+   "ts": 1797977468,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 29039
+   "message_id": 29048
   }
  ]
 }
