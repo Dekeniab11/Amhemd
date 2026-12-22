@@ -1,14 +1,14 @@
 {
   "__LAST_STATS__": {
     "group": "c",
-    "cats_done": 16,
-    "cats_total": 16,
-    "items": 2543,
-    "sent": 0,
+    "cats_done": 17,
+    "cats_total": 17,
+    "items": 2524,
+    "sent": 2,
     "max_disc": 52,
     "session_healthy": true,
-    "run_id": "51091079803",
-    "stats_written_at": 1797952844,
+    "run_id": "51097991151",
+    "stats_written_at": 1797954609,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -1139,5 +1139,37 @@
   "TITLE_خس ايسبيرغ من فريش بيك": {
     "price": 15,
     "ts": 1797945255
+  },
+  "ASIN_B0F8JGNHST": {
+    "price": 172.5,
+    "ts": 1797954431
+  },
+  "PROD_B0F8JGNHST": {
+    "price": 172.5,
+    "ts": 1797954431
+  },
+  "IMG_41gu4xPGS7L": {
+    "price": 172.5,
+    "ts": 1797954431
+  },
+  "TITLE_مسحوق غسيل من فيلفيتا، جل بر": {
+    "price": 172.5,
+    "ts": 1797954431
+  },
+  "ASIN_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1797954456
+  },
+  "PROD_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1797954456
+  },
+  "IMG_216OADOxwEL": {
+    "price": 25.2,
+    "ts": 1797954456
+  },
+  "TITLE_مشروب فوار الكترولايت اصلي م": {
+    "price": 25.2,
+    "ts": 1797954456
   }
 }
