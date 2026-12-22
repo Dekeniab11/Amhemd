@@ -2,14 +2,14 @@
   "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
-    "cats_done": 17,
+    "cats_done": 3,
     "cats_total": 17,
-    "items": 2446,
+    "items": 862,
     "sent": 1,
-    "max_disc": 68,
-    "session_healthy": true,
-    "run_id": "51179229499",
-    "stats_written_at": 1797977162,
+    "max_disc": 56,
+    "session_healthy": false,
+    "run_id": "51172731883",
+    "stats_written_at": 1797974755,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -1271,18 +1271,18 @@
   },
   "ASIN_B0HLFJGQM6": {
     "price": 47.5,
-    "ts": 1797976806
+    "ts": 1797977739
   },
   "PROD_B0HLFJGQM6": {
     "price": 47.5,
-    "ts": 1797976806
+    "ts": 1797977739
   },
   "IMG_31qWRSgwS7L": {
     "price": 47.5,
-    "ts": 1797976806
+    "ts": 1797977739
   },
   "TITLE_yareen local bananas": {
     "price": 47.5,
-    "ts": 1797976806
+    "ts": 1797977739
   }
 }
