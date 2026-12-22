@@ -2,16 +2,16 @@
   "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
-    "cats_done": 17,
+    "cats_done": 3,
     "cats_total": 17,
-    "items": 2427,
-    "sent": 0,
+    "items": 862,
+    "sent": 1,
     "max_disc": 56,
-    "session_healthy": true,
-    "run_id": "51163761927",
-    "stats_written_at": 1797972633,
+    "session_healthy": false,
+    "run_id": "51172731883",
+    "stats_written_at": 1797974755,
     "stats_source": "bot",
-    "area": "الجيزة"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -1268,5 +1268,6 @@
   "TITLE_ehrmann high protein pistach": {
     "price": 52.63,
     "ts": 1797974605
-  }
+  },
+  "__COOKIE_ALERT_TS__": 1797974754
 }

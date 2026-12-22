@@ -2,14 +2,14 @@
   "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
-    "cats_done": 17,
+    "cats_done": 4,
     "cats_total": 17,
-    "items": 1847,
-    "sent": 1,
-    "max_disc": 62,
-    "session_healthy": true,
-    "run_id": "51168490288",
-    "stats_written_at": 1797973845,
+    "items": 844,
+    "sent": 0,
+    "max_disc": 55,
+    "session_healthy": false,
+    "run_id": "51172731883",
+    "stats_written_at": 1797974742,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -576,5 +576,6 @@
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
     "ts": 1797973736
-  }
+  },
+  "__COOKIE_ALERT_TS__": 1797974741
 }
