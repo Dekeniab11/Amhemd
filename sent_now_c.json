@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2308,
+    "items": 2427,
     "sent": 0,
     "max_disc": 56,
     "session_healthy": true,
-    "run_id": "51168490288",
-    "stats_written_at": 1797973973,
+    "run_id": "51163761927",
+    "stats_written_at": 1797972633,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -1237,68 +1236,20 @@
     "price": 28.08,
     "ts": 1797961687
   },
-  "ASIN_B0HLFJGQM6": {
-    "price": 47.5,
-    "ts": 1797963160
-  },
-  "PROD_B0HLFJGQM6": {
-    "price": 47.5,
-    "ts": 1797963160
-  },
-  "IMG_31qWRSgwS7L": {
-    "price": 47.5,
-    "ts": 1797963160
-  },
-  "TITLE_yareen local bananas": {
-    "price": 47.5,
-    "ts": 1797963160
-  },
-  "ASIN_B0G3TRX9KQ": {
-    "price": 29.75,
-    "ts": 1797965819
-  },
-  "PROD_B0G3TRX9KQ": {
-    "price": 29.75,
-    "ts": 1797965819
-  },
-  "IMG_21DRey7j9oL": {
-    "price": 29.75,
-    "ts": 1797965819
-  },
-  "TITLE_fresh pick mix stuffed": {
-    "price": 29.75,
-    "ts": 1797965819
-  },
-  "ASIN_B0FPFRV3WQ": {
-    "price": 52.63,
-    "ts": 1797966847
-  },
-  "PROD_B0FPFRV3WQ": {
-    "price": 52.63,
-    "ts": 1797966847
-  },
-  "IMG_41vPr+ojnmL": {
-    "price": 52.63,
-    "ts": 1797966847
-  },
-  "TITLE_ehrmann high protein pistach": {
-    "price": 52.63,
-    "ts": 1797966847
-  },
   "ASIN_B0G1ZL42K8": {
     "price": 30.75,
-    "ts": 1797972621
+    "ts": 1797974046
   },
   "PROD_B0G1ZL42K8": {
     "price": 30.75,
-    "ts": 1797972621
+    "ts": 1797974046
   },
   "IMG_41lRgFChKgL": {
     "price": 30.75,
-    "ts": 1797972621
+    "ts": 1797974046
   },
   "TITLE_مافا كيس بصل ذهبي، 1 كجم": {
     "price": 30.75,
-    "ts": 1797972621
+    "ts": 1797974046
   }
 }
