@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
@@ -734,19 +735,19 @@
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797968531
+    "ts": 1797969338
   },
   "PROD_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797968531
+    "ts": 1797969338
   },
   "IMG_21cKQeRB24L": {
     "price": 28.2,
-    "ts": 1797968531
+    "ts": 1797969338
   },
   "TITLE_norica garlic powder": {
     "price": 28.2,
-    "ts": 1797885736
+    "ts": 1797969338
   },
   "ASIN_B0FWC4T3VZ": {
     "price": 12,
@@ -1011,5 +1012,21 @@
   "TITLE_مشروب فوار الكترولايت اصلي م": {
     "price": 25.2,
     "ts": 1797961757
+  },
+  "ASIN_B0G1ZFXCXR": {
+    "price": 52.5,
+    "ts": 1797969337
+  },
+  "PROD_B0G1ZFXCXR": {
+    "price": 52.5,
+    "ts": 1797969337
+  },
+  "IMG_41isfoVxOGL": {
+    "price": 52.5,
+    "ts": 1797969337
+  },
+  "TITLE_mafa mixed capsicum 1 kg": {
+    "price": 52.5,
+    "ts": 1797969337
   }
 }
