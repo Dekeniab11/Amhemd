@@ -1188,5 +1188,21 @@
   "TITLE_fresh farm chicken grilled m": {
     "price": 89.07,
     "ts": 1797955774
+  },
+  "ASIN_B0G1ZFXCXR": {
+    "price": 52.5,
+    "ts": 1797955938
+  },
+  "PROD_B0G1ZFXCXR": {
+    "price": 52.5,
+    "ts": 1797955938
+  },
+  "IMG_41isfoVxOGL": {
+    "price": 52.5,
+    "ts": 1797955938
+  },
+  "TITLE_mafa mixed capsicum 1 kg": {
+    "price": 52.5,
+    "ts": 1797955938
   }
 }
