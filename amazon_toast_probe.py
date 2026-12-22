@@ -32,6 +32,7 @@ def main():
     if not raw:
         print("PROBE: no jar")
         return 2
+    print("PROBE: LABEL = %s" % (os.environ.get("PROBE_LABEL") or "(none)"))
     cookies = json.loads(raw)
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True,
