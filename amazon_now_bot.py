@@ -22,6 +22,11 @@ CACHE_TTL_DAYS = 7
 COOKIE_ALERT_COOLDOWN = 12 * 3600
 
 NO_REPEAT_ASINS = set()
+
+# Per-ASIN cooldown: these ASINs are never re-sent more than once per 24 h,
+# even when they qualify for the >=60% repeat rule.
+COOLDOWN_24H_ASINS = {"B0FWCY234L"}
+COOLDOWN_24H_SECONDS = 86400
 NO_REPEAT_URLS = [
     "https://amzn.eu/d/00XTz7bq",
     "https://amzn.eu/d/04LNu8Np",
@@ -234,6 +239,18 @@ def get_saved_price(sent_deals, key):
     if isinstance(val, (int, float)):
         return val
     return None
+
+
+def in_24h_cooldown(sent_deals, asin, keys):
+    if not asin or asin.strip().upper() not in COOLDOWN_24H_ASINS:
+        return False
+    now = int(time.time())
+    for k in keys:
+        val = sent_deals.get(k)
+        ts = val.get("ts") if isinstance(val, dict) else None
+        if isinstance(ts, (int, float)) and (now - ts) < COOLDOWN_24H_SECONDS:
+            return True
+    return False
 
 
 def record_deal_keys(sent_deals, keys, price):
@@ -1154,6 +1171,10 @@ def main():
                                 final_link = it["href"]
                             else:
                                 final_link = f"https://www.amazon.eg/s?k={urllib.parse.quote_plus(title_str)}"
+
+                            if in_24h_cooldown(sent_deals, asin, candidate_keys):
+                                cached_skip_cnt += 1
+                                continue
 
                             saved_egp = round(old_p - curr_p, 2)
                             if not STRICT_NO_REPEAT and not is_high_repeat and is_significant_drop and prev_ref_p:
