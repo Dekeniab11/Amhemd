@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2086,
-    "sent": 4,
-    "max_disc": 62,
+    "items": 2242,
+    "sent": 1,
+    "max_disc": 60,
     "session_healthy": true,
-    "run_id": "51161390292",
-    "stats_written_at": 1797972083,
+    "run_id": "51157383002",
+    "stats_written_at": 1797970716,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0FWCVN1R9": {
     "price": 59.75,
@@ -735,19 +734,19 @@
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797970636
+    "ts": 1797972225
   },
   "PROD_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797970636
+    "ts": 1797972225
   },
   "IMG_21cKQeRB24L": {
     "price": 28.2,
-    "ts": 1797970636
+    "ts": 1797972225
   },
   "TITLE_norica garlic powder": {
     "price": 28.2,
-    "ts": 1797970636
+    "ts": 1797885736
   },
   "ASIN_B0FWC4T3VZ": {
     "price": 12,
@@ -831,7 +830,7 @@
   },
   "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
     "price": 28.2,
-    "ts": 1797968531
+    "ts": 1797972225
   },
   "TITLE_ليمون اجروفيت 250 جرام، مصر": {
     "price": 13.5,
@@ -1012,89 +1011,5 @@
   "TITLE_مشروب فوار الكترولايت اصلي م": {
     "price": 25.2,
     "ts": 1797961757
-  },
-  "ASIN_B0G1ZFXCXR": {
-    "price": 52.5,
-    "ts": 1797969337
-  },
-  "PROD_B0G1ZFXCXR": {
-    "price": 52.5,
-    "ts": 1797969337
-  },
-  "IMG_41isfoVxOGL": {
-    "price": 52.5,
-    "ts": 1797969337
-  },
-  "TITLE_mafa mixed capsicum 1 kg": {
-    "price": 52.5,
-    "ts": 1797969337
-  },
-  "ASIN_B08WJKTV74": {
-    "price": 64,
-    "ts": 1797972036
-  },
-  "PROD_B08WJKTV74": {
-    "price": 64,
-    "ts": 1797972036
-  },
-  "IMG_41MtvC2qxRL": {
-    "price": 64,
-    "ts": 1797972036
-  },
-  "TITLE_cerelac 3 fruits with milk": {
-    "price": 64,
-    "ts": 1797970973
-  },
-  "ASIN_B0114C2NRK": {
-    "price": 54.21,
-    "ts": 1797971818
-  },
-  "PROD_B0114C2NRK": {
-    "price": 54.21,
-    "ts": 1797971818
-  },
-  "IMG_41xgYlJGZFL": {
-    "price": 54.21,
-    "ts": 1797971818
-  },
-  "TITLE_مقشر للبشرة بالقهوة من بوبان": {
-    "price": 54.21,
-    "ts": 1797971818
-  },
-  "ASIN_B0114E0CJ4": {
-    "price": 49.32,
-    "ts": 1797971819
-  },
-  "PROD_B0114E0CJ4": {
-    "price": 49.32,
-    "ts": 1797971819
-  },
-  "IMG_31bwfI91BXL": {
-    "price": 49.32,
-    "ts": 1797971819
-  },
-  "TITLE_قناع حليب للتبييض مع المنثول": {
-    "price": 49.32,
-    "ts": 1797971819
-  },
-  "ASIN_B0FPFRV3WQ": {
-    "price": 52.63,
-    "ts": 1797971888
-  },
-  "PROD_B0FPFRV3WQ": {
-    "price": 52.63,
-    "ts": 1797971888
-  },
-  "IMG_41vPr+ojnmL": {
-    "price": 52.63,
-    "ts": 1797971888
-  },
-  "TITLE_ehrmann high protein pistach": {
-    "price": 52.63,
-    "ts": 1797971888
-  },
-  "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
-    "price": 64,
-    "ts": 1797972036
   }
 }
