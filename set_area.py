@@ -96,41 +96,55 @@ def try_mobile_city(page, cfg):
     governorates. Both older routes (panel input, panel endpoint) are dead there, so
     this is the route that works for a visitor jar.
     """
+    print("AREA SET: mobile route start")
     try:
         link = page.query_selector("#GLUXMobileCityLink")
+        print("AREA SET: mobile route city link visible before opening = %s" % bool(link and link.is_visible()))
         if not (link and link.is_visible()):
-            for opener in ("#glow-ingress-block", "#nav-global-location-popover-link"):
+            for opener in ("#nav-global-location-popover-link", "#glow-ingress-block",
+                           "#nav-global-location-slot a", "#nav-global-location-slot"):
                 try:
                     el = page.query_selector(opener)
-                    if el and el.is_visible():
-                        el.click(timeout=5000)
-                        time.sleep(2.5)
+                    if not (el and el.is_visible()):
+                        print("AREA SET: opener %s not visible" % opener)
+                        continue
+                    el.click(timeout=5000)
+                    print("AREA SET: mobile route clicked opener %s" % opener)
+                    time.sleep(2.5)
+                    link = page.query_selector("#GLUXMobileCityLink")
+                    if link and link.is_visible():
                         break
-                except Exception:
-                    continue
-            link = page.query_selector("#GLUXMobileCityLink")
+                except Exception as e:
+                    print("AREA SET: opener %s failed %s" % (opener, type(e).__name__))
         if not (link and link.is_visible()):
+            print("AREA SET: mobile route: no city link, giving up")
             return False
         link.click(timeout=5000)
         time.sleep(2.5)
         box = page.query_selector("#GLUXMobilePrimaryCityList")
+        print("AREA SET: mobile route city list found = %s" % bool(box))
         if not box:
             return False
+        entries = []
+        for el in box.query_selector_all("*"):
+            try:
+                t = (el.inner_text() or "").strip()
+            except Exception:
+                continue
+            if t and len(t) < 30:
+                entries.append((t, el))
+        print("AREA SET: mobile route list entries = %r" % [t for t, _ in entries][:15])
         for hint in cfg["hints"]:
-            for el in box.query_selector_all("*"):
-                try:
-                    t = (el.inner_text() or "").strip()
-                except Exception:
-                    continue
-                if t and len(t) < 30 and hint.lower() in t.lower():
+            for t, el in entries:
+                if hint.lower() in t.lower():
                     el.click(timeout=5000)
                     time.sleep(2.5)
                     print("AREA SET: mobile city list -> clicked %r" % t[:40])
                     return True
-        print("AREA SET: mobile city list opened but no entry matched")
+        print("AREA SET: mobile route: no entry matched %r" % cfg["hints"])
         return False
     except Exception as e:
-        print("AREA SET: mobile city route failed with %s" % type(e).__name__)
+        print("AREA SET: mobile route failed with %s" % type(e).__name__)
         return False
 
 
