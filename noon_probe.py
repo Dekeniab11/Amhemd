@@ -24,7 +24,7 @@ def probe(page, url):
     except Exception as e:
         print("PROBE %s -> goto failed with %s" % (url, type(e).__name__))
         return
-    time.sleep(6)
+    time.sleep(25)
     try:
         title = page.title()
     except Exception:
@@ -39,6 +39,22 @@ def probe(page, url):
         " cards: document.querySelectorAll('[data-qa], [data-testid]').length,"
         " html: document.documentElement.innerHTML.length})"
     )
+    if any(t in (title or "").lower() for t in CHALLENGE_TITLES):
+        # Cloudflare's JS challenge can take a while on a slow runner: give it
+        # one more chance with a real wait before calling it a block.
+        time.sleep(20)
+        try:
+            title = page.title()
+            body = page.inner_text("body") or ""
+            counts = page.evaluate(
+                "() => ({links: document.querySelectorAll(\"a[href*='/dp/']\").length,"
+                " imgs: document.querySelectorAll('img').length,"
+                " cards: document.querySelectorAll('[data-qa], [data-testid]').length,"
+                " html: document.documentElement.innerHTML.length})"
+            )
+        except Exception:
+            pass
+        print("  after a second wait: title = %r" % (title or "")[:120])
     low = (title or "").lower()
     verdict = "CHALLENGE" if any(t in low for t in CHALLENGE_TITLES) else ("OK" if counts["html"] > 20000 else "EMPTY")
     print("PROBE %s" % url)
