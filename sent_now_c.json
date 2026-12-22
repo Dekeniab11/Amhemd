@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2236,
-    "sent": 3,
-    "max_disc": 57,
+    "items": 2417,
+    "sent": 0,
+    "max_disc": 48,
     "session_healthy": true,
-    "run_id": "51192527289",
-    "stats_written_at": 1797981215,
+    "run_id": "51188215376",
+    "stats_written_at": 1797979805,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -1253,84 +1252,20 @@
     "price": 30.75,
     "ts": 1797974046
   },
-  "ASIN_B0FPFRV3WQ": {
-    "price": 52.63,
-    "ts": 1797974605
-  },
-  "PROD_B0FPFRV3WQ": {
-    "price": 52.63,
-    "ts": 1797974605
-  },
-  "IMG_41vPr+ojnmL": {
-    "price": 52.63,
-    "ts": 1797974605
-  },
-  "TITLE_ehrmann high protein pistach": {
-    "price": 52.63,
-    "ts": 1797974605
-  },
-  "ASIN_B0HLFJGQM6": {
-    "price": 47.5,
-    "ts": 1797977739
-  },
-  "PROD_B0HLFJGQM6": {
-    "price": 47.5,
-    "ts": 1797977739
-  },
-  "IMG_31qWRSgwS7L": {
-    "price": 47.5,
-    "ts": 1797977739
-  },
-  "TITLE_yareen local bananas": {
-    "price": 47.5,
-    "ts": 1797977739
-  },
-  "ASIN_B0CY7SJYHL": {
-    "price": 21.51,
-    "ts": 1797980594
-  },
-  "PROD_B0CY7SJYHL": {
-    "price": 21.51,
-    "ts": 1797980594
-  },
-  "IMG_41y8S9zwJBL": {
-    "price": 21.51,
-    "ts": 1797980594
-  },
-  "TITLE_خطاف تخزين من بيجوي بيل مصنو": {
-    "price": 21.51,
-    "ts": 1797980594
-  },
-  "ASIN_B0FSKZ78BL": {
-    "price": 89.99,
-    "ts": 1797981035
-  },
-  "PROD_B0FSKZ78BL": {
-    "price": 89.99,
-    "ts": 1797981035
-  },
-  "IMG_41Qi19HENxL": {
-    "price": 89.99,
-    "ts": 1797981035
-  },
-  "TITLE_شوكولاتة باللوز ديري ميلك من": {
-    "price": 89.99,
-    "ts": 1797981035
-  },
   "ASIN_B0FSKXJ1FM": {
     "price": 89.99,
-    "ts": 1797981036
+    "ts": 1797981417
   },
   "PROD_B0FSKXJ1FM": {
     "price": 89.99,
-    "ts": 1797981036
+    "ts": 1797981417
   },
   "IMG_41P2YKy1IHL": {
     "price": 89.99,
-    "ts": 1797981036
+    "ts": 1797981417
   },
   "TITLE_قالب شوكولاتة بالبندق ديري م": {
     "price": 89.99,
-    "ts": 1797981036
+    "ts": 1797981417
   }
 }
