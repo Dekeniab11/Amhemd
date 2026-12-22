@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2546,
-    "sent": 3,
+    "items": 2543,
+    "sent": 1,
     "max_disc": 69,
     "session_healthy": true,
-    "run_id": "51017446731",
-    "stats_written_at": 1797931037,
+    "run_id": "51024064702",
+    "stats_written_at": 1797933019,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -206,15 +206,15 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1797930670
+    "ts": 1797932648
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1797930670
+    "ts": 1797932648
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1797930670
+    "ts": 1797932648
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 161,
@@ -1086,7 +1086,7 @@
   },
   "TITLE_مافا طماطم تشيري بونيت 500": {
     "price": 76,
-    "ts": 1797930670
+    "ts": 1797932648
   },
   "ASIN_B0G1HK3PPN": {
     "price": 59.84,
