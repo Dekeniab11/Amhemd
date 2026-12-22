@@ -26,7 +26,7 @@ NO_REPEAT_ASINS = set()
 # Per-ASIN cooldown: these ASINs are never re-sent more than once per 24 h,
 # even when they qualify for the >=60% repeat rule.
 COOLDOWN_24H_ASINS = {"B0FWCY234L"}
-COOLDOWN_24H_SECONDS = 86400
+COOLDOWN_24H_HOURS = 24
 NO_REPEAT_URLS = [
     "https://amzn.eu/d/00XTz7bq",
     "https://amzn.eu/d/04LNu8Np",
@@ -242,15 +242,32 @@ def get_saved_price(sent_deals, key):
 
 
 def in_24h_cooldown(sent_deals, asin, keys):
+    """True when this ASIN already went out in the last 24 h in ANY area.
+
+    The stamp lives in the shared private store (tg_subs), not in the per-area
+    sent files, so the three area runs see each other's sends.
+    """
     if not asin or asin.strip().upper() not in COOLDOWN_24H_ASINS:
         return False
-    now = int(time.time())
-    for k in keys:
-        val = sent_deals.get(k)
-        ts = val.get("ts") if isinstance(val, dict) else None
-        if isinstance(ts, (int, float)) and (now - ts) < COOLDOWN_24H_SECONDS:
-            return True
-    return False
+    key = "asin:" + asin.strip().upper()
+    try:
+        import tg_subs
+        last = tg_subs.cooldown_last("now", key, COOLDOWN_24H_HOURS)
+    except Exception as e:
+        print(f"   ⚠️ cooldown store unreachable ({type(e).__name__}); holding {asin} this round")
+        return True
+    return last and (time.time() - last) < COOLDOWN_24H_HOURS * 3600
+
+
+def mark_24h_cooldown(asin):
+    """Record a successful send of a cooldown ASIN in the shared store."""
+    if not asin or asin.strip().upper() not in COOLDOWN_24H_ASINS:
+        return
+    try:
+        import tg_subs
+        tg_subs.cooldown_mark("now", "asin:" + asin.strip().upper())
+    except Exception as e:
+        print(f"   ⚠️ could not record cooldown for {asin} ({type(e).__name__})")
 
 
 def record_deal_keys(sent_deals, keys, price):
@@ -1209,6 +1226,7 @@ def main():
 
                             if send_telegram_deal(caption, img_url=img_url, buttons=buttons):
                                 record_deal_keys(sent_deals, candidate_keys, curr_p)
+                                mark_24h_cooldown(asin)
                                 sent_now_cnt += 1
                                 time.sleep(0.4)
                         else:
