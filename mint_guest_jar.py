@@ -39,20 +39,28 @@ def main():
     if not TOKEN:
         print("MINT: no SUBS_TOKEN")
         return 2
+    area = (os.environ.get("MINT_AREA") or "alexandria").strip()
+    port = (os.environ.get("MINT_CDP_PORT") or "9223").strip()
     with sync_playwright() as p:
+        # A jar minted from a clean browser carries whatever address Amazon picks
+        # for the runner's IP, and the round's guard then refuses to scan. So the
+        # browser stays open on a CDP port, set_area.py points it at the area we
+        # want, and only then are the cookies exported.
         b = p.chromium.launch(headless=True,
-                              args=["--disable-blink-features=AutomationControlled", "--no-sandbox"])
+                              args=["--disable-blink-features=AutomationControlled", "--no-sandbox",
+                                    f"--remote-debugging-port={port}"])
         ctx = b.new_context(user_agent=UA, locale="ar-EG", viewport={"width": 412, "height": 915},
                             extra_http_headers={"Accept-Language": "ar-EG,ar;q=0.9,en-US;q=0.8"})
         page = ctx.new_page()
         page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
         page.goto(HOME, wait_until="domcontentloaded", timeout=60000)
         time.sleep(3)
-        try:
-            page.mouse.wheel(0, 600)
-            time.sleep(1.5)
-        except Exception:
-            pass
+        env = dict(os.environ)
+        env["NOW_CDP_URL"] = f"http://127.0.0.1:{port}"
+        import subprocess
+        rc = subprocess.call([sys.executable, "set_area.py", "--area", area], env=env)
+        print(f"MINT: set_area for {area} finished with {rc}")
+        time.sleep(2)
         cookies = ctx.cookies()
         b.close()
     jar = [{"name": c["name"], "value": c["value"], "domain": c["domain"], "path": c["path"],
