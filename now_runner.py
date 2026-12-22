@@ -113,25 +113,21 @@ def _abort_wrong_area(bucket, header_text=""):
             fh.write("%s %s %s\n" % (_RUN_ID, getattr(bot, "SCAN_GROUP", ""), bucket))
     except Exception as e:
         print("could not write the area marker:", e)
-    token = (os.environ.get("NOW_TELEGRAM_TOKEN") or "").strip()
-    owners = (os.environ.get("NOW_OWNER_CHAT_ID") or bot.CHAT_ID or "").strip()
+    # A wrong-city abort is an internal event: it goes to the run log, which the
+    # owner's assistant reads, and never to his chats. He should not wake up to a
+    # stream of warnings for something the guard handled on its own.
     want = _AREA_LABEL_IF_OTHER or _AREA_LABEL_IF_GIZA or _AREA_LABEL or "الجيزة"
-    text = ("⚠️ Amazon Now (%s):\n"
-            "• الكوكيز محفوظة على عنوان مختلف (%s).\n"
-            "• الجولة لم تُشغّل، فلم تُرسل عروض مدينة أخرى باسم %s.\n"
-            "• احفظ الكوكيز من جديد والعنوان متظبط على %s.") % (want, bucket, want, want)
-    for cid in [c.strip() for c in owners.split(",") if c.strip()]:
-        try:
-            requests.post("https://api.telegram.org/bot%s/sendMessage" % token,
-                          json={"chat_id": cid, "text": text}, timeout=20)
-        except Exception as e:
-            print("area warning send failed:", e)
+    print("AREA ABORT: expected %s, session reads %s" % (want, bucket))
     print("ABORT: delivery area is %r, expected %r - round not run" % (bucket, _REQUIRE_BUCKET))
     if header_text:
-        print("ABORT: header_len=%d giza=%r cairo=%r"
+        import re as _re
+        safe = _re.sub(r"(?i)mohamed|muhammed|mohammed|kamal|محمد|كمال", "<name>", header_text)
+        safe = _re.sub(r"\d", "#", safe).replace("\n", " | ")[:60]
+        print("ABORT: header_len=%d giza=%r cairo=%r text=%r"
               % (len(header_text),
                  any(k in header_text for k in _GIZA_KEYS),
-                 any(k in header_text for k in _CAIRO_KEYS)))
+                 any(k in header_text for k in _CAIRO_KEYS),
+                 safe))
     sys.stdout.flush()
     os._exit(3)
 
