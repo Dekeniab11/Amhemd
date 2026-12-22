@@ -159,19 +159,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1797964178
+    "ts": 1797969576
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1797964178
+    "ts": 1797969576
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1797964178
+    "ts": 1797969576
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
-    "ts": 1797964178
+    "ts": 1797969576
   },
   "ASIN_B08WJN74WN": {
     "price": 47.25,
@@ -572,6 +572,5 @@
   "TITLE_hero baby rice cereal withou": {
     "price": 89.36,
     "ts": 1797965898
-  },
-  "__COOKIE_ALERT_TS__": 1797967076
+  }
 }
