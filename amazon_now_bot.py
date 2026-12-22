@@ -964,9 +964,20 @@ def main():
     )
 
     profile_dir = (os.environ.get("NOW_PROFILE_DIR") or "").strip()
+    cdp_url = (os.environ.get("NOW_CDP_URL") or "").strip()
+    shared_browser = False
     with sync_playwright() as p:
         ua = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36"
-        if profile_dir:
+        if cdp_url:
+            # One shared browser holds the session for every scan group: the three
+            # group processes attach here instead of each launching its own browser,
+            # so there is a single token lineage and no three-way rotation.
+            browser = p.chromium.connect_over_cdp(cdp_url)
+            shared_browser = True
+            context = browser.contexts[0] if browser.contexts else browser.new_context()
+            page = context.new_page()
+            print(f"CDP: attached to the shared browser at {cdp_url}")
+        elif profile_dir:
             # A persistent profile keeps and refreshes its own amazon.eg session,
             # so the jar stops being the thing that has to be re-copied by hand.
             # The workflow restores this directory from a cache before the run and
@@ -1280,7 +1291,12 @@ def main():
 
             idx += 1
 
-        if browser is not None:
+        if shared_browser:
+            try:
+                page.close()
+            except Exception:
+                pass
+        elif browser is not None:
             browser.close()
         else:
             context.close()
