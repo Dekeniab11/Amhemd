@@ -1,4 +1,21 @@
 {
- "ts": 1797950512,
- "receipts": []
+ "ts": 1797952305,
+ "receipts": [
+  {
+   "ts": 1797951919,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Norica Garlic Powder\n💰 28.2 جنيه بدل 70\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN4XL1R",
+   "photo": true,
+   "message_id": 4374
+  },
+  {
+   "ts": 1797951920,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Norica Garlic Powder\n💰 28.2 جنيه بدل 70\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN4XL1R",
+   "photo": true,
+   "message_id": 28809
+  }
+ ]
 }
