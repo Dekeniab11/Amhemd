@@ -1,21 +1,4 @@
 {
- "ts": 1797955874,
- "receipts": [
-  {
-   "ts": 1797955359,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Fresh Farm  Chicken Grilled Meal\n💰 89.07 جنيه بدل 145.05\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FY2TYKZT",
-   "photo": true,
-   "message_id": 4409
-  },
-  {
-   "ts": 1797955360,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Fresh Farm  Chicken Grilled Meal\n💰 89.07 جنيه بدل 145.05\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FY2TYKZT",
-   "photo": true,
-   "message_id": 28851
-  }
- ]
+ "ts": 1797957667,
+ "receipts": []
 }
