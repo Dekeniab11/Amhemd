@@ -2,13 +2,16 @@
 # -*- coding: utf-8 -*-
 """Set the amazon.eg delivery address before a radar round reads anything.
 
-The jar only carries a session; the delivery address is one stored value inside
-that session, and whichever run last set it leaves it behind for the next one.
-So every round sets the address itself first, then reads the header back with
-the same selector the bot's own check_area() uses. The workflow guard still
-decides whether the round may run.
+Three routes, tried in order, because the panel's DOM differs by layout:
+  1. click the header and drive the location panel (search, suggestion, confirm),
+     including the case where the panel opens as its own page,
+  2. the panel's own address-change endpoint, called from inside the page with
+     the CSRF token the page already carries,
+  3. give up and say so.
 
-Prints only masked, digit-free text: the repository is public.
+Whatever happens, the last step reloads and reads the header with the exact
+selector the bot's check_area() uses, and prints only masked, digit-free text:
+this repository is public.
 """
 import argparse
 import json
@@ -40,40 +43,17 @@ HEADER_JS = (
     "if (e && e.innerText && e.innerText.trim()) return e.innerText.trim(); } return ''; }"
 )
 
-TRIGGER_SELECTORS = [
-    "#nav-global-location-popover-link",
-    "#glow-ingress-line2",
-    "#glow-ingress-block",
-    "[data-csa-c-content-id*='location']",
-]
+FIELD_SELECTORS = (
+    "#GLUXCityQueryInput", "#GLUXZipUpdateInput", "input[type='search']",
+    "[role='dialog'] input[type='text']", "input[placeholder]",
+)
 
-SEARCH_SELECTORS = [
-    "#GLUXCityQueryInput",
-    "#GLUXZipUpdateInput",
-    "input[type='search']",
-    "input[name='city']",
-    "input[placeholder*='ابحث']",
-    "input[placeholder*='Search']",
-    "input[type='text']",
-]
-
-DONE_SELECTORS = [
-    "#GLUXPostalUpdateButton",
-    "input[name='glowDoneButton']",
-    "button[name='glowDoneButton']",
-    "button:has-text('Done')",
-    "button:has-text('تم')",
-    "button:has-text('تسليم')",
-    "input[type='submit']",
-    "[data-csa-c-content-id*='glow'] button",
-    "button:has-text('احفظ')",
-    "button:has-text('تحديث')",
-]
+HINTS_JS = json.dumps(AREAS)
 
 
 def mask(text):
     text = re.sub(r"(?i)mohamed|muhammed|mohammed|kamal|محمد|كمال", "<name>", text or "")
-    return re.sub(r"\d", "#", text).replace("\n", " | ")[:90]
+    return re.sub(r"\d", "#", text).replace("\n", " | ")[:120]
 
 
 def header_text(page):
@@ -83,33 +63,169 @@ def header_text(page):
         return ""
 
 
-def click_first(page, selectors):
-    for sel in selectors:
+def matches(text, hints):
+    low = (text or "").lower()
+    return any(h in low for h in hints)
+
+
+def wait_field(page, seconds):
+    for sel in FIELD_SELECTORS:
         try:
-            loc = page.locator(sel).first
-            if loc.count() and loc.is_visible():
-                loc.click(timeout=5000)
-                return sel
+            page.wait_for_selector(sel, state="visible", timeout=seconds * 1000)
+            return sel
         except Exception:
             continue
     return ""
 
 
+def click_js(page, selector):
+    try:
+        return page.evaluate(
+            "s => { const e = document.querySelector(s); if (e) { e.click(); return true; } return false; }",
+            selector,
+        )
+    except Exception:
+        return False
+
+
+def try_panel(page, context, cfg):
+    """Route 1: open the panel and drive it. Returns the page it ended on."""
+    opened = ""
+    for sel in ("#nav-global-location-popover-link", "#glow-ingress-block",
+                "#glow-ingress-line2", "[id*=glow-ingress]"):
+        if click_js(page, sel):
+            opened = sel
+            break
+    print("AREA SET: trigger = %s" % (opened or "not found"))
+    if not opened:
+        return page, False
+
+    target = page
+    try:
+        new_page = context.wait_for_event("page", timeout=6000)
+        target = new_page
+        target.wait_for_load_state("domcontentloaded", timeout=20000)
+        print("AREA SET: panel opened as its own page")
+    except Exception:
+        pass
+
+    field = wait_field(target, 8)
+    if not field:
+        for inner in ("#glow-ingress-line2", "#glow-ingress-line1"):
+            if click_js(target, inner):
+                print("AREA SET: retry trigger = %s" % inner)
+                time.sleep(1.5)
+                field = wait_field(target, 6)
+                if field:
+                    break
+    print("AREA SET: field = %s" % (field or "not found"))
+    if not field:
+        return target, False
+
+    try:
+        box = target.locator(field).first
+        box.click(timeout=5000)
+        box.fill("")
+        box.type(cfg["query"], delay=90)
+        time.sleep(3.0)
+    except Exception as e:
+        print("AREA SET: typing failed with %s" % type(e).__name__)
+        return target, False
+
+    for hint in cfg["hints"]:
+        try:
+            cand = target.locator(
+                "li:has-text('%s'), [role='option']:has-text('%s'), a:has-text('%s'),"
+                " div[role='button']:has-text('%s'), button:has-text('%s')"
+                % (hint, hint, hint, hint, hint)
+            ).first
+            if cand.count() and cand.is_visible():
+                cand.click(timeout=6000)
+                print("AREA SET: suggestion = %s" % hint)
+                break
+        except Exception:
+            continue
+    else:
+        print("AREA SET: suggestion = not found")
+        return target, False
+
+    time.sleep(2.0)
+    for sel in ("#GLUXPostalUpdateButton", "input[name='glowDoneButton']",
+                "button[name='glowDoneButton']", "button:has-text('Done')",
+                "button:has-text('تم')", "button:has-text('تسليم')",
+                "input[type='submit']", "button:has-text('احفظ')", "button:has-text('تحديث')"):
+        try:
+            loc = target.locator(sel).first
+            if loc.count() and loc.is_visible():
+                loc.click(timeout=6000)
+                print("AREA SET: confirm = %s" % sel)
+                break
+        except Exception:
+            continue
+    time.sleep(2.0)
+    return target, True
+
+
+def try_endpoint(page, cfg):
+    """Route 2: the panel's own address-change call, made from inside the page."""
+    token = ""
+    for sel in ("#glowValidationToken", "input[name='glowValidationToken']"):
+        try:
+            token = page.eval_on_selector(sel, "e => e.value || ''") or ""
+        except Exception:
+            token = ""
+        if token:
+            break
+    print("AREA SET: csrf token present = %s" % ("yes" if token else "no"))
+    if not token:
+        return False
+    payload = json.dumps({
+        "locationType": "LOCATION_INPUT",
+        "zipCode": cfg["query"],
+        "deviceType": "mobile",
+        "storeContext": "generic",
+        "pageType": "Gateway",
+        "actionSource": "glow",
+    })
+    try:
+        res = page.evaluate(
+            """async ([payload, token]) => {
+                const body = new URLSearchParams(JSON.parse(payload));
+                const r = await fetch('/portal-migration/hz/glow/address-change?actionSource=glow', {
+                    method: 'POST',
+                    headers: {'anti-csrftoken-a2z': token,
+                              'content-type': 'application/x-www-form-urlencoded;charset=UTF-8',
+                              'x-requested-with': 'XMLHttpRequest'},
+                    body: body.toString(),
+                    credentials: 'include'
+                });
+                const t = await r.text();
+                return [r.status, t.slice(0, 120)];
+            }""",
+            [payload, token],
+        )
+        status = res[0] if isinstance(res, list) else "?"
+        print("AREA SET: endpoint status = %s" % mask(str(status)))
+        return status == 200
+    except Exception as e:
+        print("AREA SET: endpoint failed with %s" % type(e).__name__)
+        return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--area", required=True, choices=sorted(AREAS))
-    ap.add_argument("--language", default="ar_AE")
     args = ap.parse_args()
-
     cfg = AREAS[args.area]
+
     raw = (os.environ.get("AMAZON_COOKIES") or "").strip()
     if not raw:
-        print("AREA SET: no AMAZON_COOKIES, nothing to do")
+        print("AREA SET: no AMAZON_COOKIES")
         return 2
     try:
         cookies = json.loads(raw)
     except Exception:
-        print("AREA SET: AMAZON_COOKIES is not a cookie jar, nothing to do")
+        print("AREA SET: AMAZON_COOKIES is not a cookie jar")
         return 2
 
     with sync_playwright() as p:
@@ -118,166 +234,43 @@ def main():
             args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
         )
         context = browser.new_context(
-            user_agent=UA,
-            locale="ar-EG",
+            user_agent=UA, locale="ar-EG",
             viewport={"width": 412, "height": 915},
             extra_http_headers={"Accept-Language": "ar-EG,ar;q=0.9,en-US;q=0.8"},
         )
         context.add_cookies(cookies)
         page = context.new_page()
         page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
-
         try:
-            page.goto("https://www.amazon.eg/?language=%s" % args.language,
-                      wait_until="domcontentloaded", timeout=45000)
+            page.goto("https://www.amazon.eg/?language=ar_AE", wait_until="domcontentloaded", timeout=45000)
             time.sleep(2.5)
-            before = header_text(page)
-            print("AREA SET: header before = %r" % mask(before))
+            print("AREA SET: header before = %r" % mask(header_text(page)))
 
-            # A consent banner sits over the header on a fresh session and eats
-            # the click, so clear it first.
             for label in ("ACCEPT ALL", "Accept All", "قبول الكل", "Got it", "حسناً"):
                 try:
                     b = page.get_by_role("button", name=re.compile(label, re.I)).first
                     if b.count() and b.is_visible():
                         b.click(timeout=4000)
-                        print("AREA SET: consent = %s" % label)
                         time.sleep(1.5)
                         break
                 except Exception:
                     continue
 
-            opened = ""
+            target, moved = try_panel(page, context, cfg)
+            if not moved:
+                moved = try_endpoint(target, cfg)
+
+            # Whatever happened, read the header back from a clean load.
+            fresh = target if target is not page else page
             try:
-                opened = page.evaluate(
-                    "() => { const qs = ['#nav-global-location-popover-link',"
-                    "'#glow-ingress-block','#glow-ingress-line2','[id*=glow-ingress]',"
-                    "'[data-csa-c-content-id*=location]'];"
-                    " for (const q of qs) { const e = document.querySelector(q);"
-                    " if (e) { e.click(); return q; } } return ''; }"
-                ) or ""
+                fresh.goto("https://www.amazon.eg/?language=ar_AE",
+                           wait_until="domcontentloaded", timeout=45000)
+                time.sleep(2.0)
             except Exception:
-                opened = ""
-            if not opened:
-                opened = click_first(page, TRIGGER_SELECTORS)
-            print("AREA SET: picker trigger = %s" % (opened or "not found"))
-            def wait_for_field(seconds):
-                for sel in ("#GLUXCityQueryInput", "#GLUXZipUpdateInput",
-                            "input[type='search']", "[role='dialog'] input[type='text']",
-                            "input[placeholder]"):
-                    try:
-                        page.wait_for_selector(sel, state="visible", timeout=seconds * 1000)
-                        print("AREA SET: dialog field = %s" % sel)
-                        return sel
-                    except Exception:
-                        continue
-                return ""
-
-            if opened and not wait_for_field(6):
-                # The block click often lands on the container, not the control.
-                for inner in ("#glow-ingress-line2", "#glow-ingress-line1"):
-                    try:
-                        page.evaluate(
-                            "s => { const e = document.querySelector(s); if (e) e.click(); }", inner)
-                        print("AREA SET: retry trigger = %s" % inner)
-                        time.sleep(1.5)
-                        if wait_for_field(6):
-                            break
-                    except Exception:
-                        continue
-            if not opened:
-                print("AREA SET: could not open the address picker")
-                try:
-                    dump = page.evaluate(
-                        "() => { const out = [];"
-                        " const els = document.querySelectorAll('a,button,div[role=button],input');"
-                        " for (const e of els) {"
-                        "   const id = e.id || ''; const al = e.getAttribute('aria-label') || '';"
-                        "   const cs = e.getAttribute('data-csa-c-content-id') || '';"
-                        "   const tx = (e.innerText || '').trim().slice(0, 40);"
-                        "   if (!(id || al || cs || tx)) continue;"
-                        "   if (!/loc|glow|deliver|address|عنوان|توصيل|تسليم/i.test(id + al + cs + tx)) continue;"
-                        "   out.push([e.tagName, id, al, cs, tx]);"
-                        "   if (out.length >= 12) break; }"
-                        " return out; }"
-                    ) or []
-                    for row in dump:
-                        print("AREA SET: candidate = %s" % mask(" | ".join([str(x) for x in row])))
-                except Exception as e:
-                    print("AREA SET: dump failed with %s" % type(e).__name__)
-                return 3
-            time.sleep(2.5)
-
-            typed = ""
-            for sel in SEARCH_SELECTORS:
-                try:
-                    loc = page.locator(sel).first
-                    if loc.count() and loc.is_visible():
-                        loc.click(timeout=5000)
-                        loc.fill("")
-                        loc.type(cfg["query"], delay=90)
-                        typed = sel
-                        break
-                except Exception:
-                    continue
-            print("AREA SET: search box = %s" % (typed or "not found"))
-            if not typed:
-                try:
-                    print("AREA SET: frames = %d" % len(page.frames))
-                    boxes = page.evaluate(
-                        "() => [...document.querySelectorAll('input,textarea')]"
-                        ".slice(0, 12)"
-                        ".map(e => [e.tagName, e.id || '', e.type || '',"
-                        " (e.getAttribute('aria-label') || '').slice(0, 24),"
-                        " (e.placeholder || '').slice(0, 24), e.name || '',"
-                        " (e.offsetParent !== null) ? 'vis' : 'hid'])"
-                    ) or []
-                    for row in boxes:
-                        print("AREA SET: input = %s" % mask(" | ".join([str(x) for x in row])))
-                    dlg = page.evaluate(
-                        "() => [...document.querySelectorAll('[role=dialog],.a-popover,.a-modal')]"
-                        ".map(e => (e.id || e.className || '').slice(0, 40)).slice(0, 6)"
-                    ) or []
-                    for d in dlg:
-                        print("AREA SET: panel = %s" % mask(str(d)))
-                except Exception as e:
-                    print("AREA SET: input dump failed with %s" % type(e).__name__)
-            if not typed:
-                print("AREA SET: no address search box appeared")
-                return 3
-            time.sleep(3.0)
-
-            picked = ""
-            for hint in cfg["hints"]:
-                try:
-                    cand = page.locator(
-                        "li:has-text('%s'), [role='option']:has-text('%s'), a:has-text('%s'),"
-                        " div[role='button']:has-text('%s'), button:has-text('%s')"
-                        % (hint, hint, hint, hint, hint)
-                    ).first
-                    if cand.count() and cand.is_visible():
-                        picked = hint
-                        cand.click(timeout=6000)
-                        break
-                except Exception:
-                    continue
-            print("AREA SET: suggestion = %s" % (picked or "not found"))
-            if not picked:
-                print("AREA SET: no suggestion matched %s" % args.area)
-                return 3
-            time.sleep(2.5)
-
-            done = click_first(page, DONE_SELECTORS)
-            print("AREA SET: confirm = %s" % (done or "not found"))
-            time.sleep(2.5)
-
-            page.goto("https://www.amazon.eg/?language=%s" % args.language,
-                      wait_until="domcontentloaded", timeout=45000)
-            time.sleep(2.0)
-            after = header_text(page)
+                pass
+            after = header_text(fresh)
             print("AREA SET: header after = %r" % mask(after))
-            low = after.lower()
-            ok = any(h in low for h in cfg["hints"])
+            ok = matches(after, cfg["hints"])
             print("AREA SET: %s -> %s" % (args.area, "OK" if ok else "NOT SET"))
             return 0 if ok else 4
         except Exception as e:
