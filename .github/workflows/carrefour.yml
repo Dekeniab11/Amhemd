@@ -24,14 +24,15 @@ env:
   HEADED: "0"
   MAX_RUN_SECONDS: "840"
   RADAR_JOB_ID: ${{ github.run_id }}
-  RADAR_STATE_PATH: data/state-carrefour.json
-  RADAR_STATE_NAMESPACE: carrefour
   PYTHONPATH: ${{ github.workspace }}:${{ github.workspace }}/radar
 
 jobs:
   round:
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    env:
+      RADAR_STATE_PATH: data/state-carrefour.json
+      RADAR_STATE_NAMESPACE: carrefour
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

@@ -23,8 +23,6 @@ env:
   MAX_RUN_SECONDS: "1140"
   RADAR_JOB_ID: ${{ github.run_id }}
   PYTHONPATH: ${{ github.workspace }}:${{ github.workspace }}/radar
-  RADAR_STATE_PATH: data/state-giza-${{ matrix.group }}.json
-  RADAR_STATE_NAMESPACE: amazon:giza:${{ matrix.group }}
   NOW_REQUIRE_BUCKET: CAIRO_OR_GIZA
   NOW_REQUIRE_GIZA: "1"
   NOW_AREA_LABEL_IF_GIZA: "الجيزة"
@@ -39,6 +37,8 @@ jobs:
         group: [a, b, c]
     env:
       SCAN_GROUP: ${{ matrix.group }}
+      RADAR_STATE_PATH: data/state-giza-${{ matrix.group }}.json
+      RADAR_STATE_NAMESPACE: amazon:giza:${{ matrix.group }}
       NOW_OWNER_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
       RADAR_TELEGRAM_RECEIPTS: addr3/receipts_now_${{ matrix.group }}.json
     steps:
