@@ -1,4 +1,21 @@
 {
- "ts": 1797952311,
- "receipts": []
+ "ts": 1797954244,
+ "receipts": [
+  {
+   "ts": 1797954191,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Cadbury Chocolate Bar\n💰 54.99 جنيه بدل 100\n🏷 القسم: بحث ناو: Oreo\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B083PGNGWB",
+   "photo": true,
+   "message_id": 4387
+  },
+  {
+   "ts": 1797954191,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Cadbury Chocolate Bar\n💰 54.99 جنيه بدل 100\n🏷 القسم: بحث ناو: Oreo\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B083PGNGWB",
+   "photo": true,
+   "message_id": 28826
+  }
+ ]
 }

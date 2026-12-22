@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2025,
-    "sent": 0,
+    "items": 1936,
+    "sent": 1,
     "max_disc": 54,
     "session_healthy": true,
-    "run_id": "51089482001",
-    "stats_written_at": 1797952311,
+    "run_id": "51096379579",
+    "stats_written_at": 1797954244,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -523,5 +523,21 @@
   "TITLE_temry chicken nuggets": {
     "price": 166.75,
     "ts": 1797850956
+  },
+  "ASIN_B083PGNGWB": {
+    "price": 54.99,
+    "ts": 1797954191
+  },
+  "PROD_B083PGNGWB": {
+    "price": 54.99,
+    "ts": 1797954191
+  },
+  "IMG_416I6VFEoQL": {
+    "price": 54.99,
+    "ts": 1797954191
+  },
+  "TITLE_cadbury chocolate bar": {
+    "price": 54.99,
+    "ts": 1797954191
   }
 }
