@@ -975,8 +975,20 @@ def main():
             browser = p.chromium.connect_over_cdp(cdp_url)
             shared_browser = True
             context = browser.contexts[0] if browser.contexts else browser.new_context()
+            before = len(context.pages)
             page = context.new_page()
+            try:
+                page.bring_to_front()
+            except Exception:
+                pass
             print(f"CDP: attached to the shared browser at {cdp_url}")
+            print(f"CDP: pages in the shared context before={before} after={len(context.pages)} "
+                  f"group={SCAN_GROUP} my_page={page.url[:40]!r}")
+            try:
+                _ids = [pg.url[:40] for pg in context.pages]
+                print(f"CDP: context page urls = {_ids}")
+            except Exception:
+                pass
         elif profile_dir:
             # A persistent profile keeps and refreshes its own amazon.eg session,
             # so the jar stops being the thing that has to be re-copied by hand.
