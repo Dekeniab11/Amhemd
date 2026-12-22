@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2069,
-    "sent": 3,
-    "max_disc": 60,
+    "items": 2201,
+    "sent": 2,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51138788855",
-    "stats_written_at": 1797966308,
+    "run_id": "51136643777",
+    "stats_written_at": 1797964903,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0FWCVN1R9": {
     "price": 59.75,
@@ -783,35 +782,35 @@
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797964497
+    "ts": 1797966305
   },
   "PROD_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797964497
+    "ts": 1797966305
   },
   "IMG_21cKQeRB24L": {
     "price": 28.2,
-    "ts": 1797964497
+    "ts": 1797966305
   },
   "TITLE_norica garlic powder": {
     "price": 28.2,
-    "ts": 1797964497
+    "ts": 1797966305
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1797963060
+    "ts": 1797964834
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1797963060
+    "ts": 1797964834
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1797963060
+    "ts": 1797964834
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
-    "ts": 1797963060
+    "ts": 1797964834
   },
   "ASIN_B08WJMNDNB": {
     "price": 212.86,
@@ -912,53 +911,5 @@
   "TITLE_waterkind electrolyte sparkl": {
     "price": 25.2,
     "ts": 1797961157
-  },
-  "ASIN_B0114C2NRK": {
-    "price": 54.21,
-    "ts": 1797966050
-  },
-  "PROD_B0114C2NRK": {
-    "price": 54.21,
-    "ts": 1797966050
-  },
-  "IMG_41xgYlJGZFL": {
-    "price": 54.21,
-    "ts": 1797966050
-  },
-  "TITLE_bobana bobana coffee scrub 3": {
-    "price": 54.21,
-    "ts": 1797966050
-  },
-  "ASIN_B0FPFRV3WQ": {
-    "price": 52.63,
-    "ts": 1797966118
-  },
-  "PROD_B0FPFRV3WQ": {
-    "price": 52.63,
-    "ts": 1797966118
-  },
-  "IMG_41vPr+ojnmL": {
-    "price": 52.63,
-    "ts": 1797966118
-  },
-  "TITLE_ehrmann high protein pistach": {
-    "price": 52.63,
-    "ts": 1797966118
-  },
-  "ASIN_B0G1ZFLCB9": {
-    "price": 23.98,
-    "ts": 1797966167
-  },
-  "PROD_B0G1ZFLCB9": {
-    "price": 23.98,
-    "ts": 1797966167
-  },
-  "IMG_41ZR20ZGK9L": {
-    "price": 23.98,
-    "ts": 1797966167
-  },
-  "TITLE_brunch brown square toast": {
-    "price": 23.98,
-    "ts": 1797966167
   }
 }
