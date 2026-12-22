@@ -240,6 +240,12 @@ def tg_send_photo(photo, caption):
             SEND_RECEIPTS.append({"chat": cid[-3:], "photo": True,
                                   "error": LAST_ERR[:140], "ts": int(time.time())})
             print("Telegram photo exception", e)
+    if ok:
+        try:
+            import main_channel
+            main_channel.maybe_forward(TELEGRAM_TOKEN, caption, photo=photo)
+        except Exception as e:
+            print("MAIN CHANNEL: forward failed with %s" % type(e).__name__)
     return ok
 
 
