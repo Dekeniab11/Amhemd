@@ -86,6 +86,26 @@ _AREA_LABEL_IF_OTHER = (os.environ.get("NOW_AREA_LABEL_IF_OTHER") or "").strip()
 _REQUIRE_GIZA = (os.environ.get("NOW_AREA_REQUIRE_GIZA") or "").strip()
 _AREA_LABEL_IF_GIZA = (os.environ.get("NOW_AREA_LABEL_IF_GIZA") or "").strip()
 
+_ALEX_KEYS = (
+    "alexandria", "alex", "\u0627\u0644\u0625\u0633\u0643\u0646\u062f\u0631\u064a\u0629", "\u0627\u0644\u0627\u0633\u0643\u0646\u062f\u0631\u064a\u0629",
+    "\u0627\u0633\u0643\u0646\u062f\u0631\u064a\u0629", "\u0628\u0627\u0628 \u0634\u0631\u0642\u064a", "\u0627\u0644\u0639\u0637\u0627\u0631\u064a\u0646",
+    "\u0627\u0644\u0645\u0646\u0634\u064a\u0629", "\u0645\u062d\u0631\u0645 \u0628\u0643", "\u0643\u0631\u0645\u0648\u0632", "\u063a\u064a\u0637 \u0627\u0644\u0639\u0646\u0628",
+    "\u0627\u0644\u0648\u0631\u062f\u064a\u0627\u0646", "\u0627\u0644\u0645\u0643\u0633", "\u0627\u0644\u062f\u062e\u064a\u0644\u0629", "\u0627\u0644\u0639\u062c\u0645\u064a",
+    "\u0627\u0644\u0628\u064a\u0637\u0627\u0634", "\u0627\u0644\u0647\u0627\u0646\u0648\u0641\u064a\u0644", "\u0627\u0644\u0639\u0627\u0645\u0631\u064a\u0629",
+    "\u0628\u0631\u062c \u0627\u0644\u0639\u0631\u0628", "\u0623\u0628\u0648 \u0642\u064a\u0631", "\u0627\u0628\u0648 \u0642\u064a\u0631", "\u0627\u0644\u0645\u0639\u0645\u0648\u0631\u0629",
+    "\u0627\u0644\u0645\u0646\u062a\u0632\u0647", "\u0633\u064a\u062f\u064a \u0628\u0634\u0631", "\u0627\u0644\u0639\u0635\u0627\u0641\u0631\u0629",
+    "\u0627\u0644\u0645\u0646\u062f\u0631\u0629", "\u0641\u064a\u0643\u062a\u0648\u0631\u064a\u0627", "\u0633\u0627\u0646 \u0633\u062a\u064a\u0641\u0627\u0646\u0648",
+    "\u0633\u0627\u0628\u0627 \u0628\u0627\u0634\u0627", "\u0633\u0628\u0648\u0631\u062a\u0646\u062c", "\u0627\u0644\u0634\u0627\u0637\u0628\u064a",
+    "\u0627\u0644\u0623\u0632\u0627\u0631\u064a\u0637\u0629", "\u0627\u0644\u0627\u0632\u0627\u0631\u064a\u0637\u0629", "\u0643\u0627\u0645\u0628 \u0634\u064a\u0632\u0627\u0631",
+    "\u0633\u0645\u0648\u062d\u0629", "\u0633\u0645\u0648\u062d\u0647", "\u0633\u064a\u062f\u064a \u062c\u0627\u0628\u0631", "\u0645\u0635\u0637\u0641\u0649 \u0643\u0627\u0645\u0644",
+    "\u0643\u0644\u064a\u0648\u0628\u0627\u062a\u0631\u0627", "\u0631\u0634\u062f\u064a", "\u0628\u0627\u0643\u0648\u0633", "\u0627\u0644\u0639\u0648\u0627\u064a\u062f",
+    "\u0627\u0644\u0633\u064a\u0648\u0641", "\u0627\u0644\u0631\u0645\u0644", "\u062c\u0646\u0627\u0643\u0644\u064a\u0633", "\u0628\u0648\u0644\u0643\u0644\u064a",
+    "\u0632\u064a\u0632\u064a\u0646\u064a\u0627", "\u0643\u0641\u0631 \u0639\u0628\u062f\u0647", "\u062c\u0644\u064a\u0645",
+    "\u0627\u0644\u0625\u0628\u0631\u0627\u0647\u064a\u0645\u064a\u0629", "\u0627\u0644\u0627\u0628\u0631\u0627\u0647\u064a\u0645\u064a\u0629",
+    "\u0645\u062d\u0637\u0629 \u0627\u0644\u0631\u0645\u0644", "\u0627\u0644\u0623\u0646\u0641\u0648\u0634\u064a", "\u0627\u0644\u0627\u0646\u0641\u0648\u0634\u064a",
+    "\u0627\u0644\u0642\u0628\u0627\u0631\u064a", "\u0627\u0644\u0645\u0638\u0644\u0648\u0645", "\u0627\u0644\u0637\u0627\u0628\u064a\u0629",
+)
+
 _GIZA_KEYS = (
     "giza", "الجيزة", "جيزة", "الدقي", "dokki", "المهندسين", "mohandessin",
     "الهرم", "haram", "فيصل", "faisal", "اكتوبر", "أكتوبر", "october",
@@ -287,6 +307,17 @@ if _AREA_LABEL_IF_OTHER or _REQUIRE_BUCKET or _REQUIRE_GIZA:
                 except Exception:
                     pass
                 bucket = ((getattr(bot, "AREA_INFO", {}) or {}).get("bucket") or "")
+        if _REQUIRE_BUCKET == "ALEXANDRIA" and bucket != "ALEXANDRIA":
+            # His bot only knows the word Alexandria. Amazon often prints the
+            # district instead ("Deliver to ... - \u0642\u0633\u0645 \u0628\u0627\u0628 \u0634\u0631\u0642\u064a"), which is still
+            # Alexandria. A header naming a Cairo or Giza place never passes.
+            txt = _area_header_text(page).lower()
+            alex_hit = any(k in txt for k in _ALEX_KEYS)
+            other_hit = any(k in txt for k in _GIZA_KEYS) or any(k in txt for k in _CAIRO_KEYS)
+            if alex_hit and not other_hit:
+                bot.AREA_INFO = {"bucket": _AREA_LABEL_IF_OTHER or "\u0627\u0644\u0625\u0633\u0643\u0646\u062f\u0631\u064a\u0629"}
+                print("AREA LABEL: %s -> %s (Alexandria district in the header)" % (bucket, bot.AREA_INFO["bucket"]))
+                bucket = bot.AREA_INFO["bucket"]
         if _REQUIRE_BUCKET and bucket != _REQUIRE_BUCKET:
             _abort_wrong_area(bucket, _area_header_text(page))
         if _REQUIRE_GIZA:
