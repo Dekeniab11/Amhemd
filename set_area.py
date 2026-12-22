@@ -228,18 +228,27 @@ def main():
         print("AREA SET: AMAZON_COOKIES is not a cookie jar")
         return 2
 
+    cdp_url = (os.environ.get("NOW_CDP_URL") or "").strip()
     with sync_playwright() as p:
-        browser = p.chromium.launch(
-            headless=True,
-            args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
-        )
-        context = browser.new_context(
-            user_agent=UA, locale="ar-EG",
-            viewport={"width": 412, "height": 915},
-            extra_http_headers={"Accept-Language": "ar-EG,ar;q=0.9,en-US;q=0.8"},
-        )
-        context.add_cookies(cookies)
-        page = context.new_page()
+        if cdp_url:
+            # Set the address inside the one shared browser, on the session the
+            # scan groups will use, instead of a browser of our own.
+            browser = p.chromium.connect_over_cdp(cdp_url)
+            context = browser.contexts[0] if browser.contexts else browser.new_context()
+            page = context.new_page()
+            print("AREA SET: attached to the shared browser at %s" % cdp_url)
+        else:
+            browser = p.chromium.launch(
+                headless=True,
+                args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+            )
+            context = browser.new_context(
+                user_agent=UA, locale="ar-EG",
+                viewport={"width": 412, "height": 915},
+                extra_http_headers={"Accept-Language": "ar-EG,ar;q=0.9,en-US;q=0.8"},
+            )
+            context.add_cookies(cookies)
+            page = context.new_page()
         page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
         try:
             page.goto("https://www.amazon.eg/?language=ar_AE", wait_until="domcontentloaded", timeout=45000)
@@ -277,7 +286,8 @@ def main():
             print("AREA SET: failed with %s" % type(e).__name__)
             return 5
         finally:
-            browser.close()
+            if not cdp_url:
+                browser.close()
 
 
 if __name__ == "__main__":
