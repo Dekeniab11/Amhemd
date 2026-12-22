@@ -2,14 +2,14 @@
   "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
-    "cats_done": 0,
+    "cats_done": 17,
     "cats_total": 17,
     "items": 0,
     "sent": 0,
     "max_disc": 0,
-    "session_healthy": false,
-    "run_id": "51149433721",
-    "stats_written_at": 1797967871,
+    "session_healthy": true,
+    "run_id": "51151697916",
+    "stats_written_at": 1797968518,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
