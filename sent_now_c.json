@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2313,
+    "items": 280,
     "sent": 0,
-    "max_disc": 56,
+    "max_disc": 48,
     "session_healthy": true,
-    "run_id": "51161390292",
-    "stats_written_at": 1797972131,
+    "run_id": "51160165137",
+    "stats_written_at": 1797971374,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -1284,5 +1284,21 @@
   "TITLE_ehrmann high protein pistach": {
     "price": 52.63,
     "ts": 1797966847
+  },
+  "ASIN_B0G1ZL42K8": {
+    "price": 30.75,
+    "ts": 1797972621
+  },
+  "PROD_B0G1ZL42K8": {
+    "price": 30.75,
+    "ts": 1797972621
+  },
+  "IMG_41lRgFChKgL": {
+    "price": 30.75,
+    "ts": 1797972621
+  },
+  "TITLE_مافا كيس بصل ذهبي، 1 كجم": {
+    "price": 30.75,
+    "ts": 1797972621
   }
 }
