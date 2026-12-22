@@ -963,19 +963,51 @@ def main():
         f"تكرار حر للخصم {REPEAT_HIGH_DISCOUNT_MIN}%–100%)..."
     )
 
+    profile_dir = (os.environ.get("NOW_PROFILE_DIR") or "").strip()
     with sync_playwright() as p:
-        browser = p.chromium.launch(
-            headless=True,
-            args=["--disable-blink-features=AutomationControlled", "--no-sandbox"]
-        )
-        context = browser.new_context(
-            user_agent="Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36",
-            locale="ar-EG",
-            viewport={"width": 412, "height": 915},
-            extra_http_headers={"Accept-Language": "ar-EG,ar;q=0.9,en-US;q=0.8"}
-        )
-        context.add_cookies(cookies)
-        page = context.new_page()
+        ua = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36"
+        if profile_dir:
+            # A persistent profile keeps and refreshes its own amazon.eg session,
+            # so the jar stops being the thing that has to be re-copied by hand.
+            # The workflow restores this directory from a cache before the run and
+            # saves it back afterwards; the jar is only a seed for an empty profile.
+            os.makedirs(profile_dir, exist_ok=True)
+            context = p.chromium.launch_persistent_context(
+                profile_dir,
+                headless=True,
+                args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+                user_agent=ua,
+                locale="ar-EG",
+                viewport={"width": 412, "height": 915},
+                extra_http_headers={"Accept-Language": "ar-EG,ar;q=0.9,en-US;q=0.8"},
+            )
+            browser = None
+            page = context.pages[0] if context.pages else context.new_page()
+            print(f"PROFILE: persistent profile at {profile_dir}")
+            try:
+                have = [c for c in context.cookies() if "amazon.eg" in str(c.get("domain", ""))]
+            except Exception:
+                have = []
+            if have:
+                print(f"PROFILE: {len(have)} amazon.eg cookies already stored, jar not applied")
+            elif cookies:
+                context.add_cookies(cookies)
+                print(f"PROFILE: profile was empty, seeded {len(cookies)} cookies from the jar")
+            else:
+                print("PROFILE: profile is empty and no jar was available")
+        else:
+            browser = p.chromium.launch(
+                headless=True,
+                args=["--disable-blink-features=AutomationControlled", "--no-sandbox"]
+            )
+            context = browser.new_context(
+                user_agent=ua,
+                locale="ar-EG",
+                viewport={"width": 412, "height": 915},
+                extra_http_headers={"Accept-Language": "ar-EG,ar;q=0.9,en-US;q=0.8"}
+            )
+            context.add_cookies(cookies)
+            page = context.new_page()
         page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
 
         no_repeat_asins = build_no_repeat_asins(page)
@@ -1248,7 +1280,10 @@ def main():
 
             idx += 1
 
-        browser.close()
+        if browser is not None:
+            browser.close()
+        else:
+            context.close()
 
     print(f"\n🏁 انتهت مجموعة [{SCAN_GROUP.upper()}] بعد فحص {idx} من أصل {len(ordered_targets)} قسم.")
     save_stats(
