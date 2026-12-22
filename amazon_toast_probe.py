@@ -7,7 +7,7 @@ import time
 
 from playwright.sync_api import sync_playwright
 
-from amazon_now_bot import EXTRACT_JS, SCROLL_JS
+from amazon_now_bot import EXTRACT_JS, SCROLL_JS, parse_playwright_cookies
 
 URL = ("https://www.amazon.eg/tez/browse/search?qcbrand=sAuWWBROaG"
        "&searchKeyword=%D8%AA%D9%88%D8%B3%D8%AA")
@@ -31,8 +31,9 @@ def main():
     if not raw:
         print("PROBE: no jar")
         return 2
-    cookies = json.loads(raw)
-    print("PROBE: jar cookies = %d" % len(cookies))
+    cookies = parse_playwright_cookies(raw)
+    print("PROBE: jar cookies after parse = %d" % len(cookies))
+    print("PROBE: names = %s" % [c["name"] for c in cookies])
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True,
                                     args=["--disable-blink-features=AutomationControlled", "--no-sandbox"])
