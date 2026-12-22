@@ -218,15 +218,17 @@ def claim_item(bot, round_id, item_key, ttl_hours=6):
     return won["ok"]
 
 
-def cooldown_last(bot, item_key, hours=24):
-    """Last global cooldown stamp for item_key, pruning entries older than hours.
+def cooldown_claim(bot, item_key, hours=24):
+    """Claim a bot-wide cooldown window for item_key; True only for the winner.
 
-    Used by the Amazon Now bot for a product that must go out at most once per
-    24 h across every area: all area runs read and write this one document.
+    Read, check and write happen inside one mutator, and update_store re-applies
+    it on a conflict, so two area scans starting at the same moment cannot both
+    win: the second one re-reads the freshly written stamp and loses. Anything
+    older than the window is pruned as we go. The same shape as claim_item.
     """
     key = str(item_key)
     now = time.time()
-    seen = {"ts": 0.0}
+    won = {"ok": False}
 
     def mutator(store):
         bucket = bot_bucket(store, bot)
@@ -237,36 +239,25 @@ def cooldown_last(bot, item_key, hours=24):
                 ts = float(v)
             except (TypeError, ValueError):
                 continue
-            if k == key:
-                seen["ts"] = ts
             if (now - ts) < hours * 3600:
                 keep[k] = ts
-        changed = len(keep) != len(cools)
+        if key in keep:
+            won["ok"] = False
+            if len(keep) != len(cools):
+                bucket["cooldowns"] = keep
+                return True
+            return False
+        keep[key] = now
         bucket["cooldowns"] = keep
-        return changed
-
-    update_store(mutator)
-    return seen["ts"]
-
-
-def cooldown_mark(bot, item_key):
-    """Stamp item_key as just sent, for the shared per-bot cooldown window."""
-    key = str(item_key)
-    now = time.time()
-
-    def mutator(store):
-        bucket = bot_bucket(store, bot)
-        cools = dict(bucket.get("cooldowns") or {})
-        cools[key] = now
-        bucket["cooldowns"] = cools
+        won["ok"] = True
         return True
 
     try:
         update_store(mutator)
-        return True
     except Exception as e:
-        warn(f"{bot}: could not record cooldown for {key} ({type(e).__name__})")
+        warn(f"{bot}: could not claim cooldown for {key} ({type(e).__name__}); not sending it")
         return False
+    return won["ok"]
 
 
 # ------------------------------------------------------------------ telegram
