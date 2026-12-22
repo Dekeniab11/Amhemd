@@ -134,6 +134,24 @@ def main():
             print("AREA SET: picker trigger = %s" % (opened or "not found"))
             if not opened:
                 print("AREA SET: could not open the address picker")
+                try:
+                    dump = page.evaluate(
+                        "() => { const out = [];"
+                        " const els = document.querySelectorAll('a,button,div[role=button],input');"
+                        " for (const e of els) {"
+                        "   const id = e.id || ''; const al = e.getAttribute('aria-label') || '';"
+                        "   const cs = e.getAttribute('data-csa-c-content-id') || '';"
+                        "   const tx = (e.innerText || '').trim().slice(0, 40);"
+                        "   if (!(id || al || cs || tx)) continue;"
+                        "   if (!/loc|glow|deliver|address|عنوان|توصيل|تسليم/i.test(id + al + cs + tx)) continue;"
+                        "   out.push([e.tagName, id, al, cs, tx]);"
+                        "   if (out.length >= 12) break; }"
+                        " return out; }"
+                    ) or []
+                    for row in dump:
+                        print("AREA SET: candidate = %s" % mask(" | ".join([str(x) for x in row])))
+                except Exception as e:
+                    print("AREA SET: dump failed with %s" % type(e).__name__)
                 return 3
             time.sleep(2.5)
 
