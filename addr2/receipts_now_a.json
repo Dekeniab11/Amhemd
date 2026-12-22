@@ -1,37 +1,37 @@
 {
- "ts": 1797961321,
+ "ts": 1797963132,
  "receipts": [
   {
-   "ts": 1797960909,
+   "ts": 1797962712,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Norica Garlic Powder\n💰 28.2 جنيه بدل 70\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN4XL1R",
    "photo": true,
-   "message_id": 4441
+   "message_id": 4466
   },
   {
-   "ts": 1797960909,
+   "ts": 1797962712,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Norica Garlic Powder\n💰 28.2 جنيه بدل 70\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN4XL1R",
    "photo": true,
-   "message_id": 28894
+   "message_id": 28924
   },
   {
-   "ts": 1797961156,
+   "ts": 1797963059,
    "status": 200,
    "chat": "496",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Waterkind Electrolyte Sparkling Drink\n💰 25.2 جنيه بدل 40\n🏷 القسم: قسم ناو (223612209031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FXH2PZ4Q",
+   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 4445
+   "message_id": 4468
   },
   {
-   "ts": 1797961157,
+   "ts": 1797963060,
    "status": 200,
    "chat": "027",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Waterkind Electrolyte Sparkling Drink\n💰 25.2 جنيه بدل 40\n🏷 القسم: قسم ناو (223612209031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FXH2PZ4Q",
+   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 28899
+   "message_id": 28926
   }
  ]
 }
