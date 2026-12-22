@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2202,
-    "sent": 1,
+    "items": 2312,
+    "sent": 3,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "51091079803",
-    "stats_written_at": 1797952758,
+    "run_id": "51097991151",
+    "stats_written_at": 1797954573,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -734,15 +734,15 @@
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797952366
+    "ts": 1797954151
   },
   "PROD_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797952366
+    "ts": 1797954151
   },
   "IMG_21cKQeRB24L": {
     "price": 28.2,
-    "ts": 1797952366
+    "ts": 1797954151
   },
   "TITLE_norica garlic powder": {
     "price": 28.2,
@@ -830,7 +830,7 @@
   },
   "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
     "price": 28.2,
-    "ts": 1797952366
+    "ts": 1797954151
   },
   "TITLE_ليمون اجروفيت 250 جرام، مصر": {
     "price": 13.5,
@@ -963,5 +963,37 @@
   "TITLE_لاروش بوزيه أنثيليوس يو في م": {
     "price": 697.24,
     "ts": 1797948878
+  },
+  "ASIN_B09MKDQKCN": {
+    "price": 329.78,
+    "ts": 1797954414
+  },
+  "PROD_B09MKDQKCN": {
+    "price": 329.78,
+    "ts": 1797954414
+  },
+  "IMG_41pZsQMeA1L": {
+    "price": 329.78,
+    "ts": 1797954414
+  },
+  "TITLE_هيرو بيبي نيوتراسينس 2 400 ج": {
+    "price": 329.78,
+    "ts": 1797954414
+  },
+  "ASIN_B07T2CBVZD": {
+    "price": 77.12,
+    "ts": 1797954417
+  },
+  "PROD_B07T2CBVZD": {
+    "price": 77.12,
+    "ts": 1797954417
+  },
+  "IMG_413ChOhn9AL": {
+    "price": 77.12,
+    "ts": 1797954417
+  },
+  "TITLE_بلسم للاطفال من جونسون 300 م": {
+    "price": 77.12,
+    "ts": 1797954417
   }
 }
