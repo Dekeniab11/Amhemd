@@ -799,15 +799,15 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1797970274
+    "ts": 1797972817
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1797970274
+    "ts": 1797972817
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1797970274
+    "ts": 1797972817
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
@@ -960,5 +960,9 @@
   "TITLE_ehrmann high protein pistach": {
     "price": 52.63,
     "ts": 1797972673
+  },
+  "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
+    "price": 64,
+    "ts": 1797972817
   }
 }
