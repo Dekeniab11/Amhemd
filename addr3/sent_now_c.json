@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2516,
-    "sent": 2,
+    "items": 2575,
+    "sent": 5,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50893534728",
-    "stats_written_at": 1797886264,
+    "run_id": "50984438887",
+    "stats_written_at": 1797920147,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -158,19 +158,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797885884
+    "ts": 1797919774
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797885884
+    "ts": 1797919774
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797885884
+    "ts": 1797919774
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797885884
+    "ts": 1797919774
   },
   "ASIN_B0FWCTW563": {
     "price": 45.75,
@@ -1019,5 +1019,69 @@
   "TITLE_johnson s baby conditioner g": {
     "price": 77.12,
     "ts": 1797877091
+  },
+  "ASIN_B09NW4H146": {
+    "price": 165.01,
+    "ts": 1797919454
+  },
+  "PROD_B09NW4H146": {
+    "price": 165.01,
+    "ts": 1797919454
+  },
+  "IMG_41Aod6jWXSL": {
+    "price": 165.01,
+    "ts": 1797919454
+  },
+  "TITLE_entemah french press coffee ": {
+    "price": 165.01,
+    "ts": 1797919454
+  },
+  "ASIN_B09H6LZR7Y": {
+    "price": 20.85,
+    "ts": 1797919455
+  },
+  "PROD_B09H6LZR7Y": {
+    "price": 20.85,
+    "ts": 1797919455
+  },
+  "IMG_41RudQSuHFL": {
+    "price": 20.85,
+    "ts": 1797919455
+  },
+  "TITLE_other fresh keeping bags foo": {
+    "price": 20.85,
+    "ts": 1797919455
+  },
+  "ASIN_B0G1ZGGVNW": {
+    "price": 82.5,
+    "ts": 1797919537
+  },
+  "PROD_B0G1ZGGVNW": {
+    "price": 82.5,
+    "ts": 1797919537
+  },
+  "IMG_31euPQrgKcL": {
+    "price": 82.5,
+    "ts": 1797919537
+  },
+  "TITLE_pico black seed honey": {
+    "price": 82.5,
+    "ts": 1797919537
+  },
+  "ASIN_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1797919994
+  },
+  "PROD_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1797919994
+  },
+  "IMG_31crP8RQYrL": {
+    "price": 92.57,
+    "ts": 1797919994
+  },
+  "TITLE_johnson s baby bath sleep ti": {
+    "price": 92.57,
+    "ts": 1797919994
   }
 }

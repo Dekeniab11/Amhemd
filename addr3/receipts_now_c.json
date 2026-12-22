@@ -1,4 +1,85 @@
 {
- "ts": 1797918355,
- "receipts": []
+ "ts": 1797920147,
+ "receipts": [
+  {
+   "ts": 1797919453,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Entemah French Press Coffee Maker, Coffee Press with Heat Resistant Thickened Borosilicate Glass, 12oz(350ml) French press pot\n💰 165.01 جنيه بدل 264\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09NW4H146",
+   "photo": true,
+   "message_id": 4307
+  },
+  {
+   "ts": 1797919454,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Entemah French Press Coffee Maker, Coffee Press with Heat Resistant Thickened Borosilicate Glass, 12oz(350ml) French press pot\n💰 165.01 جنيه بدل 264\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09NW4H146",
+   "photo": true,
+   "message_id": 28680
+  },
+  {
+   "ts": 1797919454,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 48% في أمازون ناو\n📦 Other Fresh Keeping Bags Food Cover, Reusable Bowl Covers Stretch Lids for Food Containers, Elastic Storage for Meal Prep Dish Plate, Family Outdoor Picnic Transparent\n💰 20.85 جنيه بدل 39.99\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09H6LZR7Y",
+   "photo": true,
+   "message_id": 4308
+  },
+  {
+   "ts": 1797919455,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 48% في أمازون ناو\n📦 Other Fresh Keeping Bags Food Cover, Reusable Bowl Covers Stretch Lids for Food Containers, Elastic Storage for Meal Prep Dish Plate, Family Outdoor Picnic Transparent\n💰 20.85 جنيه بدل 39.99\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09H6LZR7Y",
+   "photo": true,
+   "message_id": 28681
+  },
+  {
+   "ts": 1797919537,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Pico Black Seed Honey\n💰 82.5 جنيه بدل 127\n🏷 القسم: المربى والعسل والسبريد (Jams, Honey & Spreads)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZGGVNW",
+   "photo": true,
+   "message_id": 4309
+  },
+  {
+   "ts": 1797919537,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Pico Black Seed Honey\n💰 82.5 جنيه بدل 127\n🏷 القسم: المربى والعسل والسبريد (Jams, Honey & Spreads)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZGGVNW",
+   "photo": true,
+   "message_id": 28682
+  },
+  {
+   "ts": 1797919774,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
+   "photo": true,
+   "message_id": 4312
+  },
+  {
+   "ts": 1797919774,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
+   "photo": true,
+   "message_id": 28685
+  },
+  {
+   "ts": 1797919994,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 JOHNSON’S Baby Bath, Sleep Time, 300ml | Gentle Formula with Lavender and Chamomile to Help Calm and Relax Your Baby, Soothing Nighttime Bath for a Peaceful Sleep\n💰 92.57 جنيه بدل 146\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJJNGWH",
+   "photo": true,
+   "message_id": 4314
+  },
+  {
+   "ts": 1797919994,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 JOHNSON’S Baby Bath, Sleep Time, 300ml | Gentle Formula with Lavender and Chamomile to Help Calm and Relax Your Baby, Soothing Nighttime Bath for a Peaceful Sleep\n💰 92.57 جنيه بدل 146\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJJNGWH",
+   "photo": true,
+   "message_id": 28687
+  }
+ ]
 }
