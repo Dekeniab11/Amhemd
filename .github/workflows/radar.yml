@@ -13,6 +13,10 @@ env:
   MIN_DISCOUNT_PERCENT: "35"
   REPEAT_HIGH_DISCOUNT_MIN: "60"
   MAX_RUN_SECONDS: "1140"
+  # Shared private store (SUBS_REPO) also holds the bot-wide 24 h cooldown for
+  # ASINs that must not repeat across areas, not just the chat targets.
+  SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
+  SUBS_REPO: Dekeniab11/radar-subscribers
 jobs:
   scan:
     runs-on: ubuntu-latest
