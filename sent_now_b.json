@@ -4,12 +4,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1859,
+    "items": 2019,
     "sent": 1,
     "max_disc": 62,
     "session_healthy": true,
-    "run_id": "51161390292",
-    "stats_written_at": 1797972005,
+    "run_id": "51155869711",
+    "stats_written_at": 1797971004,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -159,15 +159,15 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1797971894
+    "ts": 1797972679
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1797971894
+    "ts": 1797972679
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1797971894
+    "ts": 1797972679
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
@@ -575,6 +575,6 @@
   },
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
-    "ts": 1797971894
+    "ts": 1797972679
   }
 }
