@@ -928,5 +928,37 @@
   "TITLE_bobana bobana coffee scrub 3": {
     "price": 54.21,
     "ts": 1797966050
+  },
+  "ASIN_B0FPFRV3WQ": {
+    "price": 52.63,
+    "ts": 1797966118
+  },
+  "PROD_B0FPFRV3WQ": {
+    "price": 52.63,
+    "ts": 1797966118
+  },
+  "IMG_41vPr+ojnmL": {
+    "price": 52.63,
+    "ts": 1797966118
+  },
+  "TITLE_ehrmann high protein pistach": {
+    "price": 52.63,
+    "ts": 1797966118
+  },
+  "ASIN_B0G1ZFLCB9": {
+    "price": 23.98,
+    "ts": 1797966167
+  },
+  "PROD_B0G1ZFLCB9": {
+    "price": 23.98,
+    "ts": 1797966167
+  },
+  "IMG_41ZR20ZGK9L": {
+    "price": 23.98,
+    "ts": 1797966167
+  },
+  "TITLE_brunch brown square toast": {
+    "price": 23.98,
+    "ts": 1797966167
   }
 }
