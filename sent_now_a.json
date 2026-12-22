@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2190,
+    "items": 2216,
     "sent": 1,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51186853210",
-    "stats_written_at": 1797979327,
+    "run_id": "51184896791",
+    "stats_written_at": 1797978904,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0FWCVN1R9": {
     "price": 59.75,
@@ -798,19 +799,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1797979258
+    "ts": 1797978833
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1797979258
+    "ts": 1797978833
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1797979258
+    "ts": 1797978833
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
-    "ts": 1797979258
+    "ts": 1797975674
   },
   "ASIN_B08WJMNDNB": {
     "price": 212.86,
@@ -930,18 +931,22 @@
   },
   "ASIN_B08WJNHQYV": {
     "price": 17,
-    "ts": 1797977118
+    "ts": 1797977600
   },
   "PROD_B08WJNHQYV": {
     "price": 17,
-    "ts": 1797977118
+    "ts": 1797977600
   },
   "IMG_41B0IzPoKbL": {
     "price": 17,
-    "ts": 1797977118
+    "ts": 1797977600
   },
   "TITLE_el maleka elbow pasta": {
     "price": 17,
-    "ts": 1797977118
+    "ts": 1797977600
+  },
+  "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
+    "price": 64,
+    "ts": 1797978833
   }
 }
