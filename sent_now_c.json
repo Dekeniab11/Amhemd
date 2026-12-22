@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2440,
+    "items": 2500,
     "sent": 0,
-    "max_disc": 68,
+    "max_disc": 58,
     "session_healthy": true,
-    "run_id": "51122411936",
-    "stats_written_at": 1797961752,
+    "run_id": "51118437632",
+    "stats_written_at": 1797960269,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -1175,50 +1174,66 @@
   },
   "ASIN_B0FY2TYKZT": {
     "price": 89.07,
-    "ts": 1797955774
+    "ts": 1797955894
   },
   "PROD_B0FY2TYKZT": {
     "price": 89.07,
-    "ts": 1797955774
+    "ts": 1797955894
   },
   "IMG_41n2qUmogcL": {
     "price": 89.07,
-    "ts": 1797955774
+    "ts": 1797955894
   },
-  "TITLE_fresh farm chicken grilled m": {
+  "TITLE_وجبة دجاج مشوية من فريش فارم": {
     "price": 89.07,
-    "ts": 1797955774
+    "ts": 1797955894
+  },
+  "ASIN_B0G3VD6K1V": {
+    "price": 24.85,
+    "ts": 1797956042
+  },
+  "PROD_B0G3VD6K1V": {
+    "price": 24.85,
+    "ts": 1797956042
+  },
+  "IMG_31j2o9jkrkL": {
+    "price": 24.85,
+    "ts": 1797956042
+  },
+  "TITLE_سلطة كرنب مقطع مشكلة من فريش": {
+    "price": 24.85,
+    "ts": 1797956042
   },
   "ASIN_B0G1ZFXCXR": {
     "price": 52.5,
-    "ts": 1797955938
+    "ts": 1797956044
   },
   "PROD_B0G1ZFXCXR": {
     "price": 52.5,
-    "ts": 1797955938
+    "ts": 1797956044
   },
   "IMG_41isfoVxOGL": {
     "price": 52.5,
-    "ts": 1797955938
+    "ts": 1797956044
   },
-  "TITLE_mafa mixed capsicum 1 kg": {
+  "TITLE_مافا فليفلة مشكلة 1 كجم": {
     "price": 52.5,
-    "ts": 1797955938
+    "ts": 1797956044
   },
-  "ASIN_B0HLFJGQM6": {
-    "price": 47.5,
-    "ts": 1797958285
+  "ASIN_B09QJ7PTJG": {
+    "price": 28.08,
+    "ts": 1797961687
   },
-  "PROD_B0HLFJGQM6": {
-    "price": 47.5,
-    "ts": 1797958285
+  "PROD_B09QJ7PTJG": {
+    "price": 28.08,
+    "ts": 1797961687
   },
-  "IMG_31qWRSgwS7L": {
-    "price": 47.5,
-    "ts": 1797958285
+  "IMG_21uDktqZTTL": {
+    "price": 28.08,
+    "ts": 1797961687
   },
-  "TITLE_yareen local bananas": {
-    "price": 47.5,
-    "ts": 1797958285
+  "TITLE_agp 13277 قلم جيل من ام جى ب": {
+    "price": 28.08,
+    "ts": 1797961687
   }
 }
