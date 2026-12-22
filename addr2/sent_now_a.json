@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2200,
+    "items": 2194,
     "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51143055647",
-    "stats_written_at": 1797966714,
+    "run_id": "51149562383",
+    "stats_written_at": 1797968542,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -782,35 +782,35 @@
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797966305
+    "ts": 1797968118
   },
   "PROD_B0FKN4XL1R": {
     "price": 28.2,
-    "ts": 1797966305
+    "ts": 1797968118
   },
   "IMG_21cKQeRB24L": {
     "price": 28.2,
-    "ts": 1797966305
+    "ts": 1797968118
   },
   "TITLE_norica garlic powder": {
     "price": 28.2,
-    "ts": 1797966305
+    "ts": 1797968118
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1797966645
+    "ts": 1797968471
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1797966645
+    "ts": 1797968471
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1797966645
+    "ts": 1797968471
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
-    "ts": 1797966645
+    "ts": 1797968471
   },
   "ASIN_B08WJMNDNB": {
     "price": 212.86,
