@@ -1,21 +1,4 @@
 {
- "ts": 1798038755,
- "receipts": [
-  {
-   "ts": 1798038545,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 74% في أمازون ناو 🔁\n📦 Chupa Chups Melody Pops\n💰 18 جنيه بدل 68\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DW13GWHT",
-   "photo": true,
-   "message_id": 4773
-  },
-  {
-   "ts": 1798038546,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 74% في أمازون ناو 🔁\n📦 Chupa Chups Melody Pops\n💰 18 جنيه بدل 68\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DW13GWHT",
-   "photo": true,
-   "message_id": 29377
-  }
- ]
+ "ts": 1798040516,
+ "receipts": []
 }
