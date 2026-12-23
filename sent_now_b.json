@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2075,
-    "sent": 1,
-    "max_disc": 74,
+    "items": 1884,
+    "sent": 0,
+    "max_disc": 55,
     "session_healthy": true,
-    "run_id": "51321286080",
-    "stats_written_at": 1798026095,
+    "run_id": "51326834019",
+    "stats_written_at": 1798027895,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B085D3QHQX": {
     "price": 28.5,
@@ -622,18 +623,66 @@
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798027499
+    "ts": 1798025714
   },
   "PROD_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798027499
+    "ts": 1798025714
   },
   "IMG_31RIQ2qB2jL": {
     "price": 18,
-    "ts": 1798027499
+    "ts": 1798025714
   },
   "TITLE_chupa chups melody pops": {
     "price": 18,
-    "ts": 1798027499
+    "ts": 1798025714
+  },
+  "ASIN_B08X5YTBFW": {
+    "price": 28.5,
+    "ts": 1798026290
+  },
+  "PROD_B08X5YTBFW": {
+    "price": 28.5,
+    "ts": 1798026290
+  },
+  "IMG_318B51FokDL": {
+    "price": 28.5,
+    "ts": 1798026290
+  },
+  "TITLE_فرشاة اسنان للكبار انتردنت م": {
+    "price": 28.5,
+    "ts": 1798026290
+  },
+  "ASIN_B0BKL3LND8": {
+    "price": 19.99,
+    "ts": 1798026374
+  },
+  "PROD_B0BKL3LND8": {
+    "price": 19.99,
+    "ts": 1798026374
+  },
+  "IMG_41mSma8Xp0L": {
+    "price": 19.99,
+    "ts": 1798026374
+  },
+  "TITLE_كادبوري لوح شوكولاتة اوريو م": {
+    "price": 19.99,
+    "ts": 1798026374
+  },
+  "ASIN_B0D9FD9V9C": {
+    "price": 89.36,
+    "ts": 1798026570
+  },
+  "PROD_B0D9FD9V9C": {
+    "price": 89.36,
+    "ts": 1798026570
+  },
+  "IMG_41UPeFjMDkL": {
+    "price": 89.36,
+    "ts": 1798026570
+  },
+  "TITLE_حبوب أرز بدون حليب من هيرو ب": {
+    "price": 89.36,
+    "ts": 1798026570
   }
 }
