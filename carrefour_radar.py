@@ -42,8 +42,14 @@ MIN_DISCOUNT = int((os.environ.get("MIN_DISCOUNT_PERCENT") or "30").strip())
 MAX_RUN_SECONDS = int((os.environ.get("MAX_RUN_SECONDS") or "900").strip())
 MAX_PAGES = int((os.environ.get("MAX_PAGES_PER_TARGET") or "5").strip())
 # When Carrefour answers with its anti-bot page, the area gets one more go in a
-# fresh browser context after this many seconds (never past the round clock).
-BLOCKED_BACKOFF_SECONDS = int((os.environ.get("BLOCKED_BACKOFF_SECONDS") or "45").strip())
+# fresh browser context, but not straight away: a 45-second pause was tried on
+# 2026-12-23 and the wall was still there, so the retry now waits several minutes
+# for the throttle to move on. The wait and the retry may run past MAX_RUN_SECONDS,
+# up to RETRY_EXTRA_SECONDS beyond it, and a retry always keeps MIN_RETRY_SECONDS
+# of room, so a refused zone can never push a round out of its hourly slot.
+BLOCKED_RETRY_DELAY_SECONDS = int((os.environ.get("BLOCKED_RETRY_DELAY_SECONDS") or "540").strip())
+RETRY_EXTRA_SECONDS = int((os.environ.get("RETRY_EXTRA_SECONDS") or "600").strip())
+MIN_RETRY_SECONDS = int((os.environ.get("MIN_RETRY_SECONDS") or "240").strip())
 # A product whose send keeps failing is retried for this many rounds, then
 # parked in the state with the count kept, so it cannot loop forever.
 MAX_RETRIES = int((os.environ.get("MAX_SEND_RETRIES") or "3").strip())
@@ -186,8 +192,12 @@ START_TS = time.time()
 PAGES_WALKED = 0
 
 
+# The normal deadline, raised for the length of a retry attempt only.
+DEADLINE = [MAX_RUN_SECONDS]
+
+
 def time_up():
-    return (time.time() - START_TS) > MAX_RUN_SECONDS
+    return (time.time() - START_TS) > DEADLINE[0]
 
 
 def load_state():
@@ -668,6 +678,7 @@ def scan_main():
             if not ok():
                 break
             before = sum(per_area.values())
+            retried = False
             for attempt in (1, 2):
                 stats["blocked"] = False
                 page = open_area(browser, area)
@@ -695,11 +706,18 @@ def scan_main():
                         stats["empty_areas"].append(area["name"])
                     break
                 stats["blocked_retries"] += 1
-                left = MAX_RUN_SECONDS - (time.time() - START_TS)
-                backoff = int(min(BLOCKED_BACKOFF_SECONDS, max(0, left - 90)))
+                retried = True
+                left = (MAX_RUN_SECONDS + RETRY_EXTRA_SECONDS) - (time.time() - START_TS)
+                wait = int(min(BLOCKED_RETRY_DELAY_SECONDS,
+                               max(0, left - MIN_RETRY_SECONDS)))
                 print(f"area {area['name']}: {reason} on attempt {attempt}, "
-                      f"retrying once in {backoff}s with a fresh browser context")
-                time.sleep(backoff)
+                      f"retrying once in {wait}s with a fresh browser context")
+                time.sleep(wait)
+                DEADLINE[0] = MAX_RUN_SECONDS + RETRY_EXTRA_SECONDS
+            if retried:
+                # The extension belongs to the retry attempt, not to the rest of
+                # the group's work.
+                DEADLINE[0] = MAX_RUN_SECONDS
 
         # 2) Deep catalog sweep: one area per round, rotating through the slice.
         if mine and ok():
