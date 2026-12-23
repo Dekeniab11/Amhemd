@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
@@ -350,15 +351,15 @@
   },
   "ASIN_B0CM1DHQMY": {
     "price": 55,
-    "ts": 1797831765
+    "ts": 1797999938
   },
   "PROD_B0CM1DHQMY": {
     "price": 55,
-    "ts": 1797831765
+    "ts": 1797999938
   },
   "IMG_41GTn-KuB5L": {
     "price": 55,
-    "ts": 1797831765
+    "ts": 1797999938
   },
   "TITLE_classic cookies": {
     "price": 55,
@@ -575,5 +576,9 @@
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
     "ts": 1797999349
+  },
+  "TITLE_بسكويت كلاسيك كوكيز برقائق ا": {
+    "price": 55,
+    "ts": 1797999938
   }
 }
