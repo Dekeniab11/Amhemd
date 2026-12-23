@@ -1,4 +1,37 @@
 {
- "ts": 1798041202,
- "receipts": []
+ "ts": 1798042807,
+ "receipts": [
+  {
+   "ts": 1798042151,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Ehrmann High Protein Pistachio Drink - 330 ml\n💰 73.68 جنيه بدل 120\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FPFRV3WQ",
+   "photo": true,
+   "message_id": 4792
+  },
+  {
+   "ts": 1798042152,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Ehrmann High Protein Pistachio Drink - 330 ml\n💰 73.68 جنيه بدل 120\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FPFRV3WQ",
+   "photo": true,
+   "message_id": 29403
+  },
+  {
+   "ts": 1798042449,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 47% في أمازون ناو\n📦 ليمون من فريش سورس، 500 جرام\n💰 31.5 جنيه بدل 59\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G64JQLM9",
+   "photo": true,
+   "message_id": 4795
+  },
+  {
+   "ts": 1798042450,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 47% في أمازون ناو\n📦 ليمون من فريش سورس، 500 جرام\n💰 31.5 جنيه بدل 59\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G64JQLM9",
+   "photo": true,
+   "message_id": 29408
+  }
+ ]
 }
