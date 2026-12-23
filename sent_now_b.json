@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1879,
+    "items": 2078,
     "sent": 0,
-    "max_disc": 55,
+    "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51371511990",
-    "stats_written_at": 1798041097,
+    "run_id": "51369350710",
+    "stats_written_at": 1798040513,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B085D3QHQX": {
     "price": 28.5,
@@ -637,52 +636,20 @@
     "price": 18,
     "ts": 1798038877
   },
-  "ASIN_B08X5YTBFW": {
-    "price": 28.5,
-    "ts": 1798039460
-  },
-  "PROD_B08X5YTBFW": {
-    "price": 28.5,
-    "ts": 1798039460
-  },
-  "IMG_318B51FokDL": {
-    "price": 28.5,
-    "ts": 1798039460
-  },
-  "TITLE_فرشاة اسنان للكبار انتردنت م": {
-    "price": 28.5,
-    "ts": 1798039460
-  },
-  "ASIN_B0D9FD9V9C": {
-    "price": 89.36,
-    "ts": 1798039728
-  },
-  "PROD_B0D9FD9V9C": {
-    "price": 89.36,
-    "ts": 1798039728
-  },
-  "IMG_41UPeFjMDkL": {
-    "price": 89.36,
-    "ts": 1798039728
-  },
-  "TITLE_حبوب أرز بدون حليب من هيرو ب": {
-    "price": 89.36,
-    "ts": 1798039728
-  },
   "ASIN_B0FPFRV3WQ": {
     "price": 73.68,
-    "ts": 1798042016
+    "ts": 1798042002
   },
   "PROD_B0FPFRV3WQ": {
     "price": 73.68,
-    "ts": 1798042016
+    "ts": 1798042002
   },
   "IMG_41vPr+ojnmL": {
     "price": 73.68,
-    "ts": 1798042016
+    "ts": 1798042002
   },
   "TITLE_ehrmann high protein pistach": {
     "price": 73.68,
-    "ts": 1798042016
+    "ts": 1798042002
   }
 }
