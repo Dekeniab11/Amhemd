@@ -1,4 +1,21 @@
 {
- "ts": 1797991996,
- "receipts": []
+ "ts": 1797993821,
+ "receipts": [
+  {
+   "ts": 1797993386,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 El Abd Plain Coffee\n💰 109.24 جنيه بدل 192.5\n🏷 القسم: القهوة والشاي\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GY97MPT2",
+   "photo": true,
+   "message_id": 4608
+  },
+  {
+   "ts": 1797993386,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 El Abd Plain Coffee\n💰 109.24 جنيه بدل 192.5\n🏷 القسم: القهوة والشاي\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GY97MPT2",
+   "photo": true,
+   "message_id": 29125
+  }
+ ]
 }

@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2467,
-    "sent": 0,
+    "items": 2475,
+    "sent": 1,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51223719594",
-    "stats_written_at": 1797991996,
+    "run_id": "51228630603",
+    "stats_written_at": 1797993821,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -1299,5 +1299,21 @@
   "TITLE_mafa golden oniona": {
     "price": 30.75,
     "ts": 1797973682
+  },
+  "ASIN_B0GY97MPT2": {
+    "price": 109.24,
+    "ts": 1797993386
+  },
+  "PROD_B0GY97MPT2": {
+    "price": 109.24,
+    "ts": 1797993386
+  },
+  "IMG_51Clj2zspWL": {
+    "price": 109.24,
+    "ts": 1797993386
+  },
+  "TITLE_el abd plain coffee": {
+    "price": 109.24,
+    "ts": 1797993386
   }
 }
