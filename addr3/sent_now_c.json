@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2489,
-    "sent": 0,
-    "max_disc": 59,
+    "items": 2515,
+    "sent": 2,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51262549070",
-    "stats_written_at": 1798006783,
+    "run_id": "51267549658",
+    "stats_written_at": 1798008627,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -478,15 +478,15 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797934432
+    "ts": 1798008257
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797934432
+    "ts": 1798008257
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797934432
+    "ts": 1798008257
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
@@ -1122,7 +1122,7 @@
   },
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
-    "ts": 1797934432
+    "ts": 1798008257
   },
   "ASIN_B0G3V8FMSD": {
     "price": 15,
@@ -1315,5 +1315,21 @@
   "TITLE_قهوة سادة فاتحة من العبد، 20": {
     "price": 109.24,
     "ts": 1797991972
+  },
+  "ASIN_B0HLFJGQM6": {
+    "price": 47.5,
+    "ts": 1798008255
+  },
+  "PROD_B0HLFJGQM6": {
+    "price": 47.5,
+    "ts": 1798008255
+  },
+  "IMG_31qWRSgwS7L": {
+    "price": 47.5,
+    "ts": 1798008255
+  },
+  "TITLE_يارين لوكال باناناز": {
+    "price": 47.5,
+    "ts": 1798008255
   }
 }
