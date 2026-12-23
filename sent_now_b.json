@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2047,
-    "sent": 1,
-    "max_disc": 74,
+    "items": 1844,
+    "sent": 0,
+    "max_disc": 55,
     "session_healthy": true,
-    "run_id": "51449434687",
-    "stats_written_at": 1798064292,
+    "run_id": "51455422705",
+    "stats_written_at": 1798066305,
     "stats_source": "bot",
-    "area": "الجيزة"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0G1YPVLD8": {
     "price": 44.06,
@@ -582,19 +583,19 @@
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798065717
+    "ts": 1798063918
   },
   "PROD_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798065717
+    "ts": 1798063918
   },
   "IMG_31RIQ2qB2jL": {
     "price": 18,
-    "ts": 1798065717
+    "ts": 1798063918
   },
   "TITLE_chupa chups melody pops cola": {
     "price": 18,
-    "ts": 1798065717
+    "ts": 1798063918
   },
   "ASIN_B0FPFRV3WQ": {
     "price": 73.68,
