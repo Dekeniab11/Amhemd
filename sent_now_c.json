@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2265,
-    "sent": 0,
-    "max_disc": 50,
+    "items": 2503,
+    "sent": 1,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51371511990",
-    "stats_written_at": 1798041204,
+    "run_id": "51369350710",
+    "stats_written_at": 1798040630,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -1316,5 +1315,37 @@
   "TITLE_el abd plain coffee": {
     "price": 109.24,
     "ts": 1797993386
+  },
+  "ASIN_B0G3VD6KC4": {
+    "price": 21.75,
+    "ts": 1798041738
+  },
+  "PROD_B0G3VD6KC4": {
+    "price": 21.75,
+    "ts": 1798041738
+  },
+  "IMG_31gcxr7N82L": {
+    "price": 21.75,
+    "ts": 1798041738
+  },
+  "TITLE_fresh pick tomato": {
+    "price": 21.75,
+    "ts": 1798041738
+  },
+  "ASIN_B0FPFRV3WQ": {
+    "price": 73.68,
+    "ts": 1798041747
+  },
+  "PROD_B0FPFRV3WQ": {
+    "price": 73.68,
+    "ts": 1798041747
+  },
+  "IMG_41vPr+ojnmL": {
+    "price": 73.68,
+    "ts": 1798041747
+  },
+  "TITLE_ehrmann high protein pistach": {
+    "price": 73.68,
+    "ts": 1798041747
   }
 }
