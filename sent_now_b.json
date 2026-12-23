@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2046,
-    "sent": 0,
-    "max_disc": 57,
+    "items": 2062,
+    "sent": 1,
+    "max_disc": 74,
     "session_healthy": true,
-    "run_id": "51440702284",
-    "stats_written_at": 1798061535,
+    "run_id": "51438235892",
+    "stats_written_at": 1798060697,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0G1YPVLD8": {
     "price": 44.06,
@@ -583,19 +582,19 @@
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798056705
+    "ts": 1798062155
   },
   "PROD_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798056705
+    "ts": 1798062155
   },
   "IMG_31RIQ2qB2jL": {
     "price": 18,
-    "ts": 1798056705
+    "ts": 1798062155
   },
   "TITLE_chupa chups melody pops cola": {
     "price": 18,
-    "ts": 1798056705
+    "ts": 1798062155
   },
   "ASIN_B0FPFRV3WQ": {
     "price": 73.68,
@@ -612,37 +611,5 @@
   "TITLE_ehrmann high protein pistach": {
     "price": 73.68,
     "ts": 1798042405
-  },
-  "ASIN_B08WJMNDNB": {
-    "price": 212.86,
-    "ts": 1798060196
-  },
-  "PROD_B08WJMNDNB": {
-    "price": 212.86,
-    "ts": 1798060196
-  },
-  "IMG_41-I+GcnzNL": {
-    "price": 212.86,
-    "ts": 1798060196
-  },
-  "TITLE_حليب المرحلة 2 فولو اون فورم": {
-    "price": 212.86,
-    "ts": 1798060196
-  },
-  "ASIN_B08WJJNGWH": {
-    "price": 92.57,
-    "ts": 1798060197
-  },
-  "PROD_B08WJJNGWH": {
-    "price": 92.57,
-    "ts": 1798060197
-  },
-  "IMG_31crP8RQYrL": {
-    "price": 92.57,
-    "ts": 1798060197
-  },
-  "TITLE_جونسون سائل استحمام وقت النو": {
-    "price": 92.57,
-    "ts": 1798060197
   }
 }
