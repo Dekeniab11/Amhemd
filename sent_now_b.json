@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1873,
+    "items": 2064,
     "sent": 1,
-    "max_disc": 55,
+    "max_disc": 74,
     "session_healthy": true,
-    "run_id": "51405204135",
-    "stats_written_at": 1798050653,
+    "run_id": "51402520530",
+    "stats_written_at": 1798049933,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0G1YPVLD8": {
     "price": 44.06,
@@ -583,19 +582,19 @@
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798049552
+    "ts": 1798051323
   },
   "PROD_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798049552
+    "ts": 1798051323
   },
   "IMG_31RIQ2qB2jL": {
     "price": 18,
-    "ts": 1798049552
+    "ts": 1798051323
   },
   "TITLE_chupa chups melody pops cola": {
     "price": 18,
-    "ts": 1798049552
+    "ts": 1798051323
   },
   "ASIN_B0FPFRV3WQ": {
     "price": 73.68,
@@ -612,21 +611,5 @@
   "TITLE_ehrmann high protein pistach": {
     "price": 73.68,
     "ts": 1798042405
-  },
-  "ASIN_B0D9FD9V9C": {
-    "price": 89.36,
-    "ts": 1798050523
-  },
-  "PROD_B0D9FD9V9C": {
-    "price": 89.36,
-    "ts": 1798050523
-  },
-  "IMG_41UPeFjMDkL": {
-    "price": 89.36,
-    "ts": 1798050523
-  },
-  "TITLE_حبوب أرز بدون حليب من هيرو ب": {
-    "price": 89.36,
-    "ts": 1798050523
   }
 }
