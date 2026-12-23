@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2453,
-    "sent": 0,
-    "max_disc": 54,
+    "items": 2456,
+    "sent": 1,
+    "max_disc": 59,
     "session_healthy": true,
-    "run_id": "51215090728",
-    "stats_written_at": 1797988769,
+    "run_id": "51220064352",
+    "stats_written_at": 1797990566,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -1283,5 +1283,21 @@
   "TITLE_شوكولاتة باللوز ديري ميلك من": {
     "price": 89.99,
     "ts": 1797983187
+  },
+  "ASIN_B0985CT961": {
+    "price": 20.52,
+    "ts": 1797990433
+  },
+  "PROD_B0985CT961": {
+    "price": 20.52,
+    "ts": 1797990433
+  },
+  "IMG_3114A1yMh8L": {
+    "price": 20.52,
+    "ts": 1797990433
+  },
+  "TITLE_شريط لاصق شفاف مزدوج الوجه م": {
+    "price": 20.52,
+    "ts": 1797990433
   }
 }
