@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2082,
+    "items": 2088,
     "sent": 2,
     "max_disc": 74,
     "session_healthy": true,
-    "run_id": "51309861403",
-    "stats_written_at": 1798022480,
+    "run_id": "51315544988",
+    "stats_written_at": 1798024287,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -174,19 +174,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798022327
+    "ts": 1798024132
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798022327
+    "ts": 1798024132
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798022327
+    "ts": 1798024132
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
-    "ts": 1798022327
+    "ts": 1798024132
   },
   "ASIN_B08WJN74WN": {
     "price": 47.25,
@@ -622,18 +622,18 @@
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798022104
+    "ts": 1798023910
   },
   "PROD_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798022104
+    "ts": 1798023910
   },
   "IMG_31RIQ2qB2jL": {
     "price": 18,
-    "ts": 1798022104
+    "ts": 1798023910
   },
   "TITLE_chupa chups melody pops": {
     "price": 18,
-    "ts": 1798022104
+    "ts": 1798023910
   }
 }
