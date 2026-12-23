@@ -612,5 +612,37 @@
   "TITLE_ehrmann high protein pistach": {
     "price": 73.68,
     "ts": 1798042405
+  },
+  "ASIN_B08WJMNDNB": {
+    "price": 212.86,
+    "ts": 1798060196
+  },
+  "PROD_B08WJMNDNB": {
+    "price": 212.86,
+    "ts": 1798060196
+  },
+  "IMG_41-I+GcnzNL": {
+    "price": 212.86,
+    "ts": 1798060196
+  },
+  "TITLE_حليب المرحلة 2 فولو اون فورم": {
+    "price": 212.86,
+    "ts": 1798060196
+  },
+  "ASIN_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1798060197
+  },
+  "PROD_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1798060197
+  },
+  "IMG_31crP8RQYrL": {
+    "price": 92.57,
+    "ts": 1798060197
+  },
+  "TITLE_جونسون سائل استحمام وقت النو": {
+    "price": 92.57,
+    "ts": 1798060197
   }
 }
