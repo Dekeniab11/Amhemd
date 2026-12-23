@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2511,
+    "items": 2514,
     "sent": 1,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51309861403",
-    "stats_written_at": 1798022635,
+    "run_id": "51315544988",
+    "stats_written_at": 1798024410,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -558,19 +558,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798022267
+    "ts": 1798024050
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798022267
+    "ts": 1798024050
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798022267
+    "ts": 1798024050
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798022267
+    "ts": 1798024050
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
