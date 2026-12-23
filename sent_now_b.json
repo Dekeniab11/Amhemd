@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1886,
-    "sent": 3,
-    "max_disc": 55,
+    "items": 2082,
+    "sent": 2,
+    "max_disc": 74,
     "session_healthy": true,
-    "run_id": "51311777169",
-    "stats_written_at": 1798023101,
+    "run_id": "51309861403",
+    "stats_written_at": 1798022480,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B085D3QHQX": {
     "price": 28.5,
@@ -175,19 +174,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798020556
+    "ts": 1798022327
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798020556
+    "ts": 1798022327
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798020556
+    "ts": 1798022327
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
-    "ts": 1798020556
+    "ts": 1798022327
   },
   "ASIN_B08WJN74WN": {
     "price": 47.25,
@@ -623,66 +622,18 @@
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798022104
+    "ts": 1798023910
   },
   "PROD_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798022104
+    "ts": 1798023910
   },
   "IMG_31RIQ2qB2jL": {
     "price": 18,
-    "ts": 1798022104
+    "ts": 1798023910
   },
   "TITLE_chupa chups melody pops": {
     "price": 18,
-    "ts": 1798022104
-  },
-  "ASIN_B08X5YTBFW": {
-    "price": 28.5,
-    "ts": 1798022674
-  },
-  "PROD_B08X5YTBFW": {
-    "price": 28.5,
-    "ts": 1798022674
-  },
-  "IMG_318B51FokDL": {
-    "price": 28.5,
-    "ts": 1798022674
-  },
-  "TITLE_فرشاة اسنان للكبار انتردنت م": {
-    "price": 28.5,
-    "ts": 1798022674
-  },
-  "ASIN_B0BKL3LND8": {
-    "price": 19.99,
-    "ts": 1798022762
-  },
-  "PROD_B0BKL3LND8": {
-    "price": 19.99,
-    "ts": 1798022762
-  },
-  "IMG_41mSma8Xp0L": {
-    "price": 19.99,
-    "ts": 1798022762
-  },
-  "TITLE_كادبوري لوح شوكولاتة اوريو م": {
-    "price": 19.99,
-    "ts": 1798022762
-  },
-  "ASIN_B0D9FD9V9C": {
-    "price": 89.36,
-    "ts": 1798022965
-  },
-  "PROD_B0D9FD9V9C": {
-    "price": 89.36,
-    "ts": 1798022965
-  },
-  "IMG_41UPeFjMDkL": {
-    "price": 89.36,
-    "ts": 1798022965
-  },
-  "TITLE_حبوب أرز بدون حليب من هيرو ب": {
-    "price": 89.36,
-    "ts": 1798022965
+    "ts": 1798023910
   }
 }
