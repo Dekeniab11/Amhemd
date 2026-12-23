@@ -1,37 +1,37 @@
 {
- "ts": 1798022569,
+ "ts": 1798024362,
  "receipts": [
   {
-   "ts": 1798022360,
+   "ts": 1798024155,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 74% في أمازون ناو 🔁\n📦 Chupa Chups Melody Pops\n💰 18 جنيه بدل 68\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DW13GWHT",
    "photo": true,
-   "message_id": 4697
+   "message_id": 4710
   },
   {
-   "ts": 1798022361,
+   "ts": 1798024155,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 74% في أمازون ناو 🔁\n📦 Chupa Chups Melody Pops\n💰 18 جنيه بدل 68\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DW13GWHT",
    "photo": true,
-   "message_id": 29270
+   "message_id": 29286
   },
   {
-   "ts": 1798022497,
+   "ts": 1798024289,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 4698
+   "message_id": 4711
   },
   {
-   "ts": 1798022498,
+   "ts": 1798024290,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 29271
+   "message_id": 29287
   }
  ]
 }
