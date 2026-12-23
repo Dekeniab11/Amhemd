@@ -1,21 +1,69 @@
 {
- "ts": 1798040630,
+ "ts": 1798042431,
  "receipts": [
   {
-   "ts": 1798040270,
+   "ts": 1798041737,
+   "status": 400,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Tomato\n💰 21.75 جنيه بدل 43.5\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6KC4",
+   "photo": true,
+   "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
+  },
+  {
+   "ts": 1798041737,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Tomato\n💰 21.75 جنيه بدل 43.5\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6KC4",
+   "photo": false,
+   "message_id": 4784
+  },
+  {
+   "ts": 1798041738,
+   "status": 400,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Tomato\n💰 21.75 جنيه بدل 43.5\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6KC4",
+   "photo": true,
+   "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
+  },
+  {
+   "ts": 1798041738,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Tomato\n💰 21.75 جنيه بدل 43.5\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6KC4",
+   "photo": false,
+   "message_id": 29395
+  },
+  {
+   "ts": 1798041739,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Ehrmann High Protein Pistachio Drink - 330 ml\n💰 73.68 جنيه بدل 120\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FPFRV3WQ",
+   "photo": true,
+   "message_id": 4785
+  },
+  {
+   "ts": 1798041747,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Ehrmann High Protein Pistachio Drink - 330 ml\n💰 73.68 جنيه بدل 120\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FPFRV3WQ",
+   "photo": true,
+   "message_id": 29396
+  },
+  {
+   "ts": 1798042069,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 4780
+   "message_id": 4789
   },
   {
-   "ts": 1798040270,
+   "ts": 1798042069,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 29388
+   "message_id": 29400
   }
  ]
 }
