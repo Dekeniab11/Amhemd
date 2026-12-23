@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2241,
-    "sent": 0,
-    "max_disc": 57,
+    "items": 2456,
+    "sent": 1,
+    "max_disc": 59,
     "session_healthy": true,
-    "run_id": "51220543696",
-    "stats_written_at": 1797990791,
+    "run_id": "51220064352",
+    "stats_written_at": 1797990566,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -1269,36 +1268,52 @@
     "price": 89.99,
     "ts": 1797981417
   },
-  "ASIN_B0CY7SJYHL": {
-    "price": 21.51,
-    "ts": 1797981796
-  },
-  "PROD_B0CY7SJYHL": {
-    "price": 21.51,
-    "ts": 1797981796
-  },
-  "IMG_41y8S9zwJBL": {
-    "price": 21.51,
-    "ts": 1797981796
-  },
-  "TITLE_خطاف تخزين من بيجوي بيل مصنو": {
-    "price": 21.51,
-    "ts": 1797981796
-  },
   "ASIN_B0FSKZ78BL": {
     "price": 89.99,
-    "ts": 1797982246
+    "ts": 1797983187
   },
   "PROD_B0FSKZ78BL": {
     "price": 89.99,
-    "ts": 1797982246
+    "ts": 1797983187
   },
   "IMG_41Qi19HENxL": {
     "price": 89.99,
-    "ts": 1797982246
+    "ts": 1797983187
   },
   "TITLE_شوكولاتة باللوز ديري ميلك من": {
     "price": 89.99,
-    "ts": 1797982246
+    "ts": 1797983187
+  },
+  "ASIN_B0985CT961": {
+    "price": 20.52,
+    "ts": 1797990433
+  },
+  "PROD_B0985CT961": {
+    "price": 20.52,
+    "ts": 1797990433
+  },
+  "IMG_3114A1yMh8L": {
+    "price": 20.52,
+    "ts": 1797990433
+  },
+  "TITLE_شريط لاصق شفاف مزدوج الوجه م": {
+    "price": 20.52,
+    "ts": 1797990433
+  },
+  "ASIN_B0GY97MPT2": {
+    "price": 109.24,
+    "ts": 1797991972
+  },
+  "PROD_B0GY97MPT2": {
+    "price": 109.24,
+    "ts": 1797991972
+  },
+  "IMG_51Clj2zspWL": {
+    "price": 109.24,
+    "ts": 1797991972
+  },
+  "TITLE_قهوة سادة فاتحة من العبد، 20": {
+    "price": 109.24,
+    "ts": 1797991972
   }
 }
