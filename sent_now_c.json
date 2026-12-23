@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 0,
-    "sent": 0,
-    "max_disc": 0,
+    "items": 2496,
+    "sent": 1,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51433115659",
-    "stats_written_at": 1798058597,
+    "run_id": "51431192240",
+    "stats_written_at": 1798058583,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -559,19 +558,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798058233
+    "ts": 1798060068
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798058233
+    "ts": 1798060068
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798058233
+    "ts": 1798060068
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798058233
+    "ts": 1798060068
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
