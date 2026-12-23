@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2304,
-    "sent": 0,
-    "max_disc": 57,
+    "items": 2507,
+    "sent": 1,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51281600025",
-    "stats_written_at": 1798013611,
+    "run_id": "51277702431",
+    "stats_written_at": 1798012230,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -479,15 +478,15 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798010050
+    "ts": 1798013642
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798010050
+    "ts": 1798013642
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798010050
+    "ts": 1798013642
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
@@ -1123,7 +1122,7 @@
   },
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
-    "ts": 1798010050
+    "ts": 1798013642
   },
   "ASIN_B0G3V8FMSD": {
     "price": 15,
@@ -1332,21 +1331,5 @@
   "TITLE_يارين لوكال باناناز": {
     "price": 47.5,
     "ts": 1798008255
-  },
-  "ASIN_B0CY7SJYHL": {
-    "price": 21.51,
-    "ts": 1798010584
-  },
-  "PROD_B0CY7SJYHL": {
-    "price": 21.51,
-    "ts": 1798010584
-  },
-  "IMG_41y8S9zwJBL": {
-    "price": 21.51,
-    "ts": 1798010584
-  },
-  "TITLE_خطاف تخزين من بيجوي بيل مصنو": {
-    "price": 21.51,
-    "ts": 1798010584
   }
 }
