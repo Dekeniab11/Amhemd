@@ -519,7 +519,8 @@ def scan_main():
     per_area = {}
     deals = {}
     stats = {"nav_failures": 0, "blocked": False, "blocked_any": False,
-             "blocked_areas": [], "recovered_areas": [], "blocked_retries": 0,
+             "blocked_areas": [], "recovered_areas": [], "empty_areas": [],
+             "blocked_retries": 0,
              "areas": {}}
     sent_here = set()
     send_stats = {"alerts": 0, "prio": 0, "fails": [], "sent": []}
@@ -666,6 +667,7 @@ def scan_main():
         for area in GROUP_AREAS:
             if not ok():
                 break
+            before = sum(per_area.values())
             for attempt in (1, 2):
                 stats["blocked"] = False
                 page = open_area(browser, area)
@@ -674,21 +676,28 @@ def scan_main():
                     page.context.close()
                 except Exception:
                     pass
-                if not stats["blocked"]:
-                    # Refused once, clean on the second go: the area is scanned,
-                    # so it is not a problem group, only worth a line.
+                got = sum(per_area.values()) - before
+                # An area is only done when it actually read something. A page
+                # that answers with the anti-bot wall, or with nothing at all,
+                # ends the area's round early, so both get the same second go in
+                # a fresh context before the area is written off.
+                if not stats["blocked"] and got:
                     if attempt == 2 and area["name"] not in stats["recovered_areas"]:
                         stats["recovered_areas"].append(area["name"])
                     break
+                reason = "anti-bot page" if stats["blocked"] else "no products at all"
                 if attempt == 2:
-                    stats["blocked_any"] = True
-                    if area["name"] not in stats["blocked_areas"]:
-                        stats["blocked_areas"].append(area["name"])
+                    if stats["blocked"]:
+                        stats["blocked_any"] = True
+                        if area["name"] not in stats["blocked_areas"]:
+                            stats["blocked_areas"].append(area["name"])
+                    elif area["name"] not in stats["empty_areas"]:
+                        stats["empty_areas"].append(area["name"])
                     break
                 stats["blocked_retries"] += 1
                 left = MAX_RUN_SECONDS - (time.time() - START_TS)
                 backoff = int(min(BLOCKED_BACKOFF_SECONDS, max(0, left - 90)))
-                print(f"area {area['name']}: anti-bot page on attempt {attempt}, "
+                print(f"area {area['name']}: {reason} on attempt {attempt}, "
                       f"retrying once in {backoff}s with a fresh browser context")
                 time.sleep(backoff)
 
@@ -738,6 +747,7 @@ def scan_main():
         "blocked": stats["blocked_any"],
         "blocked_areas": stats["blocked_areas"],
         "recovered_areas": stats["recovered_areas"],
+        "empty_areas": stats["empty_areas"],
         "blocked_retries": stats["blocked_retries"],
         "nav_failures": stats["nav_failures"],
         "seconds": int(time.time() - START_TS),
@@ -748,6 +758,7 @@ def scan_main():
         json.dump(res, f, ensure_ascii=False)
     print(f"group {GROUP}: scanned {len(scanned_ids)} deals {len(deals)} blocked={stats['blocked_any']} "
           f"blocked_areas={stats['blocked_areas']} recovered={stats['recovered_areas']} "
+          f"empty_areas={stats['empty_areas']} "
           f"retries={stats['blocked_retries']} "
           f"nav_failures={stats['nav_failures']} seconds={res['seconds']} "
           f"areas={list(per_area)} stop={list(cursors.values())[0]['stop'] if cursors else ''}")
@@ -886,6 +897,7 @@ def report_main():
             bad.append(gid)
     blocked_zones = []
     recovered_zones = []
+    empty_zones = []
     for g in groups:
         for z in (g.get("blocked_areas") or []):
             if z not in blocked_zones:
@@ -893,6 +905,9 @@ def report_main():
         for z in (g.get("recovered_areas") or []):
             if z not in recovered_zones and z not in blocked_zones:
                 recovered_zones.append(z)
+        for z in (g.get("empty_areas") or []):
+            if z not in empty_zones and z not in blocked_zones:
+                empty_zones.append(z)
     deals_by_label = {}
     for d in deals.values():
         k = d.get("label") or "?"
@@ -942,6 +957,7 @@ def report_main():
             "blocked": bool(g.get("blocked")),
             "blocked_areas": g.get("blocked_areas") or [],
             "recovered_areas": g.get("recovered_areas") or [],
+            "empty_areas": g.get("empty_areas") or [],
             "blocked_retries": g.get("blocked_retries") or 0,
             "nav_failures": g.get("nav_failures"),
         } for g in groups},
@@ -981,6 +997,9 @@ def report_main():
                     if blocked_zones:
                         fh.write("- blocked zones (anti-bot, retried once in a fresh context): "
                                  + ", ".join(blocked_zones) + "\n")
+                    if empty_zones:
+                        fh.write("- zones that returned no products in either attempt: "
+                                 + ", ".join(empty_zones) + "\n")
                     for g in groups:
                         fh.write(f"- group {g.get('group')}: blocked={bool(g.get('blocked'))} "
                                  f"scanned={len(g.get('scanned_ids') or [])} "
@@ -994,6 +1013,8 @@ def report_main():
     if recovered_zones:
         status += ("\n🔁 مناطق ردّت صفحة الحماية مرة واشتغلت في المحاولة التانية: "
                    + "، ".join(recovered_zones))
+    if empty_zones:
+        status += ("\n🚫 مناطق مرجعتش ولا منتج في المحاولتين: " + "، ".join(empty_zones))
     if empty_groups:
         status += ("\n⚠️ مجموعات مفحصتش ولا منتج: " + "، ".join(empty_groups)
                    + " (منطقتها مش ظاهرة في القايمة تحت)")
