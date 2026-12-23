@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1820,
+    "items": 2043,
     "sent": 0,
-    "max_disc": 55,
+    "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51233368151",
-    "stats_written_at": 1797995471,
+    "run_id": "51229770891",
+    "stats_written_at": 1797994092,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0G1YPVLD8": {
     "price": 44.06,
@@ -158,16 +157,16 @@
     "ts": 1797530336
   },
   "ASIN_B08WJKTV74": {
-    "price": 109.02,
-    "ts": 1797530423
+    "price": 64,
+    "ts": 1797995733
   },
   "PROD_B08WJKTV74": {
-    "price": 109.02,
-    "ts": 1797530423
+    "price": 64,
+    "ts": 1797995733
   },
   "IMG_41MtvC2qxRL": {
-    "price": 109.02,
-    "ts": 1797530423
+    "price": 64,
+    "ts": 1797995733
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 109.02,
@@ -543,50 +542,38 @@
   },
   "ASIN_B0FSKXJ1FM": {
     "price": 89.99,
-    "ts": 1797980750
+    "ts": 1797981123
   },
   "PROD_B0FSKXJ1FM": {
     "price": 89.99,
-    "ts": 1797980750
+    "ts": 1797981123
   },
   "IMG_41P2YKy1IHL": {
     "price": 89.99,
-    "ts": 1797980750
+    "ts": 1797981123
   },
   "TITLE_قالب شوكولاتة بالبندق ديري م": {
     "price": 89.99,
-    "ts": 1797980750
+    "ts": 1797981123
   },
   "ASIN_B0FSKZ78BL": {
     "price": 89.99,
-    "ts": 1797980751
+    "ts": 1797982930
   },
   "PROD_B0FSKZ78BL": {
     "price": 89.99,
-    "ts": 1797980751
+    "ts": 1797982930
   },
   "IMG_41Qi19HENxL": {
     "price": 89.99,
-    "ts": 1797980751
+    "ts": 1797982930
   },
   "TITLE_شوكولاتة باللوز ديري ميلك من": {
     "price": 89.99,
-    "ts": 1797980751
+    "ts": 1797982930
   },
-  "ASIN_B0D9FD9V9C": {
-    "price": 89.36,
-    "ts": 1797980948
-  },
-  "PROD_B0D9FD9V9C": {
-    "price": 89.36,
-    "ts": 1797980948
-  },
-  "IMG_41UPeFjMDkL": {
-    "price": 89.36,
-    "ts": 1797980948
-  },
-  "TITLE_حبوب أرز بدون حليب من هيرو ب": {
-    "price": 89.36,
-    "ts": 1797980948
+  "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
+    "price": 64,
+    "ts": 1797995733
   }
 }
