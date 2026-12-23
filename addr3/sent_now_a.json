@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2234,
+    "items": 2223,
     "sent": 1,
     "max_disc": 74,
     "session_healthy": true,
-    "run_id": "51443896512",
-    "stats_written_at": 1798062547,
+    "run_id": "51449434687",
+    "stats_written_at": 1798064348,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -1078,19 +1078,19 @@
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798062335
+    "ts": 1798064134
   },
   "PROD_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798062335
+    "ts": 1798064134
   },
   "IMG_31RIQ2qB2jL": {
     "price": 18,
-    "ts": 1798062335
+    "ts": 1798064134
   },
   "TITLE_chupa chups melody pops cola": {
     "price": 18,
-    "ts": 1798062335
+    "ts": 1798064134
   },
   "ASIN_B0FPFRV3WQ": {
     "price": 73.68,
