@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2300,
+    "items": 2491,
     "sent": 0,
-    "max_disc": 57,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51268042200",
-    "stats_written_at": 1798008826,
+    "run_id": "51266371669",
+    "stats_written_at": 1798008230,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -543,19 +542,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797921438
+    "ts": 1798009633
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797921438
+    "ts": 1798009633
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797921438
+    "ts": 1798009633
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797921438
+    "ts": 1798009633
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
@@ -1316,21 +1315,5 @@
   "TITLE_el abd plain coffee": {
     "price": 109.24,
     "ts": 1797993386
-  },
-  "ASIN_B0CY7SJYHL": {
-    "price": 21.51,
-    "ts": 1797993793
-  },
-  "PROD_B0CY7SJYHL": {
-    "price": 21.51,
-    "ts": 1797993793
-  },
-  "IMG_41y8S9zwJBL": {
-    "price": 21.51,
-    "ts": 1797993793
-  },
-  "TITLE_خطاف تخزين من بيجوي بيل مصنو": {
-    "price": 21.51,
-    "ts": 1797993793
   }
 }
