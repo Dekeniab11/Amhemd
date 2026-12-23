@@ -1,21 +1,37 @@
 {
- "ts": 1798067629,
+ "ts": 1798069385,
  "receipts": [
   {
-   "ts": 1798067265,
+   "ts": 1798069032,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 4858
+   "message_id": 4862
   },
   {
-   "ts": 1798067265,
+   "ts": 1798069032,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 29518
+   "message_id": 29526
+  },
+  {
+   "ts": 1798069277,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Juhayna Pure Fruit Juice\n💰 70 جنيه بدل 139.99\n🏷 القسم: بحث ناو: Juhayna\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0119FIUNS",
+   "photo": true,
+   "message_id": 4864
+  },
+  {
+   "ts": 1798069277,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Juhayna Pure Fruit Juice\n💰 70 جنيه بدل 139.99\n🏷 القسم: بحث ناو: Juhayna\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0119FIUNS",
+   "photo": true,
+   "message_id": 29528
   }
  ]
 }
