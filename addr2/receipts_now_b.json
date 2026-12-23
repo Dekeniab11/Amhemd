@@ -1,21 +1,37 @@
 {
- "ts": 1798000915,
+ "ts": 1798002707,
  "receipts": [
   {
-   "ts": 1798000741,
+   "ts": 1798002326,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Classic Cookies\n💰 55 جنيه بدل 150\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0CM1DHQMY",
+   "photo": true,
+   "message_id": 4638
+  },
+  {
+   "ts": 1798002326,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Classic Cookies\n💰 55 جنيه بدل 150\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0CM1DHQMY",
+   "photo": true,
+   "message_id": 29172
+  },
+  {
+   "ts": 1798002552,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 4632
+   "message_id": 4639
   },
   {
-   "ts": 1798000756,
+   "ts": 1798002552,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
-   "photo": false,
-   "message_id": 29163
+   "photo": true,
+   "message_id": 29173
   }
  ]
 }
