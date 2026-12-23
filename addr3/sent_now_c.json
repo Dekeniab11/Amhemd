@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2456,
+    "items": 2458,
     "sent": 1,
     "max_disc": 59,
     "session_healthy": true,
-    "run_id": "51220064352",
-    "stats_written_at": 1797990566,
+    "run_id": "51224869438",
+    "stats_written_at": 1797992394,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -1299,5 +1299,21 @@
   "TITLE_شريط لاصق شفاف مزدوج الوجه م": {
     "price": 20.52,
     "ts": 1797990433
+  },
+  "ASIN_B0GY97MPT2": {
+    "price": 109.24,
+    "ts": 1797991972
+  },
+  "PROD_B0GY97MPT2": {
+    "price": 109.24,
+    "ts": 1797991972
+  },
+  "IMG_51Clj2zspWL": {
+    "price": 109.24,
+    "ts": 1797991972
+  },
+  "TITLE_قهوة سادة فاتحة من العبد، 20": {
+    "price": 109.24,
+    "ts": 1797991972
   }
 }
