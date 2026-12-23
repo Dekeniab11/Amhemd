@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2263,
-    "sent": 0,
-    "max_disc": 50,
+    "items": 2496,
+    "sent": 1,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51396986936",
-    "stats_written_at": 1798048399,
+    "run_id": "51394920362",
+    "stats_written_at": 1798047821,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -559,19 +558,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798047458
+    "ts": 1798049431
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798047458
+    "ts": 1798049431
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798047458
+    "ts": 1798049431
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798047458
+    "ts": 1798049431
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -1349,20 +1348,20 @@
     "price": 73.68,
     "ts": 1798041747
   },
-  "ASIN_B0CY7SJYHL": {
-    "price": 21.51,
-    "ts": 1798049019
+  "ASIN_B0FWCTW563": {
+    "price": 49.95,
+    "ts": 1798049430
   },
-  "PROD_B0CY7SJYHL": {
-    "price": 21.51,
-    "ts": 1798049019
+  "PROD_B0FWCTW563": {
+    "price": 49.95,
+    "ts": 1798049430
   },
-  "IMG_41y8S9zwJBL": {
-    "price": 21.51,
-    "ts": 1798049019
+  "IMG_21jzAN5EBLL": {
+    "price": 49.95,
+    "ts": 1798049430
   },
-  "TITLE_خطاف تخزين من بيجوي بيل مصنو": {
-    "price": 21.51,
-    "ts": 1798049019
+  "TITLE_agrovate cherry tomatoes": {
+    "price": 49.95,
+    "ts": 1798049430
   }
 }
