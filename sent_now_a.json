@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2066,
-    "sent": 0,
-    "max_disc": 60,
+    "items": 2223,
+    "sent": 1,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51217296408",
-    "stats_written_at": 1797989529,
+    "run_id": "51218930158",
+    "stats_written_at": 1797990104,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0FWCVN1R9": {
     "price": 59.75,
@@ -799,19 +798,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1797978833
+    "ts": 1797990037
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1797978833
+    "ts": 1797990037
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1797978833
+    "ts": 1797990037
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
-    "ts": 1797975674
+    "ts": 1797990037
   },
   "ASIN_B08WJMNDNB": {
     "price": 212.86,
@@ -931,70 +930,18 @@
   },
   "ASIN_B08WJNHQYV": {
     "price": 17,
-    "ts": 1797977600
+    "ts": 1797977118
   },
   "PROD_B08WJNHQYV": {
     "price": 17,
-    "ts": 1797977600
+    "ts": 1797977118
   },
   "IMG_41B0IzPoKbL": {
     "price": 17,
-    "ts": 1797977600
+    "ts": 1797977118
   },
   "TITLE_el maleka elbow pasta": {
     "price": 17,
-    "ts": 1797977600
-  },
-  "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
-    "price": 64,
-    "ts": 1797978833
-  },
-  "ASIN_B0FSKXJ1FM": {
-    "price": 89.99,
-    "ts": 1797980675
-  },
-  "PROD_B0FSKXJ1FM": {
-    "price": 89.99,
-    "ts": 1797980675
-  },
-  "IMG_41P2YKy1IHL": {
-    "price": 89.99,
-    "ts": 1797980675
-  },
-  "TITLE_قالب شوكولاتة بالبندق ديري م": {
-    "price": 89.99,
-    "ts": 1797980675
-  },
-  "ASIN_B0FSKZ78BL": {
-    "price": 89.99,
-    "ts": 1797980677
-  },
-  "PROD_B0FSKZ78BL": {
-    "price": 89.99,
-    "ts": 1797980677
-  },
-  "IMG_41Qi19HENxL": {
-    "price": 89.99,
-    "ts": 1797980677
-  },
-  "TITLE_شوكولاتة باللوز ديري ميلك من": {
-    "price": 89.99,
-    "ts": 1797980677
-  },
-  "ASIN_B0114C2NRK": {
-    "price": 54.21,
-    "ts": 1797980867
-  },
-  "PROD_B0114C2NRK": {
-    "price": 54.21,
-    "ts": 1797980867
-  },
-  "IMG_41xgYlJGZFL": {
-    "price": 54.21,
-    "ts": 1797980867
-  },
-  "TITLE_مقشر للبشرة بالقهوة من بوبان": {
-    "price": 54.21,
-    "ts": 1797980867
+    "ts": 1797977118
   }
 }
