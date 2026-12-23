@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2256,
-    "sent": 1,
-    "max_disc": 74,
+    "items": 2102,
+    "sent": 0,
+    "max_disc": 59,
     "session_healthy": true,
-    "run_id": "51390083134",
-    "stats_written_at": 1798046362,
+    "run_id": "51396986936",
+    "stats_written_at": 1798048353,
     "stats_source": "bot",
-    "area": "الجيزة"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0FWCVN1R9": {
     "price": 59.75,
@@ -1078,19 +1079,19 @@
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798047943
+    "ts": 1798046149
   },
   "PROD_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798047943
+    "ts": 1798046149
   },
   "IMG_31RIQ2qB2jL": {
     "price": 18,
-    "ts": 1798047943
+    "ts": 1798046149
   },
   "TITLE_chupa chups melody pops cola": {
     "price": 18,
-    "ts": 1798047943
+    "ts": 1798046149
   },
   "ASIN_B0FPFRV3WQ": {
     "price": 73.68,
@@ -1107,5 +1108,21 @@
   "TITLE_ehrmann high protein pistach": {
     "price": 73.68,
     "ts": 1798042498
+  },
+  "ASIN_B0114C2NRK": {
+    "price": 54.21,
+    "ts": 1798047109
+  },
+  "PROD_B0114C2NRK": {
+    "price": 54.21,
+    "ts": 1798047109
+  },
+  "IMG_41xgYlJGZFL": {
+    "price": 54.21,
+    "ts": 1798047109
+  },
+  "TITLE_مقشر للبشرة بالقهوة من بوبان": {
+    "price": 54.21,
+    "ts": 1798047109
   }
 }
