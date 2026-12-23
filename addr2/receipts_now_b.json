@@ -1,21 +1,37 @@
 {
- "ts": 1798020716,
+ "ts": 1798022480,
  "receipts": [
   {
-   "ts": 1798020555,
+   "ts": 1798022103,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 74% في أمازون ناو 🔁\n📦 Chupa Chups Melody Pops\n💰 18 جنيه بدل 68\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DW13GWHT",
+   "photo": true,
+   "message_id": 4694
+  },
+  {
+   "ts": 1798022104,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 74% في أمازون ناو 🔁\n📦 Chupa Chups Melody Pops\n💰 18 جنيه بدل 68\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DW13GWHT",
+   "photo": true,
+   "message_id": 29267
+  },
+  {
+   "ts": 1798022327,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 4688
+   "message_id": 4696
   },
   {
-   "ts": 1798020556,
+   "ts": 1798022327,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 29257
+   "message_id": 29269
   }
  ]
 }
