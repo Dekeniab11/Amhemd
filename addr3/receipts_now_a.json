@@ -1,37 +1,21 @@
 {
- "ts": 1798042749,
+ "ts": 1798044522,
  "receipts": [
   {
-   "ts": 1798042498,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Ehrmann High Protein Pistachio Drink - 330 ml\n💰 73.68 جنيه بدل 120\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FPFRV3WQ",
-   "photo": true,
-   "message_id": 4796
-  },
-  {
-   "ts": 1798042498,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Ehrmann High Protein Pistachio Drink - 330 ml\n💰 73.68 جنيه بدل 120\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FPFRV3WQ",
-   "photo": true,
-   "message_id": 29409
-  },
-  {
-   "ts": 1798042536,
+   "ts": 1798044311,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 74% في أمازون ناو 🔁\n📦 Chupa Chups Melody Pops Cola Lollipop, 15 g\n💰 18 جنيه بدل 68\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0DW13GWHT",
    "photo": true,
-   "message_id": 4797
+   "message_id": 4802
   },
   {
-   "ts": 1798042537,
+   "ts": 1798044311,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 74% في أمازون ناو 🔁\n📦 Chupa Chups Melody Pops Cola Lollipop, 15 g\n💰 18 جنيه بدل 68\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0DW13GWHT",
    "photo": true,
-   "message_id": 29410
+   "message_id": 29418
   }
  ]
 }
