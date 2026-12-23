@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
@@ -1091,5 +1092,21 @@
   "TITLE_chupa chups melody pops cola": {
     "price": 18,
     "ts": 1798024547
+  },
+  "ASIN_B0114C2NRK": {
+    "price": 54.21,
+    "ts": 1798025254
+  },
+  "PROD_B0114C2NRK": {
+    "price": 54.21,
+    "ts": 1798025254
+  },
+  "IMG_41xgYlJGZFL": {
+    "price": 54.21,
+    "ts": 1798025254
+  },
+  "TITLE_مقشر للبشرة بالقهوة من بوبان": {
+    "price": 54.21,
+    "ts": 1798025254
   }
 }
