@@ -41,6 +41,9 @@ HEADED = (os.environ.get("HEADED") or "").strip() == "1"
 MIN_DISCOUNT = int((os.environ.get("MIN_DISCOUNT_PERCENT") or "30").strip())
 MAX_RUN_SECONDS = int((os.environ.get("MAX_RUN_SECONDS") or "900").strip())
 MAX_PAGES = int((os.environ.get("MAX_PAGES_PER_TARGET") or "5").strip())
+# When Carrefour answers with its anti-bot page, the area gets one more go in a
+# fresh browser context after this many seconds (never past the round clock).
+BLOCKED_BACKOFF_SECONDS = int((os.environ.get("BLOCKED_BACKOFF_SECONDS") or "45").strip())
 # A product whose send keeps failing is retried for this many rounds, then
 # parked in the state with the count kept, so it cannot loop forever.
 MAX_RETRIES = int((os.environ.get("MAX_SEND_RETRIES") or "3").strip())
@@ -515,7 +518,9 @@ def scan_main():
     per_label = {}
     per_area = {}
     deals = {}
-    stats = {"nav_failures": 0, "blocked": False, "areas": {}}
+    stats = {"nav_failures": 0, "blocked": False, "blocked_any": False,
+             "blocked_areas": [], "recovered_areas": [], "blocked_retries": 0,
+             "areas": {}}
     sent_here = set()
     send_stats = {"alerts": 0, "prio": 0, "fails": [], "sent": []}
     round_id = (os.environ.get("GITHUB_RUN_ID") or "").strip() or str(int(START_TS))
@@ -595,8 +600,32 @@ def scan_main():
             pnum += 1
         return pnum, False
 
-    def ok():
+    def ok_now():
+        # Gate for the targets of the area being scanned right now.
         return not time_up() and not stats["blocked"] and stats["nav_failures"] < 3
+
+    def ok():
+        # Gate for the whole group: stops once any area of it ended blocked.
+        return not time_up() and not stats["blocked_any"] and stats["nav_failures"] < 3
+
+    def run_area(page, area):
+        """Every priority, meat, regular and extra target for one area."""
+        for label, path in PRIORITY_TARGETS:
+            if not ok_now():
+                break
+            run_target(page, label, path, 0, PRIORITY_PAGES, area["name"])
+        for label, path in MEAT_TARGETS:
+            if not ok_now():
+                break
+            run_target(page, label, path, 0, PRIORITY_PAGES, area["name"])
+        for label, path in REGULAR_TARGETS:
+            if not ok_now():
+                break
+            run_target(page, label, path, 0, MAX_PAGES, area["name"])
+        for label, path in EXTRA_TARGETS:
+            if not ok_now():
+                break
+            run_target(page, label, path, 0, EXTRA_PAGES, area["name"])
 
     def open_area(browser, area):
         ctx = browser.new_context(
@@ -630,28 +659,38 @@ def scan_main():
             "--disable-blink-features=AutomationControlled", "--no-sandbox"])
 
         # 1) Priority, meat and promo pages for every area in this group's slice.
+        # Carrefour sometimes answers the very first request with its anti-bot
+        # page, which used to end that area's round on the spot. The area now
+        # gets one more go in a fresh browser context after a short backoff, and
+        # only when that second attempt is refused too is it marked blocked.
         for area in GROUP_AREAS:
             if not ok():
                 break
-            page = open_area(browser, area)
-            for label, path in PRIORITY_TARGETS:
-                if not ok():
+            for attempt in (1, 2):
+                stats["blocked"] = False
+                page = open_area(browser, area)
+                run_area(page, area)
+                try:
+                    page.context.close()
+                except Exception:
+                    pass
+                if not stats["blocked"]:
+                    # Refused once, clean on the second go: the area is scanned,
+                    # so it is not a problem group, only worth a line.
+                    if attempt == 2 and area["name"] not in stats["recovered_areas"]:
+                        stats["recovered_areas"].append(area["name"])
                     break
-                run_target(page, label, path, 0, PRIORITY_PAGES, area["name"])
-            for label, path in MEAT_TARGETS:
-                if not ok():
+                if attempt == 2:
+                    stats["blocked_any"] = True
+                    if area["name"] not in stats["blocked_areas"]:
+                        stats["blocked_areas"].append(area["name"])
                     break
-                run_target(page, label, path, 0, PRIORITY_PAGES, area["name"])
-            for label, path in REGULAR_TARGETS:
-                if not ok():
-                    break
-                run_target(page, label, path, 0, MAX_PAGES, area["name"])
-            if True:
-                for label, path in EXTRA_TARGETS:
-                    if not ok():
-                        break
-                    run_target(page, label, path, 0, EXTRA_PAGES, area["name"])
-            page.context.close()
+                stats["blocked_retries"] += 1
+                left = MAX_RUN_SECONDS - (time.time() - START_TS)
+                backoff = int(min(BLOCKED_BACKOFF_SECONDS, max(0, left - 90)))
+                print(f"area {area['name']}: anti-bot page on attempt {attempt}, "
+                      f"retrying once in {backoff}s with a fresh browser context")
+                time.sleep(backoff)
 
         # 2) Deep catalog sweep: one area per round, rotating through the slice.
         if mine and ok():
@@ -696,7 +735,10 @@ def scan_main():
         "per_area": per_area,
         "deals": list(deals.values()),
         "cursor": cursors,
-        "blocked": stats["blocked"],
+        "blocked": stats["blocked_any"],
+        "blocked_areas": stats["blocked_areas"],
+        "recovered_areas": stats["recovered_areas"],
+        "blocked_retries": stats["blocked_retries"],
         "nav_failures": stats["nav_failures"],
         "seconds": int(time.time() - START_TS),
         "areas": stats["areas"],
@@ -704,7 +746,9 @@ def scan_main():
     }
     with open(f"{OUT_DIR}/group_{GROUP}.json", "w", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False)
-    print(f"group {GROUP}: scanned {len(scanned_ids)} deals {len(deals)} blocked={stats['blocked']} "
+    print(f"group {GROUP}: scanned {len(scanned_ids)} deals {len(deals)} blocked={stats['blocked_any']} "
+          f"blocked_areas={stats['blocked_areas']} recovered={stats['recovered_areas']} "
+          f"retries={stats['blocked_retries']} "
           f"nav_failures={stats['nav_failures']} seconds={res['seconds']} "
           f"areas={list(per_area)} stop={list(cursors.values())[0]['stop'] if cursors else ''}")
 
@@ -840,6 +884,15 @@ def report_main():
     for gid in empty_groups:
         if gid not in bad:
             bad.append(gid)
+    blocked_zones = []
+    recovered_zones = []
+    for g in groups:
+        for z in (g.get("blocked_areas") or []):
+            if z not in blocked_zones:
+                blocked_zones.append(z)
+        for z in (g.get("recovered_areas") or []):
+            if z not in recovered_zones and z not in blocked_zones:
+                recovered_zones.append(z)
     deals_by_label = {}
     for d in deals.values():
         k = d.get("label") or "?"
@@ -906,7 +959,38 @@ def report_main():
     missing = [str(n) for n in range(1, expected + 1) if str(n) not in reported]
     if missing:
         bad.append("ما وصلش تقريرها: " + "، ".join(missing))
+    if bad:
+        # A round that ends with blocked zones used to look like a clean success
+        # on the run page. This puts it on the run page itself: a warning
+        # annotation, and a section in the step summary, so nobody has to open
+        # the log to notice a zone was refused.
+        note = ("carrefour round ended with problem groups: " + ", ".join(bad)
+                + (" | blocked zones: " + ", ".join(blocked_zones) if blocked_zones else "")
+                + f" | scanned {scanned}")
+        print("::warning::" + note)
+        step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
+        if step_summary:
+            try:
+                with open(step_summary, "a", encoding="utf-8") as fh:
+                    fh.write("\n### Carrefour round: problem groups\n\n")
+                    fh.write(f"- scanned: {scanned}\n")
+                    fh.write(f"- bad groups: {', '.join(bad)}\n")
+                    if blocked_zones:
+                        fh.write("- blocked zones (anti-bot, retried once in a fresh context): "
+                                 + ", ".join(blocked_zones) + "\n")
+                    for g in groups:
+                        fh.write(f"- group {g.get('group')}: blocked={bool(g.get('blocked'))} "
+                                 f"scanned={len(g.get('scanned_ids') or [])} "
+                                 f"retries={g.get('blocked_retries')}\n")
+            except Exception as e:
+                print("step summary write failed", e)
     status = "سليمة ✅" if not bad else f"مجموعات فيها مشاكل ⚠️: {', '.join(bad)}"
+    if blocked_zones:
+        status += ("\n🚫 مناطق ردّت صفحة الحماية مرتين: "
+                   + "، ".join(blocked_zones))
+    if recovered_zones:
+        status += ("\n🔁 مناطق ردّت صفحة الحماية مرة واشتغلت في المحاولة التانية: "
+                   + "، ".join(recovered_zones))
     if empty_groups:
         status += ("\n⚠️ مجموعات مفحصتش ولا منتج: " + "، ".join(empty_groups)
                    + " (منطقتها مش ظاهرة في القايمة تحت)")
