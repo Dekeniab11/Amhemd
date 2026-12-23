@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2210,
-    "sent": 0,
+    "items": 2211,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51369350710",
-    "stats_written_at": 1798040516,
+    "run_id": "51375771915",
+    "stats_written_at": 1798042366,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -959,5 +959,37 @@
   "TITLE_chupa chups melody pops": {
     "price": 18,
     "ts": 1798038546
+  },
+  "ASIN_B0G3VD6KC4": {
+    "price": 21.75,
+    "ts": 1798041722
+  },
+  "PROD_B0G3VD6KC4": {
+    "price": 21.75,
+    "ts": 1798041722
+  },
+  "IMG_31gcxr7N82L": {
+    "price": 21.75,
+    "ts": 1798041722
+  },
+  "TITLE_fresh pick tomato": {
+    "price": 21.75,
+    "ts": 1798041722
+  },
+  "ASIN_B0FPFRV3WQ": {
+    "price": 73.68,
+    "ts": 1798042116
+  },
+  "PROD_B0FPFRV3WQ": {
+    "price": 73.68,
+    "ts": 1798042116
+  },
+  "IMG_41vPr+ojnmL": {
+    "price": 73.68,
+    "ts": 1798042116
+  },
+  "TITLE_ehrmann high protein pistach": {
+    "price": 73.68,
+    "ts": 1798042116
   }
 }

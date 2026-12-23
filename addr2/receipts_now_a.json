@@ -1,4 +1,53 @@
 {
- "ts": 1798040516,
- "receipts": []
+ "ts": 1798042366,
+ "receipts": [
+  {
+   "ts": 1798041720,
+   "status": 400,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Tomato\n💰 21.75 جنيه بدل 43.5\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6KC4",
+   "photo": true,
+   "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
+  },
+  {
+   "ts": 1798041721,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Tomato\n💰 21.75 جنيه بدل 43.5\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6KC4",
+   "photo": false,
+   "message_id": 4783
+  },
+  {
+   "ts": 1798041721,
+   "status": 400,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Tomato\n💰 21.75 جنيه بدل 43.5\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6KC4",
+   "photo": true,
+   "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
+  },
+  {
+   "ts": 1798041722,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Tomato\n💰 21.75 جنيه بدل 43.5\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6KC4",
+   "photo": false,
+   "message_id": 29394
+  },
+  {
+   "ts": 1798042116,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Ehrmann High Protein Pistachio Drink - 330 ml\n💰 73.68 جنيه بدل 120\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FPFRV3WQ",
+   "photo": true,
+   "message_id": 4791
+  },
+  {
+   "ts": 1798042116,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Ehrmann High Protein Pistachio Drink - 330 ml\n💰 73.68 جنيه بدل 120\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FPFRV3WQ",
+   "photo": true,
+   "message_id": 29402
+  }
+ ]
 }
