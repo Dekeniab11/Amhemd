@@ -25,7 +25,7 @@ env:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
@@ -84,7 +84,9 @@ jobs:
         run: python tg_subs.py export-env --bot carrefour
       - name: Carrefour scan group ${{ matrix.group }}
         run: |
-          sleep $(( (GROUP - 1) * 7 ))
+          # Groups are spread a minute apart so eight sessions never hit
+          # Carrefour's search page inside the same minute.
+          sleep $(( (GROUP - 1) * 60 ))
           xvfb-run -a python carrefour_radar.py scan
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
