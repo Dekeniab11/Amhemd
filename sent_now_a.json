@@ -975,5 +975,21 @@
   "TITLE_fresh pick tomato": {
     "price": 21.75,
     "ts": 1798041722
+  },
+  "ASIN_B0FPFRV3WQ": {
+    "price": 73.68,
+    "ts": 1798042116
+  },
+  "PROD_B0FPFRV3WQ": {
+    "price": 73.68,
+    "ts": 1798042116
+  },
+  "IMG_41vPr+ojnmL": {
+    "price": 73.68,
+    "ts": 1798042116
+  },
+  "TITLE_ehrmann high protein pistach": {
+    "price": 73.68,
+    "ts": 1798042116
   }
 }
