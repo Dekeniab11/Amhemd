@@ -7,8 +7,8 @@
     "sent": 1,
     "max_disc": 74,
     "session_healthy": true,
-    "run_id": "51383775746",
-    "stats_written_at": 1798044522,
+    "run_id": "51390083134",
+    "stats_written_at": 1798046362,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -1078,19 +1078,19 @@
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798044311
+    "ts": 1798046149
   },
   "PROD_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798044311
+    "ts": 1798046149
   },
   "IMG_31RIQ2qB2jL": {
     "price": 18,
-    "ts": 1798044311
+    "ts": 1798046149
   },
   "TITLE_chupa chups melody pops cola": {
     "price": 18,
-    "ts": 1798044311
+    "ts": 1798046149
   },
   "ASIN_B0FPFRV3WQ": {
     "price": 73.68,
