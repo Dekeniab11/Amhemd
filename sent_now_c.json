@@ -1,5 +1,4 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
@@ -8,10 +7,10 @@
     "sent": 1,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51440702284",
-    "stats_written_at": 1798061677,
+    "run_id": "51436886220",
+    "stats_written_at": 1798060431,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -559,19 +558,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798061311
+    "ts": 1798061857
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798061311
+    "ts": 1798061857
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798061311
+    "ts": 1798061857
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798058233
+    "ts": 1798061857
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -771,7 +770,7 @@
   },
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
-    "ts": 1798061311
+    "ts": 1797646084
   },
   "ASIN_B08WJPYF33": {
     "price": 42,
