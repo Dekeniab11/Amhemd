@@ -1,4 +1,21 @@
 {
- "ts": 1798040513,
- "receipts": []
+ "ts": 1798042302,
+ "receipts": [
+  {
+   "ts": 1798041999,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Ehrmann High Protein Pistachio Drink - 330 ml\n💰 73.68 جنيه بدل 120\n🏷 القسم: الألبان والبيض\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FPFRV3WQ",
+   "photo": true,
+   "message_id": 4787
+  },
+  {
+   "ts": 1798042002,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Ehrmann High Protein Pistachio Drink - 330 ml\n💰 73.68 جنيه بدل 120\n🏷 القسم: الألبان والبيض\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FPFRV3WQ",
+   "photo": true,
+   "message_id": 29398
+  }
+ ]
 }
