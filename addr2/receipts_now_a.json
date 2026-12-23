@@ -1,21 +1,21 @@
 {
- "ts": 1797991951,
+ "ts": 1797993726,
  "receipts": [
   {
-   "ts": 1797991878,
+   "ts": 1797993655,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 4606
+   "message_id": 4610
   },
   {
-   "ts": 1797991878,
+   "ts": 1797993655,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 29119
+   "message_id": 29127
   }
  ]
 }
