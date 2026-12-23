@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2306,
-    "sent": 1,
-    "max_disc": 74,
+    "items": 484,
+    "sent": 0,
+    "max_disc": 37,
     "session_healthy": true,
-    "run_id": "51305410180",
-    "stats_written_at": 1798021136,
+    "run_id": "51307927884",
+    "stats_written_at": 1798021559,
     "stats_source": "bot",
-    "area": "الجيزة"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0FWCVN1R9": {
     "price": 59.75,
@@ -1078,18 +1079,34 @@
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798022770
+    "ts": 1798020932
   },
   "PROD_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798022770
+    "ts": 1798020932
   },
   "IMG_31RIQ2qB2jL": {
     "price": 18,
-    "ts": 1798022770
+    "ts": 1798020932
   },
   "TITLE_chupa chups melody pops cola": {
     "price": 18,
-    "ts": 1798022770
+    "ts": 1798020932
+  },
+  "ASIN_B0114C2NRK": {
+    "price": 54.21,
+    "ts": 1798022871
+  },
+  "PROD_B0114C2NRK": {
+    "price": 54.21,
+    "ts": 1798022871
+  },
+  "IMG_41xgYlJGZFL": {
+    "price": 54.21,
+    "ts": 1798022871
+  },
+  "TITLE_مقشر للبشرة بالقهوة من بوبان": {
+    "price": 54.21,
+    "ts": 1798022871
   }
 }
