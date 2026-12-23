@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
@@ -595,5 +596,21 @@
   "TITLE_chupa chups melody pops cola": {
     "price": 18,
     "ts": 1798020707
+  },
+  "ASIN_B0D9FD9V9C": {
+    "price": 89.36,
+    "ts": 1798021407
+  },
+  "PROD_B0D9FD9V9C": {
+    "price": 89.36,
+    "ts": 1798021407
+  },
+  "IMG_41UPeFjMDkL": {
+    "price": 89.36,
+    "ts": 1798021407
+  },
+  "TITLE_حبوب أرز بدون حليب من هيرو ب": {
+    "price": 89.36,
+    "ts": 1798021407
   }
 }
