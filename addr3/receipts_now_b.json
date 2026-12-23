@@ -1,21 +1,21 @@
 {
- "ts": 1798058866,
+ "ts": 1798060697,
  "receipts": [
   {
-   "ts": 1798058498,
+   "ts": 1798060316,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 74% في أمازون ناو 🔁\n📦 Chupa Chups Melody Pops Cola Lollipop, 15 g\n💰 18 جنيه بدل 68\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0DW13GWHT",
    "photo": true,
-   "message_id": 4834
+   "message_id": 4841
   },
   {
-   "ts": 1798058498,
+   "ts": 1798060316,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 74% في أمازون ناو 🔁\n📦 Chupa Chups Melody Pops Cola Lollipop, 15 g\n💰 18 جنيه بدل 68\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0DW13GWHT",
    "photo": true,
-   "message_id": 29477
+   "message_id": 29487
   }
  ]
 }
