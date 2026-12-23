@@ -668,5 +668,21 @@
   "TITLE_حبوب أرز بدون حليب من هيرو ب": {
     "price": 89.36,
     "ts": 1798039728
+  },
+  "ASIN_B0FPFRV3WQ": {
+    "price": 73.68,
+    "ts": 1798042016
+  },
+  "PROD_B0FPFRV3WQ": {
+    "price": 73.68,
+    "ts": 1798042016
+  },
+  "IMG_41vPr+ojnmL": {
+    "price": 73.68,
+    "ts": 1798042016
+  },
+  "TITLE_ehrmann high protein pistach": {
+    "price": 73.68,
+    "ts": 1798042016
   }
 }
