@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1884,
-    "sent": 2,
-    "max_disc": 55,
+    "items": 2068,
+    "sent": 1,
+    "max_disc": 74,
     "session_healthy": true,
-    "run_id": "51346252303",
-    "stats_written_at": 1798033890,
+    "run_id": "51344234838",
+    "stats_written_at": 1798033281,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B085D3QHQX": {
     "price": 28.5,
@@ -623,50 +622,18 @@
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798032906
+    "ts": 1798034981
   },
   "PROD_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798032906
+    "ts": 1798034981
   },
   "IMG_31RIQ2qB2jL": {
     "price": 18,
-    "ts": 1798032906
+    "ts": 1798034981
   },
   "TITLE_chupa chups melody pops": {
     "price": 18,
-    "ts": 1798032906
-  },
-  "ASIN_B08X5YTBFW": {
-    "price": 28.5,
-    "ts": 1798033473
-  },
-  "PROD_B08X5YTBFW": {
-    "price": 28.5,
-    "ts": 1798033473
-  },
-  "IMG_318B51FokDL": {
-    "price": 28.5,
-    "ts": 1798033473
-  },
-  "TITLE_فرشاة اسنان للكبار انتردنت م": {
-    "price": 28.5,
-    "ts": 1798033473
-  },
-  "ASIN_B0D9FD9V9C": {
-    "price": 89.36,
-    "ts": 1798033755
-  },
-  "PROD_B0D9FD9V9C": {
-    "price": 89.36,
-    "ts": 1798033755
-  },
-  "IMG_41UPeFjMDkL": {
-    "price": 89.36,
-    "ts": 1798033755
-  },
-  "TITLE_حبوب أرز بدون حليب من هيرو ب": {
-    "price": 89.36,
-    "ts": 1798033755
+    "ts": 1798034981
   }
 }
