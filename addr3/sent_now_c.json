@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2501,
+    "items": 2491,
     "sent": 1,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51316910786",
-    "stats_written_at": 1798024827,
+    "run_id": "51322610641",
+    "stats_written_at": 1798026600,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -478,15 +478,15 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798024467
+    "ts": 1798026239
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798024467
+    "ts": 1798026239
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798024467
+    "ts": 1798026239
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
@@ -1122,7 +1122,7 @@
   },
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
-    "ts": 1798024467
+    "ts": 1798026239
   },
   "ASIN_B0G3V8FMSD": {
     "price": 15,
