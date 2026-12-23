@@ -1,37 +1,21 @@
 {
- "ts": 1798049789,
+ "ts": 1798051669,
  "receipts": [
   {
-   "ts": 1798049430,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Agrovate Cherry Tomatoes\n💰 49.95 جنيه بدل 99.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTW563",
-   "photo": true,
-   "message_id": 4812
-  },
-  {
-   "ts": 1798049430,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Agrovate Cherry Tomatoes\n💰 49.95 جنيه بدل 99.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTW563",
-   "photo": true,
-   "message_id": 29437
-  },
-  {
-   "ts": 1798049431,
+   "ts": 1798051312,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 4813
+   "message_id": 4818
   },
   {
-   "ts": 1798049431,
+   "ts": 1798051312,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 29438
+   "message_id": 29447
   }
  ]
 }
