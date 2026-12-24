@@ -3,366 +3,14 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2241,
-    "sent": 0,
+    "items": 2215,
+    "sent": 10,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51610022589",
-    "stats_written_at": 1798125139,
+    "run_id": "51615150179",
+    "stats_written_at": 1798126973,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
-  },
-  "ASIN_B0FWCVN1R9": {
-    "price": 59.75,
-    "ts": 1797520700
-  },
-  "PROD_B0FWCVN1R9": {
-    "price": 59.75,
-    "ts": 1797520700
-  },
-  "IMG_312DMLrwjgL": {
-    "price": 59.75,
-    "ts": 1797520700
-  },
-  "TITLE_agrovate fresh bananas": {
-    "price": 59.75,
-    "ts": 1797520700
-  },
-  "ASIN_B07K827QNR": {
-    "price": 8.28,
-    "ts": 1797520701
-  },
-  "PROD_B07K827QNR": {
-    "price": 8.28,
-    "ts": 1797520701
-  },
-  "IMG_41868WHl3pL": {
-    "price": 8.28,
-    "ts": 1797520701
-  },
-  "TITLE_almarai treats yogurt": {
-    "price": 8.28,
-    "ts": 1797520701
-  },
-  "ASIN_B09KV4Z9VK": {
-    "price": 62,
-    "ts": 1797520770
-  },
-  "PROD_B09KV4Z9VK": {
-    "price": 62,
-    "ts": 1797520770
-  },
-  "IMG_510JuG4T8HL": {
-    "price": 62,
-    "ts": 1797520770
-  },
-  "TITLE_tuc original salt biscuit 30": {
-    "price": 62,
-    "ts": 1797520770
-  },
-  "ASIN_B08X49S1Z6": {
-    "price": 28,
-    "ts": 1797520771
-  },
-  "PROD_B08X49S1Z6": {
-    "price": 28,
-    "ts": 1797520771
-  },
-  "IMG_4135CE8KF1S": {
-    "price": 28,
-    "ts": 1797520771
-  },
-  "TITLE_loacker crispy wafers": {
-    "price": 28,
-    "ts": 1797520771
-  },
-  "ASIN_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1797520827
-  },
-  "PROD_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1797520827
-  },
-  "IMG_41iSLxMeJGL": {
-    "price": 18.71,
-    "ts": 1797520827
-  },
-  "TITLE_corona dark chocolate bar": {
-    "price": 18.71,
-    "ts": 1797520827
-  },
-  "ASIN_B0BHZMVKBV": {
-    "price": 18.71,
-    "ts": 1797520828
-  },
-  "PROD_B0BHZMVKBV": {
-    "price": 18.71,
-    "ts": 1797520828
-  },
-  "IMG_31kl4CLAOKL": {
-    "price": 18.71,
-    "ts": 1797520828
-  },
-  "TITLE_corona chocolate extra milk ": {
-    "price": 18.71,
-    "ts": 1797520828
-  },
-  "ASIN_B0FTMHYKZ7": {
-    "price": 39.99,
-    "ts": 1797520829
-  },
-  "PROD_B0FTMHYKZ7": {
-    "price": 39.99,
-    "ts": 1797520829
-  },
-  "IMG_413O9O2I9RL": {
-    "price": 39.99,
-    "ts": 1797520829
-  },
-  "TITLE_cadbury dairy milk chocolate": {
-    "price": 39.99,
-    "ts": 1797520829
-  },
-  "ASIN_B0BB7X1XTV": {
-    "price": 31,
-    "ts": 1797520913
-  },
-  "PROD_B0BB7X1XTV": {
-    "price": 31,
-    "ts": 1797520913
-  },
-  "IMG_41BcneErDGL": {
-    "price": 31,
-    "ts": 1797520913
-  },
-  "TITLE_mafa carrot 1 kg": {
-    "price": 31,
-    "ts": 1797520913
-  },
-  "ASIN_B07QZNNQZ2": {
-    "price": 18,
-    "ts": 1797520914
-  },
-  "PROD_B07QZNNQZ2": {
-    "price": 18,
-    "ts": 1797520914
-  },
-  "IMG_41Ki9JyzHPL": {
-    "price": 18,
-    "ts": 1797520914
-  },
-  "TITLE_cooks salt 700g": {
-    "price": 18,
-    "ts": 1797520914
-  },
-  "ASIN_B0G1ZC4JT7": {
-    "price": 42,
-    "ts": 1797520915
-  },
-  "PROD_B0G1ZC4JT7": {
-    "price": 42,
-    "ts": 1797520915
-  },
-  "IMG_41Qamv9+XHL": {
-    "price": 42,
-    "ts": 1797520915
-  },
-  "TITLE_mafa sweet tangy cherry toma": {
-    "price": 42,
-    "ts": 1797520915
-  },
-  "ASIN_B0114C7JQU": {
-    "price": 124.95,
-    "ts": 1797521012
-  },
-  "PROD_B0114C7JQU": {
-    "price": 124.95,
-    "ts": 1797521012
-  },
-  "IMG_31jk3Bykr0L": {
-    "price": 124.95,
-    "ts": 1797521012
-  },
-  "TITLE_bobana hair serum jojoba oil": {
-    "price": 124.95,
-    "ts": 1797521012
-  },
-  "ASIN_B0HH99VFKV": {
-    "price": 23.1,
-    "ts": 1797521013
-  },
-  "PROD_B0HH99VFKV": {
-    "price": 23.1,
-    "ts": 1797521013
-  },
-  "IMG_31cVg7lvwqL": {
-    "price": 23.1,
-    "ts": 1797521013
-  },
-  "TITLE_diva mini foaming hand wash ": {
-    "price": 23.1,
-    "ts": 1797521013
-  },
-  "ASIN_B0114E6PQI": {
-    "price": 27.16,
-    "ts": 1797521014
-  },
-  "PROD_B0114E6PQI": {
-    "price": 27.16,
-    "ts": 1797521014
-  },
-  "IMG_41l5ELSIDNL": {
-    "price": 27.16,
-    "ts": 1797521014
-  },
-  "TITLE_bobana vitamin c sheet mask ": {
-    "price": 27.16,
-    "ts": 1797521014
-  },
-  "ASIN_B087XPGSF3": {
-    "price": 210,
-    "ts": 1797521014
-  },
-  "PROD_B087XPGSF3": {
-    "price": 210,
-    "ts": 1797521014
-  },
-  "IMG_21oa0CqeItL": {
-    "price": 210,
-    "ts": 1797521014
-  },
-  "TITLE_beesline whitening roll on d": {
-    "price": 210,
-    "ts": 1797521014
-  },
-  "ASIN_B07Y8JTWT3": {
-    "price": 36.21,
-    "ts": 1797521015
-  },
-  "PROD_B07Y8JTWT3": {
-    "price": 36.21,
-    "ts": 1797521015
-  },
-  "IMG_31sFGfIG5WL": {
-    "price": 36.21,
-    "ts": 1797521015
-  },
-  "TITLE_bobana yogurt spa salt 300gm": {
-    "price": 36.21,
-    "ts": 1797521015
-  },
-  "ASIN_B00H56KCUU": {
-    "price": 327,
-    "ts": 1797521016
-  },
-  "PROD_B00H56KCUU": {
-    "price": 327,
-    "ts": 1797521016
-  },
-  "IMG_21D8553DTLL": {
-    "price": 327,
-    "ts": 1797521016
-  },
-  "TITLE_maybelline new york baby ski": {
-    "price": 327,
-    "ts": 1797521016
-  },
-  "ASIN_B0D5W9MHQ5": {
-    "price": 39.03,
-    "ts": 1797521017
-  },
-  "PROD_B0D5W9MHQ5": {
-    "price": 39.03,
-    "ts": 1797521017
-  },
-  "IMG_61l1XLn5EnL": {
-    "price": 39.03,
-    "ts": 1797521017
-  },
-  "TITLE_lisher self cleaning hair br": {
-    "price": 39.03,
-    "ts": 1797521017
-  },
-  "ASIN_B08WJMSZYJ": {
-    "price": 50.91,
-    "ts": 1797521017
-  },
-  "PROD_B08WJMSZYJ": {
-    "price": 50.91,
-    "ts": 1797521017
-  },
-  "IMG_3190gFAuqML": {
-    "price": 50.91,
-    "ts": 1797521017
-  },
-  "TITLE_bobana natural mud mask 400 ": {
-    "price": 50.91,
-    "ts": 1797521017
-  },
-  "ASIN_B0114C3GDA": {
-    "price": 45.14,
-    "ts": 1797521018
-  },
-  "PROD_B0114C3GDA": {
-    "price": 45.14,
-    "ts": 1797521018
-  },
-  "IMG_31PR0CxGe0L": {
-    "price": 45.14,
-    "ts": 1797521018
-  },
-  "TITLE_bobana bobana shea butter mu": {
-    "price": 45.14,
-    "ts": 1797521018
-  },
-  "ASIN_B0H2J2G8NF": {
-    "price": 42,
-    "ts": 1797521104
-  },
-  "PROD_B0H2J2G8NF": {
-    "price": 42,
-    "ts": 1797521104
-  },
-  "IMG_41UyNmllbgL": {
-    "price": 42,
-    "ts": 1797521104
-  },
-  "TITLE_gorilla ultimate watermelon ": {
-    "price": 42,
-    "ts": 1797521104
-  },
-  "ASIN_B093G5FLP8": {
-    "price": 25,
-    "ts": 1797521104
-  },
-  "PROD_B093G5FLP8": {
-    "price": 25,
-    "ts": 1797521104
-  },
-  "IMG_41NmtS2Sl7L": {
-    "price": 25,
-    "ts": 1797521104
-  },
-  "TITLE_dobella basil seed drink": {
-    "price": 25,
-    "ts": 1797521104
-  },
-  "ASIN_B007BFB27W": {
-    "price": 47.24,
-    "ts": 1797521144
-  },
-  "PROD_B007BFB27W": {
-    "price": 47.24,
-    "ts": 1797521144
-  },
-  "IMG_515HfLmhGyL": {
-    "price": 47.24,
-    "ts": 1797521144
-  },
-  "TITLE_كيس حلوى جيلي جولد بير من ها": {
-    "price": 47.24,
-    "ts": 1797521144
   },
   "ASIN_B0FWCY94ZV": {
     "price": 32.5,
@@ -1027,5 +675,165 @@
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
     "ts": 1798105268
+  },
+  "ASIN_B0FWCVN1R9": {
+    "price": 59.75,
+    "ts": 1798126312
+  },
+  "PROD_B0FWCVN1R9": {
+    "price": 59.75,
+    "ts": 1798126312
+  },
+  "IMG_312DMLrwjgL": {
+    "price": 59.75,
+    "ts": 1798126312
+  },
+  "TITLE_agrovate fresh bananas": {
+    "price": 59.75,
+    "ts": 1798126312
+  },
+  "ASIN_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1798126391
+  },
+  "PROD_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1798126391
+  },
+  "IMG_4135CE8KF1S": {
+    "price": 28,
+    "ts": 1798126391
+  },
+  "TITLE_loacker crispy wafers": {
+    "price": 28,
+    "ts": 1798126391
+  },
+  "ASIN_B0FTMHYKZ7": {
+    "price": 39.99,
+    "ts": 1798126449
+  },
+  "PROD_B0FTMHYKZ7": {
+    "price": 39.99,
+    "ts": 1798126449
+  },
+  "IMG_413O9O2I9RL": {
+    "price": 39.99,
+    "ts": 1798126449
+  },
+  "TITLE_cadbury dairy milk chocolate": {
+    "price": 39.99,
+    "ts": 1798126449
+  },
+  "ASIN_B07QZNNQZ2": {
+    "price": 20.13,
+    "ts": 1798126536
+  },
+  "PROD_B07QZNNQZ2": {
+    "price": 20.13,
+    "ts": 1798126536
+  },
+  "IMG_41Ki9JyzHPL": {
+    "price": 20.13,
+    "ts": 1798126536
+  },
+  "TITLE_cooks salt 700g": {
+    "price": 20.13,
+    "ts": 1798126536
+  },
+  "ASIN_B0114E6PQI": {
+    "price": 29.7,
+    "ts": 1798126630
+  },
+  "PROD_B0114E6PQI": {
+    "price": 29.7,
+    "ts": 1798126630
+  },
+  "IMG_41l5ELSIDNL": {
+    "price": 29.7,
+    "ts": 1798126630
+  },
+  "TITLE_bobana vitamin c sheet mask ": {
+    "price": 29.7,
+    "ts": 1798126630
+  },
+  "ASIN_B00H56KCUU": {
+    "price": 345.58,
+    "ts": 1798126635
+  },
+  "PROD_B00H56KCUU": {
+    "price": 345.58,
+    "ts": 1798126635
+  },
+  "IMG_21D8553DTLL": {
+    "price": 345.58,
+    "ts": 1798126635
+  },
+  "TITLE_maybelline new york baby ski": {
+    "price": 345.58,
+    "ts": 1798126635
+  },
+  "ASIN_B0114C7JQU": {
+    "price": 136.85,
+    "ts": 1798126637
+  },
+  "PROD_B0114C7JQU": {
+    "price": 136.85,
+    "ts": 1798126637
+  },
+  "IMG_31jk3Bykr0L": {
+    "price": 136.85,
+    "ts": 1798126637
+  },
+  "TITLE_bobana hair serum jojoba oil": {
+    "price": 136.85,
+    "ts": 1798126637
+  },
+  "ASIN_B08WJMSZYJ": {
+    "price": 55.76,
+    "ts": 1798126639
+  },
+  "PROD_B08WJMSZYJ": {
+    "price": 55.76,
+    "ts": 1798126639
+  },
+  "IMG_3190gFAuqML": {
+    "price": 55.76,
+    "ts": 1798126639
+  },
+  "TITLE_bobana natural mud mask 400 ": {
+    "price": 55.76,
+    "ts": 1798126639
+  },
+  "ASIN_B0114C3GDA": {
+    "price": 49.3,
+    "ts": 1798126640
+  },
+  "PROD_B0114C3GDA": {
+    "price": 49.3,
+    "ts": 1798126640
+  },
+  "IMG_31PR0CxGe0L": {
+    "price": 49.3,
+    "ts": 1798126640
+  },
+  "TITLE_bobana bobana shea butter mu": {
+    "price": 49.3,
+    "ts": 1798126640
+  },
+  "ASIN_B093G5FLP8": {
+    "price": 25,
+    "ts": 1798126727
+  },
+  "PROD_B093G5FLP8": {
+    "price": 25,
+    "ts": 1798126727
+  },
+  "IMG_41NmtS2Sl7L": {
+    "price": 25,
+    "ts": 1798126727
+  },
+  "TITLE_dobella basil seed drink": {
+    "price": 25,
+    "ts": 1798126727
   }
 }
