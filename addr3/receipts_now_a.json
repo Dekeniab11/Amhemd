@@ -1,37 +1,37 @@
 {
- "ts": 1798096772,
+ "ts": 1798098526,
  "receipts": [
   {
-   "ts": 1798096553,
+   "ts": 1798098313,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 74% في أمازون ناو 🔁\n📦 Chupa Chups Melody Pops Cola Lollipop, 15 g\n💰 18 جنيه بدل 68\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0DW13GWHT",
    "photo": true,
-   "message_id": 4992
+   "message_id": 5007
   },
   {
-   "ts": 1798096553,
+   "ts": 1798098313,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 74% في أمازون ناو 🔁\n📦 Chupa Chups Melody Pops Cola Lollipop, 15 g\n💰 18 جنيه بدل 68\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0DW13GWHT",
    "photo": true,
-   "message_id": 29710
+   "message_id": 29728
   },
   {
-   "ts": 1798096698,
+   "ts": 1798098452,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 سيريلاك بالفاكهة والقمح مع اللبن من نستلة، 500جم , عدد 1\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 4993
+   "message_id": 5011
   },
   {
-   "ts": 1798096698,
+   "ts": 1798098453,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 سيريلاك بالفاكهة والقمح مع اللبن من نستلة، 500جم , عدد 1\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 29711
+   "message_id": 29732
   }
  ]
 }
