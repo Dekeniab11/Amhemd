@@ -1,21 +1,21 @@
 {
- "ts": 1798090987,
+ "ts": 1798092850,
  "receipts": [
   {
-   "ts": 1798090635,
+   "ts": 1798092477,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
-   "photo": false,
-   "message_id": 4940
+   "photo": true,
+   "message_id": 4950
   },
   {
-   "ts": 1798090635,
+   "ts": 1798092477,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 29646
+   "message_id": 29659
   }
  ]
 }
