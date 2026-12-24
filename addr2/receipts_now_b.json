@@ -1,37 +1,21 @@
 {
- "ts": 1798098132,
+ "ts": 1798099874,
  "receipts": [
   {
-   "ts": 1798097660,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 55% في أمازون ناو\n📦 ELITE FLAMELITE Dental Floss and Toothpick for Optimal Oral Care - Clean Teeth and Gums - Prevent Cavities and Maintain Fresh Breath for a Healthier Smile Every Day - Set Of 30 Pieces\n💰 18.4 جنيه بدل 41.05\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DYZ4PKWC",
-   "photo": true,
-   "message_id": 5000
-  },
-  {
-   "ts": 1798097661,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 55% في أمازون ناو\n📦 ELITE FLAMELITE Dental Floss and Toothpick for Optimal Oral Care - Clean Teeth and Gums - Prevent Cavities and Maintain Fresh Breath for a Healthier Smile Every Day - Set Of 30 Pieces\n💰 18.4 جنيه بدل 41.05\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DYZ4PKWC",
-   "photo": true,
-   "message_id": 29720
-  },
-  {
-   "ts": 1798097976,
+   "ts": 1798099725,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 5002
+   "message_id": 5017
   },
   {
-   "ts": 1798097976,
+   "ts": 1798099725,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 29722
+   "message_id": 29740
   }
  ]
 }
