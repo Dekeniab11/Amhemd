@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2089,
-    "sent": 1,
+    "items": 2087,
+    "sent": 2,
     "max_disc": 62,
     "session_healthy": true,
-    "run_id": "51555949830",
-    "stats_written_at": 1798105312,
+    "run_id": "51560944888",
+    "stats_written_at": 1798107085,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -174,15 +174,15 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798105160
+    "ts": 1798106936
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798105160
+    "ts": 1798106936
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798105160
+    "ts": 1798106936
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
@@ -667,5 +667,25 @@
   "TITLE_elite flamelite dental floss": {
     "price": 18.4,
     "ts": 1798097661
+  },
+  "ASIN_B0BKL3LND8": {
+    "price": 19.99,
+    "ts": 1798106714
+  },
+  "PROD_B0BKL3LND8": {
+    "price": 19.99,
+    "ts": 1798106714
+  },
+  "IMG_41mSma8Xp0L": {
+    "price": 19.99,
+    "ts": 1798106714
+  },
+  "TITLE_كادبوري لوح شوكولاتة اوريو م": {
+    "price": 19.99,
+    "ts": 1798106714
+  },
+  "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
+    "price": 64,
+    "ts": 1798106936
   }
 }
