@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2278,
-    "sent": 1,
-    "max_disc": 74,
+    "items": 2191,
+    "sent": 5,
+    "max_disc": 62,
     "session_healthy": true,
-    "run_id": "51547121246",
-    "stats_written_at": 1798102171,
+    "run_id": "51554256228",
+    "stats_written_at": 1798104794,
     "stats_source": "bot",
-    "area": "الجيزة"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0FWCVN1R9": {
     "price": 59.75,
@@ -1062,19 +1063,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798098453
+    "ts": 1798104727
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798098453
+    "ts": 1798104727
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798098453
+    "ts": 1798104727
   },
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
-    "ts": 1798098453
+    "ts": 1798104727
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
@@ -1107,5 +1108,69 @@
   "TITLE_ehrmann high protein pistach": {
     "price": 73.68,
     "ts": 1798042498
+  },
+  "ASIN_B0114C2NRK": {
+    "price": 54.21,
+    "ts": 1798104467
+  },
+  "PROD_B0114C2NRK": {
+    "price": 54.21,
+    "ts": 1798104467
+  },
+  "IMG_41xgYlJGZFL": {
+    "price": 54.21,
+    "ts": 1798104467
+  },
+  "TITLE_مقشر للبشرة بالقهوة من بوبان": {
+    "price": 54.21,
+    "ts": 1798104467
+  },
+  "ASIN_B0BD9J465K": {
+    "price": 103.5,
+    "ts": 1798104469
+  },
+  "PROD_B0BD9J465K": {
+    "price": 103.5,
+    "ts": 1798104469
+  },
+  "IMG_31X2MBtS14L": {
+    "price": 103.5,
+    "ts": 1798104469
+  },
+  "TITLE_كريم شعر بانثينول من هيبتا 1": {
+    "price": 103.5,
+    "ts": 1798104469
+  },
+  "ASIN_B00CI4494E": {
+    "price": 73.5,
+    "ts": 1798104554
+  },
+  "PROD_B00CI4494E": {
+    "price": 73.5,
+    "ts": 1798104554
+  },
+  "IMG_41FJspwD+jL": {
+    "price": 73.5,
+    "ts": 1798104554
+  },
+  "TITLE_عصير برتقال 1 لتر من جهينة": {
+    "price": 73.5,
+    "ts": 1798104554
+  },
+  "ASIN_B0119FIUNS": {
+    "price": 70,
+    "ts": 1798104556
+  },
+  "PROD_B0119FIUNS": {
+    "price": 70,
+    "ts": 1798104556
+  },
+  "IMG_41OoQHJmsEL": {
+    "price": 70,
+    "ts": 1798104556
+  },
+  "TITLE_عصير برتقال وجزر بيور من جهي": {
+    "price": 70,
+    "ts": 1798104556
   }
 }
