@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2458,
+    "items": 2465,
     "sent": 2,
     "max_disc": 69,
     "session_healthy": true,
-    "run_id": "51634805762",
-    "stats_written_at": 1798134200,
+    "run_id": "51639463301",
+    "stats_written_at": 1798136004,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -110,19 +110,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798133845
+    "ts": 1798135647
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798133845
+    "ts": 1798135647
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798133845
+    "ts": 1798135647
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798133845
+    "ts": 1798135647
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -518,19 +518,19 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798133844
+    "ts": 1798135646
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798133844
+    "ts": 1798135646
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1798133844
+    "ts": 1798135646
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
-    "ts": 1798133844
+    "ts": 1798135646
   },
   "ASIN_B0G648P62J": {
     "price": 38,
