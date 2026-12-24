@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2431,
+    "items": 2266,
     "sent": 2,
     "max_disc": 69,
     "session_healthy": true,
-    "run_id": "51615150179",
-    "stats_written_at": 1798127036,
+    "run_id": "51616843366",
+    "stats_written_at": 1798127594,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0G3V8H5ZJ": {
     "price": 23,
@@ -142,19 +143,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798128447
+    "ts": 1798126682
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798128447
+    "ts": 1798126682
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798128447
+    "ts": 1798126682
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798128447
+    "ts": 1798126682
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -550,19 +551,19 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798128445
+    "ts": 1798128465
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798128445
+    "ts": 1798128465
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1798128445
+    "ts": 1798128465
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
-    "ts": 1798128445
+    "ts": 1798126681
   },
   "ASIN_B0G648P62J": {
     "price": 38,
@@ -1030,86 +1031,22 @@
   },
   "TITLE_مافا طماطم تشيري بونيت 500": {
     "price": 76,
-    "ts": 1798124815
-  },
-  "ASIN_B0HMNTG79D": {
-    "price": 13.5,
-    "ts": 1798128143
-  },
-  "PROD_B0HMNTG79D": {
-    "price": 13.5,
-    "ts": 1798128143
-  },
-  "IMG_31tSdjfHbuL": {
-    "price": 13.5,
-    "ts": 1798128143
-  },
-  "TITLE_valley greens balady lemon 2": {
-    "price": 13.5,
-    "ts": 1798128143
-  },
-  "ASIN_B0G1ZGGVNW": {
-    "price": 82.5,
-    "ts": 1798128221
-  },
-  "PROD_B0G1ZGGVNW": {
-    "price": 82.5,
-    "ts": 1798128221
-  },
-  "IMG_31euPQrgKcL": {
-    "price": 82.5,
-    "ts": 1798128221
-  },
-  "TITLE_pico black seed honey": {
-    "price": 82.5,
-    "ts": 1798128221
+    "ts": 1798128465
   },
   "ASIN_B0FWCVN1R9": {
     "price": 59.75,
-    "ts": 1798128444
+    "ts": 1798127256
   },
   "PROD_B0FWCVN1R9": {
     "price": 59.75,
-    "ts": 1798128444
+    "ts": 1798127256
   },
   "IMG_312DMLrwjgL": {
     "price": 59.75,
-    "ts": 1798128444
+    "ts": 1798127256
   },
-  "TITLE_agrovate fresh bananas": {
+  "TITLE_موز محلي من اجروفيت عبوة من ": {
     "price": 59.75,
-    "ts": 1798128444
-  },
-  "ASIN_B0FWCSLLKX": {
-    "price": 54.75,
-    "ts": 1798128446
-  },
-  "PROD_B0FWCSLLKX": {
-    "price": 54.75,
-    "ts": 1798128446
-  },
-  "IMG_21fIG+jjRZL": {
-    "price": 54.75,
-    "ts": 1798128446
-  },
-  "TITLE_agrovate red bell peppers": {
-    "price": 54.75,
-    "ts": 1798128446
-  },
-  "ASIN_B0FM8C7GXW": {
-    "price": 92.63,
-    "ts": 1798128518
-  },
-  "PROD_B0FM8C7GXW": {
-    "price": 92.63,
-    "ts": 1798128518
-  },
-  "IMG_31fjQuSETXL": {
-    "price": 92.63,
-    "ts": 1798128518
-  },
-  "TITLE_frida air freshner rose gold": {
-    "price": 92.63,
-    "ts": 1798128518
+    "ts": 1798127256
   }
 }
