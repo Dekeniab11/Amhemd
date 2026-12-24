@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2513,
-    "sent": 1,
-    "max_disc": 68,
+    "items": 2276,
+    "sent": 0,
+    "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51500895487",
-    "stats_written_at": 1798083835,
+    "run_id": "51505174692",
+    "stats_written_at": 1798085562,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -558,19 +559,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798085265
+    "ts": 1798083467
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798085265
+    "ts": 1798083467
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798085265
+    "ts": 1798083467
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798085265
+    "ts": 1798083467
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -1379,5 +1380,21 @@
   "TITLE_juhayna pure fruit juice": {
     "price": 70,
     "ts": 1798069277
+  },
+  "ASIN_B0CY7SJYHL": {
+    "price": 21.51,
+    "ts": 1798083802
+  },
+  "PROD_B0CY7SJYHL": {
+    "price": 21.51,
+    "ts": 1798083802
+  },
+  "IMG_41y8S9zwJBL": {
+    "price": 21.51,
+    "ts": 1798083802
+  },
+  "TITLE_خطاف تخزين من بيجوي بيل مصنو": {
+    "price": 21.51,
+    "ts": 1798083802
   }
 }
