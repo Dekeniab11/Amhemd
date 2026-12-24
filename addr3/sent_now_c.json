@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2446,
-    "sent": 0,
+    "items": 2458,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51474641531",
-    "stats_written_at": 1798073421,
+    "run_id": "51479339196",
+    "stats_written_at": 1798075223,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -1363,5 +1363,37 @@
   "TITLE_ليمون من فريش سورس، 500 جرام": {
     "price": 31.5,
     "ts": 1798042450
+  },
+  "ASIN_B0119FIUNS": {
+    "price": 70,
+    "ts": 1798075109
+  },
+  "PROD_B0119FIUNS": {
+    "price": 70,
+    "ts": 1798075109
+  },
+  "IMG_41OoQHJmsEL": {
+    "price": 70,
+    "ts": 1798075109
+  },
+  "TITLE_عصير برتقال وجزر بيور من جهي": {
+    "price": 70,
+    "ts": 1798075109
+  },
+  "ASIN_B00CI4494E": {
+    "price": 73.5,
+    "ts": 1798075110
+  },
+  "PROD_B00CI4494E": {
+    "price": 73.5,
+    "ts": 1798075110
+  },
+  "IMG_41FJspwD+jL": {
+    "price": 73.5,
+    "ts": 1798075110
+  },
+  "TITLE_عصير برتقال 1 لتر من جهينة": {
+    "price": 73.5,
+    "ts": 1798075110
   }
 }
