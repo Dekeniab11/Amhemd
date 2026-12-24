@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2242,
-    "sent": 0,
+    "items": 2232,
+    "sent": 1,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "51649757786",
-    "stats_written_at": 1798139965,
+    "run_id": "51654210388",
+    "stats_written_at": 1798141720,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -899,5 +899,21 @@
   "TITLE_قناع ورقي غني بفيتامين سي من": {
     "price": 29.7,
     "ts": 1798136051
+  },
+  "ASIN_B07P6YN5DG": {
+    "price": 103.5,
+    "ts": 1798141394
+  },
+  "PROD_B07P6YN5DG": {
+    "price": 103.5,
+    "ts": 1798141394
+  },
+  "IMG_41WkcEHY5QL": {
+    "price": 103.5,
+    "ts": 1798141394
+  },
+  "TITLE_مرطب يومي صن اند سي مع عامل ": {
+    "price": 103.5,
+    "ts": 1798141394
   }
 }
