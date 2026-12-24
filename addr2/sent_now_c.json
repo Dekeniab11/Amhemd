@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2505,
-    "sent": 1,
+    "items": 2497,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51541046122",
-    "stats_written_at": 1798100028,
+    "run_id": "51545946317",
+    "stats_written_at": 1798101867,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -558,19 +558,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798099661
+    "ts": 1798101508
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798099661
+    "ts": 1798101508
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798099661
+    "ts": 1798101508
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798099661
+    "ts": 1798101508
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -1411,5 +1411,21 @@
   "TITLE_knorr shish tawook mix pack ": {
     "price": 15.25,
     "ts": 1798087402
+  },
+  "ASIN_B08WJPPYRH": {
+    "price": 27.6,
+    "ts": 1798101189
+  },
+  "PROD_B08WJPPYRH": {
+    "price": 27.6,
+    "ts": 1798101189
+  },
+  "IMG_31on9VRRkkL": {
+    "price": 27.6,
+    "ts": 1798101189
+  },
+  "TITLE_speed flash floor and bath c": {
+    "price": 27.6,
+    "ts": 1798101189
   }
 }
