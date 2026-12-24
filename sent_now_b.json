@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1834,
-    "sent": 1,
-    "max_disc": 55,
+    "items": 2032,
+    "sent": 0,
+    "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51668943348",
-    "stats_written_at": 1798147883,
+    "run_id": "51667101101",
+    "stats_written_at": 1798147103,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
@@ -547,18 +546,18 @@
   },
   "ASIN_B0FY3DF78H": {
     "price": 25,
-    "ts": 1798147550
+    "ts": 1798148518
   },
   "PROD_B0FY3DF78H": {
     "price": 25,
-    "ts": 1798147550
+    "ts": 1798148518
   },
   "IMG_31vBpN0ObBL": {
     "price": 25,
-    "ts": 1798147550
+    "ts": 1798148518
   },
   "TITLE_كريسينا دايت من الاصدقة، 200": {
     "price": 25,
-    "ts": 1798147550
+    "ts": 1798148518
   }
 }
