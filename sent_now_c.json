@@ -142,19 +142,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798126682
+    "ts": 1798128447
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798126682
+    "ts": 1798128447
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798126682
+    "ts": 1798128447
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798126682
+    "ts": 1798128447
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -550,19 +550,19 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798126681
+    "ts": 1798128445
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798126681
+    "ts": 1798128445
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1798126681
+    "ts": 1798128445
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
-    "ts": 1798126681
+    "ts": 1798128445
   },
   "ASIN_B0G648P62J": {
     "price": 38,
@@ -1063,5 +1063,53 @@
   "TITLE_pico black seed honey": {
     "price": 82.5,
     "ts": 1798128221
+  },
+  "ASIN_B0FWCVN1R9": {
+    "price": 59.75,
+    "ts": 1798128444
+  },
+  "PROD_B0FWCVN1R9": {
+    "price": 59.75,
+    "ts": 1798128444
+  },
+  "IMG_312DMLrwjgL": {
+    "price": 59.75,
+    "ts": 1798128444
+  },
+  "TITLE_agrovate fresh bananas": {
+    "price": 59.75,
+    "ts": 1798128444
+  },
+  "ASIN_B0FWCSLLKX": {
+    "price": 54.75,
+    "ts": 1798128446
+  },
+  "PROD_B0FWCSLLKX": {
+    "price": 54.75,
+    "ts": 1798128446
+  },
+  "IMG_21fIG+jjRZL": {
+    "price": 54.75,
+    "ts": 1798128446
+  },
+  "TITLE_agrovate red bell peppers": {
+    "price": 54.75,
+    "ts": 1798128446
+  },
+  "ASIN_B0FM8C7GXW": {
+    "price": 92.63,
+    "ts": 1798128518
+  },
+  "PROD_B0FM8C7GXW": {
+    "price": 92.63,
+    "ts": 1798128518
+  },
+  "IMG_31fjQuSETXL": {
+    "price": 92.63,
+    "ts": 1798128518
+  },
+  "TITLE_frida air freshner rose gold": {
+    "price": 92.63,
+    "ts": 1798128518
   }
 }
