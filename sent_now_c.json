@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2259,
-    "sent": 2,
-    "max_disc": 50,
+    "items": 2475,
+    "sent": 1,
+    "max_disc": 69,
     "session_healthy": true,
-    "run_id": "51639452639",
-    "stats_written_at": 1798135953,
+    "run_id": "51635925130",
+    "stats_written_at": 1798134567,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
@@ -31,15 +30,15 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798134215
+    "ts": 1798136020
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798134215
+    "ts": 1798136020
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1798134215
+    "ts": 1798136020
   },
   "ASIN_B09GLLGL7B": {
     "price": 78.75,
@@ -747,7 +746,7 @@
   },
   "TITLE_مافا طماطم تشيري بونيت 500": {
     "price": 76,
-    "ts": 1798134215
+    "ts": 1798136020
   },
   "ASIN_B0G1HK3PPN": {
     "price": 59.84,
@@ -1089,36 +1088,100 @@
     "price": 27.6,
     "ts": 1798101532
   },
+  "ASIN_B0HMNTG79D": {
+    "price": 13.5,
+    "ts": 1798135729
+  },
+  "PROD_B0HMNTG79D": {
+    "price": 13.5,
+    "ts": 1798135729
+  },
+  "IMG_31tSdjfHbuL": {
+    "price": 13.5,
+    "ts": 1798135729
+  },
+  "TITLE_valley greens balady lemon 2": {
+    "price": 13.5,
+    "ts": 1798135729
+  },
+  "ASIN_B0HMNMDJ9S": {
+    "price": 25,
+    "ts": 1798135730
+  },
+  "PROD_B0HMNMDJ9S": {
+    "price": 25,
+    "ts": 1798135730
+  },
+  "IMG_41s3f5qR2cL": {
+    "price": 25,
+    "ts": 1798135730
+  },
+  "TITLE_valley greens iceberg lettuc": {
+    "price": 25,
+    "ts": 1798135730
+  },
   "ASIN_B0FWCVN1R9": {
     "price": 59.75,
-    "ts": 1798135628
+    "ts": 1798136019
   },
   "PROD_B0FWCVN1R9": {
     "price": 59.75,
-    "ts": 1798135628
+    "ts": 1798136019
   },
   "IMG_312DMLrwjgL": {
     "price": 59.75,
-    "ts": 1798135628
+    "ts": 1798136019
   },
   "TITLE_موز محلي من اجروفيت عبوة من ": {
     "price": 59.75,
-    "ts": 1798135628
+    "ts": 1798136019
   },
-  "ASIN_B0FTMHYKZ7": {
-    "price": 39.99,
-    "ts": 1798135781
+  "ASIN_B0FWCTW563": {
+    "price": 50.95,
+    "ts": 1798136022
   },
-  "PROD_B0FTMHYKZ7": {
-    "price": 39.99,
-    "ts": 1798135781
+  "PROD_B0FWCTW563": {
+    "price": 50.95,
+    "ts": 1798136022
   },
-  "IMG_413O9O2I9RL": {
-    "price": 39.99,
-    "ts": 1798135781
+  "IMG_21jzAN5EBLL": {
+    "price": 50.95,
+    "ts": 1798136022
   },
-  "TITLE_كادبوري لوح شوكولاتة بالبندق": {
-    "price": 39.99,
-    "ts": 1798135781
+  "TITLE_طماطم كرزية من اجروفيت 250 ج": {
+    "price": 50.95,
+    "ts": 1798136022
+  },
+  "ASIN_B0FWCSLLKX": {
+    "price": 54.75,
+    "ts": 1798136023
+  },
+  "PROD_B0FWCSLLKX": {
+    "price": 54.75,
+    "ts": 1798136023
+  },
+  "IMG_21fIG+jjRZL": {
+    "price": 54.75,
+    "ts": 1798136023
+  },
+  "TITLE_فلفل ريد بيل من اجروفيت، عبو": {
+    "price": 54.75,
+    "ts": 1798136023
+  },
+  "ASIN_B0FM8C7GXW": {
+    "price": 92.63,
+    "ts": 1798136087
+  },
+  "PROD_B0FM8C7GXW": {
+    "price": 92.63,
+    "ts": 1798136087
+  },
+  "IMG_31fjQuSETXL": {
+    "price": 92.63,
+    "ts": 1798136087
+  },
+  "TITLE_معطر اكوا سينسيشن روز جولد م": {
+    "price": 92.63,
+    "ts": 1798136087
   }
 }
