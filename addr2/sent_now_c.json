@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2491,
-    "sent": 1,
+    "items": 2489,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51550838235",
-    "stats_written_at": 1798103625,
+    "run_id": "51555949830",
+    "stats_written_at": 1798105362,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -558,15 +558,15 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798103263
+    "ts": 1798105015
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798103263
+    "ts": 1798105015
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798103263
+    "ts": 1798105015
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
@@ -770,7 +770,7 @@
   },
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
-    "ts": 1797646084
+    "ts": 1798105015
   },
   "ASIN_B08WJPYF33": {
     "price": 42,
@@ -1427,5 +1427,21 @@
   "TITLE_speed flash floor and bath c": {
     "price": 27.6,
     "ts": 1798101189
+  },
+  "ASIN_B00CI4494E": {
+    "price": 73.5,
+    "ts": 1798105256
+  },
+  "PROD_B00CI4494E": {
+    "price": 73.5,
+    "ts": 1798105256
+  },
+  "IMG_41FJspwD+jL": {
+    "price": 73.5,
+    "ts": 1798105256
+  },
+  "TITLE_عصير برتقال 1 لتر من جهينة": {
+    "price": 73.5,
+    "ts": 1798105256
   }
 }
