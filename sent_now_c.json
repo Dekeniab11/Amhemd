@@ -1,97 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2266,
+    "items": 2431,
     "sent": 2,
     "max_disc": 69,
     "session_healthy": true,
-    "run_id": "51616843366",
-    "stats_written_at": 1798127594,
+    "run_id": "51615150179",
+    "stats_written_at": 1798127036,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
-  },
-  "ASIN_B0FSKZ78BL": {
-    "price": 89.99,
-    "ts": 1797522107
-  },
-  "PROD_B0FSKZ78BL": {
-    "price": 89.99,
-    "ts": 1797522107
-  },
-  "IMG_41Qi19HENxL": {
-    "price": 89.99,
-    "ts": 1797522107
-  },
-  "TITLE_cadbury dairy milk chocolate": {
-    "price": 89.99,
-    "ts": 1797522107
-  },
-  "ASIN_B08WJKTV74": {
-    "price": 109.02,
-    "ts": 1797522149
-  },
-  "PROD_B08WJKTV74": {
-    "price": 109.02,
-    "ts": 1797522149
-  },
-  "IMG_41MtvC2qxRL": {
-    "price": 109.02,
-    "ts": 1797522149
-  },
-  "TITLE_cerelac 3 fruits with milk": {
-    "price": 109.02,
-    "ts": 1797522149
-  },
-  "ASIN_B07T2CBVZD": {
-    "price": 77.12,
-    "ts": 1797522150
-  },
-  "PROD_B07T2CBVZD": {
-    "price": 77.12,
-    "ts": 1797522150
-  },
-  "IMG_413ChOhn9AL": {
-    "price": 77.12,
-    "ts": 1797522150
-  },
-  "TITLE_johnson s baby conditioner g": {
-    "price": 77.12,
-    "ts": 1797522150
-  },
-  "ASIN_B0D9FD9V9C": {
-    "price": 89.36,
-    "ts": 1797522150
-  },
-  "PROD_B0D9FD9V9C": {
-    "price": 89.36,
-    "ts": 1797522150
-  },
-  "IMG_41UPeFjMDkL": {
-    "price": 89.36,
-    "ts": 1797522150
-  },
-  "TITLE_hero baby rice cereal withou": {
-    "price": 89.36,
-    "ts": 1797522150
-  },
-  "ASIN_B07K827QNR": {
-    "price": 8.28,
-    "ts": 1797522261
-  },
-  "PROD_B07K827QNR": {
-    "price": 8.28,
-    "ts": 1797522261
-  },
-  "IMG_41868WHl3pL": {
-    "price": 8.28,
-    "ts": 1797522261
-  },
-  "TITLE_almarai treats yogurt": {
-    "price": 8.28,
-    "ts": 1797522261
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0G3V8H5ZJ": {
     "price": 23,
@@ -631,15 +550,15 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798127257
+    "ts": 1798126681
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798127257
+    "ts": 1798126681
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1798127257
+    "ts": 1798126681
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
@@ -1111,22 +1030,22 @@
   },
   "TITLE_مافا طماطم تشيري بونيت 500": {
     "price": 76,
-    "ts": 1798127257
+    "ts": 1798124815
   },
-  "ASIN_B0FWCVN1R9": {
-    "price": 59.75,
-    "ts": 1798127256
+  "ASIN_B0HMNTG79D": {
+    "price": 13.5,
+    "ts": 1798128143
   },
-  "PROD_B0FWCVN1R9": {
-    "price": 59.75,
-    "ts": 1798127256
+  "PROD_B0HMNTG79D": {
+    "price": 13.5,
+    "ts": 1798128143
   },
-  "IMG_312DMLrwjgL": {
-    "price": 59.75,
-    "ts": 1798127256
+  "IMG_31tSdjfHbuL": {
+    "price": 13.5,
+    "ts": 1798128143
   },
-  "TITLE_موز محلي من اجروفيت عبوة من ": {
-    "price": 59.75,
-    "ts": 1798127256
+  "TITLE_valley greens balady lemon 2": {
+    "price": 13.5,
+    "ts": 1798128143
   }
 }
