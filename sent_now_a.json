@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2162,
+    "items": 2281,
     "sent": 2,
-    "max_disc": 62,
+    "max_disc": 74,
     "session_healthy": true,
-    "run_id": "51531645659",
-    "stats_written_at": 1798096376,
+    "run_id": "51528161888",
+    "stats_written_at": 1798094953,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0FWCVN1R9": {
     "price": 59.75,
@@ -1063,35 +1062,35 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798096309
+    "ts": 1798094880
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798096309
+    "ts": 1798094880
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798096309
+    "ts": 1798094880
   },
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
-    "ts": 1798096309
+    "ts": 1798094880
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798092967
+    "ts": 1798096553
   },
   "PROD_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798092967
+    "ts": 1798096553
   },
   "IMG_31RIQ2qB2jL": {
     "price": 18,
-    "ts": 1798092967
+    "ts": 1798096553
   },
   "TITLE_chupa chups melody pops cola": {
     "price": 18,
-    "ts": 1798092967
+    "ts": 1798096553
   },
   "ASIN_B0FPFRV3WQ": {
     "price": 73.68,
@@ -1108,53 +1107,5 @@
   "TITLE_ehrmann high protein pistach": {
     "price": 73.68,
     "ts": 1798042498
-  },
-  "ASIN_B00CI4494E": {
-    "price": 73.5,
-    "ts": 1798093777
-  },
-  "PROD_B00CI4494E": {
-    "price": 73.5,
-    "ts": 1798093777
-  },
-  "IMG_41FJspwD+jL": {
-    "price": 73.5,
-    "ts": 1798093777
-  },
-  "TITLE_عصير برتقال 1 لتر من جهينة": {
-    "price": 73.5,
-    "ts": 1798093777
-  },
-  "ASIN_B0119FIUNS": {
-    "price": 70,
-    "ts": 1798093779
-  },
-  "PROD_B0119FIUNS": {
-    "price": 70,
-    "ts": 1798093779
-  },
-  "IMG_41OoQHJmsEL": {
-    "price": 70,
-    "ts": 1798093779
-  },
-  "TITLE_عصير برتقال وجزر بيور من جهي": {
-    "price": 70,
-    "ts": 1798093779
-  },
-  "ASIN_B0114C2NRK": {
-    "price": 54.21,
-    "ts": 1798096060
-  },
-  "PROD_B0114C2NRK": {
-    "price": 54.21,
-    "ts": 1798096060
-  },
-  "IMG_41xgYlJGZFL": {
-    "price": 54.21,
-    "ts": 1798096060
-  },
-  "TITLE_مقشر للبشرة بالقهوة من بوبان": {
-    "price": 54.21,
-    "ts": 1798096060
   }
 }
