@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2513,
-    "sent": 1,
+    "items": 2516,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51527089669",
-    "stats_written_at": 1798094611,
+    "run_id": "51528613669",
+    "stats_written_at": 1798095278,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -542,35 +543,35 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1798096057
+    "ts": 1798009633
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1798096057
+    "ts": 1798009633
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1798096057
+    "ts": 1798009633
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1798096057
+    "ts": 1798009633
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798096058
+    "ts": 1798094908
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798096058
+    "ts": 1798094908
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798096058
+    "ts": 1798094908
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798096058
+    "ts": 1798094252
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -770,7 +771,7 @@
   },
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
-    "ts": 1797646084
+    "ts": 1798094908
   },
   "ASIN_B08WJPYF33": {
     "price": 42,
@@ -966,15 +967,15 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1797935895
+    "ts": 1798096075
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1797935895
+    "ts": 1798096075
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1797935895
+    "ts": 1798096075
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
@@ -1411,5 +1412,41 @@
   "TITLE_knorr shish tawook mix pack ": {
     "price": 15.25,
     "ts": 1798087402
+  },
+  "ASIN_B00CI4494E": {
+    "price": 73.5,
+    "ts": 1798095167
+  },
+  "PROD_B00CI4494E": {
+    "price": 73.5,
+    "ts": 1798095167
+  },
+  "IMG_41FJspwD+jL": {
+    "price": 73.5,
+    "ts": 1798095167
+  },
+  "TITLE_عصير برتقال 1 لتر من جهينة": {
+    "price": 73.5,
+    "ts": 1798095167
+  },
+  "ASIN_B0CY7SJYHL": {
+    "price": 21.51,
+    "ts": 1798095798
+  },
+  "PROD_B0CY7SJYHL": {
+    "price": 21.51,
+    "ts": 1798095798
+  },
+  "IMG_41y8S9zwJBL": {
+    "price": 21.51,
+    "ts": 1798095798
+  },
+  "TITLE_خطاف تخزين من بيجوي بيل مصنو": {
+    "price": 21.51,
+    "ts": 1798095798
+  },
+  "TITLE_مافا طماطم تشيري بونيت 500": {
+    "price": 76,
+    "ts": 1798096075
   }
 }
