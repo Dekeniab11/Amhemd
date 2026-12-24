@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2281,
-    "sent": 2,
-    "max_disc": 74,
+    "items": 2265,
+    "sent": 3,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51528161888",
-    "stats_written_at": 1798094953,
+    "run_id": "51525565126",
+    "stats_written_at": 1798094028,
     "stats_source": "bot",
-    "area": "الجيزة"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0FWCVN1R9": {
     "price": 59.75,
@@ -1062,35 +1063,35 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798094880
+    "ts": 1798095135
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798094880
+    "ts": 1798095135
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798094880
+    "ts": 1798095135
   },
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
-    "ts": 1798094880
+    "ts": 1798095135
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798094736
+    "ts": 1798092967
   },
   "PROD_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798094736
+    "ts": 1798092967
   },
   "IMG_31RIQ2qB2jL": {
     "price": 18,
-    "ts": 1798094736
+    "ts": 1798092967
   },
   "TITLE_chupa chups melody pops cola": {
     "price": 18,
-    "ts": 1798094736
+    "ts": 1798092967
   },
   "ASIN_B0FPFRV3WQ": {
     "price": 73.68,
@@ -1107,5 +1108,37 @@
   "TITLE_ehrmann high protein pistach": {
     "price": 73.68,
     "ts": 1798042498
+  },
+  "ASIN_B00CI4494E": {
+    "price": 73.5,
+    "ts": 1798093777
+  },
+  "PROD_B00CI4494E": {
+    "price": 73.5,
+    "ts": 1798093777
+  },
+  "IMG_41FJspwD+jL": {
+    "price": 73.5,
+    "ts": 1798093777
+  },
+  "TITLE_عصير برتقال 1 لتر من جهينة": {
+    "price": 73.5,
+    "ts": 1798093777
+  },
+  "ASIN_B0119FIUNS": {
+    "price": 70,
+    "ts": 1798093779
+  },
+  "PROD_B0119FIUNS": {
+    "price": 70,
+    "ts": 1798093779
+  },
+  "IMG_41OoQHJmsEL": {
+    "price": 70,
+    "ts": 1798093779
+  },
+  "TITLE_عصير برتقال وجزر بيور من جهي": {
+    "price": 70,
+    "ts": 1798093779
   }
 }
