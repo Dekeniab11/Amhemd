@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2062,
-    "sent": 1,
-    "max_disc": 74,
+    "items": 1860,
+    "sent": 0,
+    "max_disc": 55,
     "session_healthy": true,
-    "run_id": "51474641531",
-    "stats_written_at": 1798073298,
+    "run_id": "51481387473",
+    "stats_written_at": 1798075869,
     "stats_source": "bot",
-    "area": "الجيزة"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0G1YPVLD8": {
     "price": 44.06,
