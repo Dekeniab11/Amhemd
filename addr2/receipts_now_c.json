@@ -1,37 +1,117 @@
 {
- "ts": 1798127036,
+ "ts": 1798128795,
  "receipts": [
   {
-   "ts": 1798126680,
+   "ts": 1798128142,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Balady Lemon 250g\n💰 13.5 جنيه بدل 22\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTG79D",
+   "photo": true,
+   "message_id": 5183
+  },
+  {
+   "ts": 1798128143,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Balady Lemon 250g\n💰 13.5 جنيه بدل 22\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTG79D",
+   "photo": true,
+   "message_id": 29961
+  },
+  {
+   "ts": 1798128220,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Pico Black Seed Honey\n💰 82.5 جنيه بدل 127\n🏷 القسم: المربى والعسل والسبريد (Jams, Honey & Spreads)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZGGVNW",
+   "photo": true,
+   "message_id": 5184
+  },
+  {
+   "ts": 1798128221,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Pico Black Seed Honey\n💰 82.5 جنيه بدل 127\n🏷 القسم: المربى والعسل والسبريد (Jams, Honey & Spreads)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZGGVNW",
+   "photo": true,
+   "message_id": 29962
+  },
+  {
+   "ts": 1798128443,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Agrovate Fresh Bananas\n💰 59.75 جنيه بدل 94.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVN1R9",
+   "photo": true,
+   "message_id": 5185
+  },
+  {
+   "ts": 1798128444,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Agrovate Fresh Bananas\n💰 59.75 جنيه بدل 94.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVN1R9",
+   "photo": true,
+   "message_id": 29963
+  },
+  {
+   "ts": 1798128444,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 5174
+   "message_id": 5186
   },
   {
-   "ts": 1798126681,
+   "ts": 1798128445,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 29949
+   "message_id": 29964
   },
   {
-   "ts": 1798126682,
+   "ts": 1798128446,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Agrovate Red Bell Peppers\n💰 54.75 جنيه بدل 83.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCSLLKX",
+   "photo": true,
+   "message_id": 5187
+  },
+  {
+   "ts": 1798128446,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Agrovate Red Bell Peppers\n💰 54.75 جنيه بدل 83.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCSLLKX",
+   "photo": true,
+   "message_id": 29965
+  },
+  {
+   "ts": 1798128447,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5175
+   "message_id": 5188
   },
   {
-   "ts": 1798126682,
+   "ts": 1798128447,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 29950
+   "message_id": 29966
+  },
+  {
+   "ts": 1798128517,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 48% في أمازون ناو\n📦 Frida Air freshner Rose Gold 460ml\n💰 92.63 جنيه بدل 179\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FM8C7GXW",
+   "photo": true,
+   "message_id": 5190
+  },
+  {
+   "ts": 1798128518,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 48% في أمازون ناو\n📦 Frida Air freshner Rose Gold 460ml\n💰 92.63 جنيه بدل 179\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FM8C7GXW",
+   "photo": true,
+   "message_id": 29968
   }
  ]
 }
