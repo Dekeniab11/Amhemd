@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
@@ -1379,5 +1380,21 @@
   "TITLE_juhayna pure fruit juice": {
     "price": 70,
     "ts": 1798069277
+  },
+  "ASIN_B0CY7SJYHL": {
+    "price": 21.51,
+    "ts": 1798073027
+  },
+  "PROD_B0CY7SJYHL": {
+    "price": 21.51,
+    "ts": 1798073027
+  },
+  "IMG_41y8S9zwJBL": {
+    "price": 21.51,
+    "ts": 1798073027
+  },
+  "TITLE_خطاف تخزين من بيجوي بيل مصنو": {
+    "price": 21.51,
+    "ts": 1798073027
   }
 }
