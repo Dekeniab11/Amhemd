@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2218,
-    "sent": 0,
+    "items": 2214,
+    "sent": 2,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "51667101101",
-    "stats_written_at": 1798147144,
+    "run_id": "51671332002",
+    "stats_written_at": 1798148949,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -915,5 +915,37 @@
   "TITLE_مرطب يومي صن اند سي مع عامل ": {
     "price": 103.5,
     "ts": 1798141394
+  },
+  "ASIN_B0FY3DF78H": {
+    "price": 25,
+    "ts": 1798148391
+  },
+  "PROD_B0FY3DF78H": {
+    "price": 25,
+    "ts": 1798148391
+  },
+  "IMG_31vBpN0ObBL": {
+    "price": 25,
+    "ts": 1798148391
+  },
+  "TITLE_كريسينا دايت من الاصدقة، 200": {
+    "price": 25,
+    "ts": 1798148391
+  },
+  "ASIN_B0B2P6N9X2": {
+    "price": 43.13,
+    "ts": 1798148616
+  },
+  "PROD_B0B2P6N9X2": {
+    "price": 43.13,
+    "ts": 1798148616
+  },
+  "IMG_41yX8blvPyL": {
+    "price": 43.13,
+    "ts": 1798148616
+  },
+  "TITLE_مقشر القدمين من ايفا، للجنسي": {
+    "price": 43.13,
+    "ts": 1798148616
   }
 }
