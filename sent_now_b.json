@@ -527,5 +527,37 @@
   "TITLE_fuchs tooth brushes bi level": {
     "price": 28.5,
     "ts": 1798126456
+  },
+  "ASIN_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1798126543
+  },
+  "PROD_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1798126543
+  },
+  "IMG_4135CE8KF1S": {
+    "price": 28,
+    "ts": 1798126543
+  },
+  "TITLE_loacker crispy wafers": {
+    "price": 28,
+    "ts": 1798126543
+  },
+  "ASIN_B0FKN2KNLS": {
+    "price": 37.6,
+    "ts": 1798126544
+  },
+  "PROD_B0FKN2KNLS": {
+    "price": 37.6,
+    "ts": 1798126544
+  },
+  "IMG_314r6KTe04L": {
+    "price": 37.6,
+    "ts": 1798126544
+  },
+  "TITLE_norica white sesame seeds": {
+    "price": 37.6,
+    "ts": 1798126544
   }
 }
