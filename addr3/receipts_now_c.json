@@ -1,21 +1,133 @@
 {
- "ts": 1798134567,
+ "ts": 1798136377,
  "receipts": [
   {
-   "ts": 1798134214,
+   "ts": 1798135728,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Balady Lemon 250g\n💰 13.5 جنيه بدل 22\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTG79D",
+   "photo": true,
+   "message_id": 5208
+  },
+  {
+   "ts": 1798135729,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Balady Lemon 250g\n💰 13.5 جنيه بدل 22\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTG79D",
+   "photo": true,
+   "message_id": 29999
+  },
+  {
+   "ts": 1798135729,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Valley Greens - Iceberg Lettuce 1pc\n💰 25 جنيه بدل 44.9\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNMDJ9S",
+   "photo": true,
+   "message_id": 5209
+  },
+  {
+   "ts": 1798135730,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Valley Greens - Iceberg Lettuce 1pc\n💰 25 جنيه بدل 44.9\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNMDJ9S",
+   "photo": true,
+   "message_id": 30000
+  },
+  {
+   "ts": 1798136018,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 موز محلي من اجروفيت - عبوة من 5 قطع، مصر\n💰 59.75 جنيه بدل 94.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVN1R9",
+   "photo": true,
+   "message_id": 5220
+  },
+  {
+   "ts": 1798136019,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 موز محلي من اجروفيت - عبوة من 5 قطع، مصر\n💰 59.75 جنيه بدل 94.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVN1R9",
+   "photo": true,
+   "message_id": 30013
+  },
+  {
+   "ts": 1798136020,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 5201
+   "message_id": 5221
   },
   {
-   "ts": 1798134215,
+   "ts": 1798136020,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 29990
+   "message_id": 30014
+  },
+  {
+   "ts": 1798136021,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 49% في أمازون ناو\n📦 طماطم كرزية من اجروفيت 250 جرام، مصر\n💰 50.95 جنيه بدل 99.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTW563",
+   "photo": true,
+   "message_id": 5222
+  },
+  {
+   "ts": 1798136022,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 49% في أمازون ناو\n📦 طماطم كرزية من اجروفيت 250 جرام، مصر\n💰 50.95 جنيه بدل 99.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTW563",
+   "photo": true,
+   "message_id": 30015
+  },
+  {
+   "ts": 1798136023,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 فلفل ريد بيل من اجروفيت، عبوة من 3 قطع، مصر\n💰 54.75 جنيه بدل 83.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCSLLKX",
+   "photo": false,
+   "message_id": 5223
+  },
+  {
+   "ts": 1798136023,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 فلفل ريد بيل من اجروفيت، عبوة من 3 قطع، مصر\n💰 54.75 جنيه بدل 83.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCSLLKX",
+   "photo": true,
+   "message_id": 30016
+  },
+  {
+   "ts": 1798136086,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 48% في أمازون ناو\n📦 معطر اكوا سينسيشن روز جولد من فريدا - 460 مل\n💰 92.63 جنيه بدل 179\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FM8C7GXW",
+   "photo": true,
+   "message_id": 5227
+  },
+  {
+   "ts": 1798136087,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 48% في أمازون ناو\n📦 معطر اكوا سينسيشن روز جولد من فريدا - 460 مل\n💰 92.63 جنيه بدل 179\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FM8C7GXW",
+   "photo": false,
+   "message_id": 30020
+  },
+  {
+   "ts": 1798136188,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 كادبوري لوح شوكولاتة بالبندق من ديري ميلك (50 جرام)\n💰 39.99 جنيه بدل 70\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FTMHYKZ7",
+   "photo": true,
+   "message_id": 5228
+  },
+  {
+   "ts": 1798136188,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 كادبوري لوح شوكولاتة بالبندق من ديري ميلك (50 جرام)\n💰 39.99 جنيه بدل 70\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FTMHYKZ7",
+   "photo": true,
+   "message_id": 30021
   }
  ]
 }
