@@ -739,5 +739,101 @@
   "TITLE_cooks salt 700g": {
     "price": 20.13,
     "ts": 1798126536
+  },
+  "ASIN_B0114E6PQI": {
+    "price": 29.7,
+    "ts": 1798126630
+  },
+  "PROD_B0114E6PQI": {
+    "price": 29.7,
+    "ts": 1798126630
+  },
+  "IMG_41l5ELSIDNL": {
+    "price": 29.7,
+    "ts": 1798126630
+  },
+  "TITLE_bobana vitamin c sheet mask ": {
+    "price": 29.7,
+    "ts": 1798126630
+  },
+  "ASIN_B00H56KCUU": {
+    "price": 345.58,
+    "ts": 1798126635
+  },
+  "PROD_B00H56KCUU": {
+    "price": 345.58,
+    "ts": 1798126635
+  },
+  "IMG_21D8553DTLL": {
+    "price": 345.58,
+    "ts": 1798126635
+  },
+  "TITLE_maybelline new york baby ski": {
+    "price": 345.58,
+    "ts": 1798126635
+  },
+  "ASIN_B0114C7JQU": {
+    "price": 136.85,
+    "ts": 1798126637
+  },
+  "PROD_B0114C7JQU": {
+    "price": 136.85,
+    "ts": 1798126637
+  },
+  "IMG_31jk3Bykr0L": {
+    "price": 136.85,
+    "ts": 1798126637
+  },
+  "TITLE_bobana hair serum jojoba oil": {
+    "price": 136.85,
+    "ts": 1798126637
+  },
+  "ASIN_B08WJMSZYJ": {
+    "price": 55.76,
+    "ts": 1798126639
+  },
+  "PROD_B08WJMSZYJ": {
+    "price": 55.76,
+    "ts": 1798126639
+  },
+  "IMG_3190gFAuqML": {
+    "price": 55.76,
+    "ts": 1798126639
+  },
+  "TITLE_bobana natural mud mask 400 ": {
+    "price": 55.76,
+    "ts": 1798126639
+  },
+  "ASIN_B0114C3GDA": {
+    "price": 49.3,
+    "ts": 1798126640
+  },
+  "PROD_B0114C3GDA": {
+    "price": 49.3,
+    "ts": 1798126640
+  },
+  "IMG_31PR0CxGe0L": {
+    "price": 49.3,
+    "ts": 1798126640
+  },
+  "TITLE_bobana bobana shea butter mu": {
+    "price": 49.3,
+    "ts": 1798126640
+  },
+  "ASIN_B093G5FLP8": {
+    "price": 25,
+    "ts": 1798126727
+  },
+  "PROD_B093G5FLP8": {
+    "price": 25,
+    "ts": 1798126727
+  },
+  "IMG_41NmtS2Sl7L": {
+    "price": 25,
+    "ts": 1798126727
+  },
+  "TITLE_dobella basil seed drink": {
+    "price": 25,
+    "ts": 1798126727
   }
 }
