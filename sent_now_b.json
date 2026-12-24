@@ -13,150 +13,6 @@
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
-  "ASIN_B0G1YPVLD8": {
-    "price": 44.06,
-    "ts": 1797529949
-  },
-  "PROD_B0G1YPVLD8": {
-    "price": 44.06,
-    "ts": 1797529949
-  },
-  "IMG_31RM6QQaX0L": {
-    "price": 44.06,
-    "ts": 1797529949
-  },
-  "TITLE_hipro cookies yogurt drink": {
-    "price": 44.06,
-    "ts": 1797529949
-  },
-  "ASIN_B08X5YTBFW": {
-    "price": 28.5,
-    "ts": 1797530037
-  },
-  "PROD_B08X5YTBFW": {
-    "price": 28.5,
-    "ts": 1797530037
-  },
-  "IMG_318B51FokDL": {
-    "price": 28.5,
-    "ts": 1797530037
-  },
-  "TITLE_fuchs interdent toothbrush f": {
-    "price": 28.5,
-    "ts": 1797530037
-  },
-  "ASIN_B085D3QHQX": {
-    "price": 28.5,
-    "ts": 1797530039
-  },
-  "PROD_B085D3QHQX": {
-    "price": 28.5,
-    "ts": 1797530039
-  },
-  "IMG_31qJjFJ8BrL": {
-    "price": 28.5,
-    "ts": 1797530039
-  },
-  "TITLE_fuchs tooth brushes bi level": {
-    "price": 28.5,
-    "ts": 1797530039
-  },
-  "ASIN_B08X49S1Z6": {
-    "price": 28,
-    "ts": 1797530122
-  },
-  "PROD_B08X49S1Z6": {
-    "price": 28,
-    "ts": 1797530122
-  },
-  "IMG_4135CE8KF1S": {
-    "price": 28,
-    "ts": 1797530122
-  },
-  "TITLE_loacker crispy wafers": {
-    "price": 28,
-    "ts": 1797530122
-  },
-  "ASIN_B0FKN2KNLS": {
-    "price": 37.6,
-    "ts": 1797530123
-  },
-  "PROD_B0FKN2KNLS": {
-    "price": 37.6,
-    "ts": 1797530123
-  },
-  "IMG_314r6KTe04L": {
-    "price": 37.6,
-    "ts": 1797530123
-  },
-  "TITLE_norica white sesame seeds": {
-    "price": 37.6,
-    "ts": 1797530123
-  },
-  "ASIN_B08WJLGH2H": {
-    "price": 130.19,
-    "ts": 1797530126
-  },
-  "PROD_B08WJLGH2H": {
-    "price": 130.19,
-    "ts": 1797530126
-  },
-  "IMG_41cgPf827ML": {
-    "price": 130.19,
-    "ts": 1797530126
-  },
-  "TITLE_abu auf mixed nuts": {
-    "price": 130.19,
-    "ts": 1797530126
-  },
-  "ASIN_B0BBDF2GCH": {
-    "price": 71.4,
-    "ts": 1797530235
-  },
-  "PROD_B0BBDF2GCH": {
-    "price": 71.4,
-    "ts": 1797530235
-  },
-  "IMG_31bnuwO4PgL": {
-    "price": 71.4,
-    "ts": 1797530235
-  },
-  "TITLE_luna eau de cologne twist be": {
-    "price": 71.4,
-    "ts": 1797530235
-  },
-  "ASIN_B00M3IFUMK": {
-    "price": 1432.8,
-    "ts": 1797530236
-  },
-  "PROD_B00M3IFUMK": {
-    "price": 1432.8,
-    "ts": 1797530236
-  },
-  "IMG_41pRN8Xr6GL": {
-    "price": 1432.8,
-    "ts": 1797530236
-  },
-  "TITLE_armaf club de nuit intense m": {
-    "price": 1432.8,
-    "ts": 1797530236
-  },
-  "ASIN_B0FXH2PZ4Q": {
-    "price": 25.2,
-    "ts": 1797530336
-  },
-  "PROD_B0FXH2PZ4Q": {
-    "price": 25.2,
-    "ts": 1797530336
-  },
-  "IMG_216OADOxwEL": {
-    "price": 25.2,
-    "ts": 1797530336
-  },
-  "TITLE_waterkind electrolyte sparkl": {
-    "price": 25.2,
-    "ts": 1797530336
-  },
   "ASIN_B08WJKTV74": {
     "price": 64,
     "ts": 1798098317
@@ -168,26 +24,6 @@
   "IMG_41MtvC2qxRL": {
     "price": 64,
     "ts": 1798098317
-  },
-  "TITLE_cerelac 3 fruits with milk": {
-    "price": 109.02,
-    "ts": 1797530423
-  },
-  "ASIN_B08WJN74WN": {
-    "price": 47.25,
-    "ts": 1797530471
-  },
-  "PROD_B08WJN74WN": {
-    "price": 47.25,
-    "ts": 1797530471
-  },
-  "IMG_413iNVxeiOL": {
-    "price": 47.25,
-    "ts": 1797530471
-  },
-  "TITLE_feba balsam plus sensitive d": {
-    "price": 47.25,
-    "ts": 1797530471
   },
   "ASIN_B0BHZPTPY2": {
     "price": 18.71,
@@ -644,5 +480,37 @@
   "TITLE_بلسم للاطفال من جونسون 500 م": {
     "price": 107.95,
     "ts": 1798132542
+  },
+  "ASIN_B08X5YTBFW": {
+    "price": 28.5,
+    "ts": 1798135452
+  },
+  "PROD_B08X5YTBFW": {
+    "price": 28.5,
+    "ts": 1798135452
+  },
+  "IMG_318B51FokDL": {
+    "price": 28.5,
+    "ts": 1798135452
+  },
+  "TITLE_فرشاة اسنان للكبار انتردنت م": {
+    "price": 28.5,
+    "ts": 1798135452
+  },
+  "ASIN_B085D3QHQX": {
+    "price": 28.5,
+    "ts": 1798135454
+  },
+  "PROD_B085D3QHQX": {
+    "price": 28.5,
+    "ts": 1798135454
+  },
+  "IMG_31qJjFJ8BrL": {
+    "price": 28.5,
+    "ts": 1798135454
+  },
+  "TITLE_فرشاة فوكس بي ليفل اسنان ثنا": {
+    "price": 28.5,
+    "ts": 1798135454
   }
 }
