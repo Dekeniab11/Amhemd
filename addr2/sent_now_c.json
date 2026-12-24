@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2513,
-    "sent": 1,
+    "items": 2509,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51527089669",
-    "stats_written_at": 1798094611,
+    "run_id": "51531654613",
+    "stats_written_at": 1798096418,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -542,35 +542,35 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1798009633
+    "ts": 1798096057
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1798009633
+    "ts": 1798096057
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1798009633
+    "ts": 1798096057
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1798009633
+    "ts": 1798096057
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798094252
+    "ts": 1798096058
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798094252
+    "ts": 1798096058
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798094252
+    "ts": 1798096058
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798094252
+    "ts": 1798096058
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
