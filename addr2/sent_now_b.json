@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2062,
+    "items": 2067,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51620137856",
-    "stats_written_at": 1798128705,
+    "run_id": "51625147862",
+    "stats_written_at": 1798130459,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -27,70 +27,6 @@
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
     "ts": 1798112369
-  },
-  "ASIN_B0FWK1BKBV": {
-    "price": 46,
-    "ts": 1797523328
-  },
-  "PROD_B0FWK1BKBV": {
-    "price": 46,
-    "ts": 1797523328
-  },
-  "IMG_41F6uz-XCtL": {
-    "price": 46,
-    "ts": 1797523328
-  },
-  "TITLE_shahd chicken liver": {
-    "price": 46,
-    "ts": 1797523328
-  },
-  "ASIN_B0G1YLM4PQ": {
-    "price": 44,
-    "ts": 1797523328
-  },
-  "PROD_B0G1YLM4PQ": {
-    "price": 44,
-    "ts": 1797523328
-  },
-  "IMG_31HvyzIq6NL": {
-    "price": 44,
-    "ts": 1797523328
-  },
-  "TITLE_hipro mixed berry yogurt dri": {
-    "price": 44,
-    "ts": 1797523328
-  },
-  "ASIN_B0G1YKR39H": {
-    "price": 7,
-    "ts": 1797523572
-  },
-  "PROD_B0G1YKR39H": {
-    "price": 7,
-    "ts": 1797523572
-  },
-  "IMG_512mEmKbAdL": {
-    "price": 7,
-    "ts": 1797523572
-  },
-  "TITLE_danone plain yoghurt cup": {
-    "price": 7,
-    "ts": 1797523572
-  },
-  "ASIN_B0G25Z4JPS": {
-    "price": 5,
-    "ts": 1797523637
-  },
-  "PROD_B0G25Z4JPS": {
-    "price": 5,
-    "ts": 1797523637
-  },
-  "IMG_41Kn77naMHL": {
-    "price": 5,
-    "ts": 1797523637
-  },
-  "TITLE_rich bake lebanese bread": {
-    "price": 5,
-    "ts": 1797523637
   },
   "ASIN_B0G1ZGGVNW": {
     "price": 82.5,
