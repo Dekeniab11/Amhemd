@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2497,
-    "sent": 2,
-    "max_disc": 68,
+    "items": 2329,
+    "sent": 3,
+    "max_disc": 69,
     "session_healthy": true,
-    "run_id": "51545946317",
-    "stats_written_at": 1798101867,
+    "run_id": "51547604120",
+    "stats_written_at": 1798102424,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -558,19 +559,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798103263
+    "ts": 1798101508
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798103263
+    "ts": 1798101508
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798103263
+    "ts": 1798101508
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798103263
+    "ts": 1798101508
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -966,15 +967,15 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1797935895
+    "ts": 1798103273
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1797935895
+    "ts": 1798103273
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1797935895
+    "ts": 1798103273
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
@@ -1427,5 +1428,41 @@
   "TITLE_speed flash floor and bath c": {
     "price": 27.6,
     "ts": 1798101189
+  },
+  "ASIN_B0CY7SJYHL": {
+    "price": 21.51,
+    "ts": 1798101811
+  },
+  "PROD_B0CY7SJYHL": {
+    "price": 21.51,
+    "ts": 1798101811
+  },
+  "IMG_41y8S9zwJBL": {
+    "price": 21.51,
+    "ts": 1798101811
+  },
+  "TITLE_خطاف تخزين من بيجوي بيل مصنو": {
+    "price": 21.51,
+    "ts": 1798101811
+  },
+  "TITLE_مافا طماطم تشيري بونيت 500": {
+    "price": 76,
+    "ts": 1798103273
+  },
+  "ASIN_B00CI4494E": {
+    "price": 73.5,
+    "ts": 1798102318
+  },
+  "PROD_B00CI4494E": {
+    "price": 73.5,
+    "ts": 1798102318
+  },
+  "IMG_41FJspwD+jL": {
+    "price": 73.5,
+    "ts": 1798102318
+  },
+  "TITLE_عصير برتقال 1 لتر من جهينة": {
+    "price": 73.5,
+    "ts": 1798102318
   }
 }
