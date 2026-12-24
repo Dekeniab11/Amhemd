@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2082,
-    "sent": 1,
+    "items": 2218,
+    "sent": 0,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "51668943348",
-    "stats_written_at": 1798147959,
+    "run_id": "51667101101",
+    "stats_written_at": 1798147144,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
@@ -901,116 +900,36 @@
     "price": 29.7,
     "ts": 1798136051
   },
-  "ASIN_B0114C2NRK": {
-    "price": 54.21,
-    "ts": 1798136832
-  },
-  "PROD_B0114C2NRK": {
-    "price": 54.21,
-    "ts": 1798136832
-  },
-  "IMG_41xgYlJGZFL": {
-    "price": 54.21,
-    "ts": 1798136832
-  },
-  "TITLE_مقشر للبشرة بالقهوة من بوبان": {
-    "price": 54.21,
-    "ts": 1798136832
-  },
-  "ASIN_B0114C3GDA": {
-    "price": 49.3,
-    "ts": 1798136833
-  },
-  "PROD_B0114C3GDA": {
-    "price": 49.3,
-    "ts": 1798136833
-  },
-  "IMG_31PR0CxGe0L": {
-    "price": 49.3,
-    "ts": 1798136833
-  },
-  "TITLE_ماسك الطمي بخلاصة زبدة الشيا": {
-    "price": 49.3,
-    "ts": 1798136833
-  },
-  "ASIN_B0BD9J465K": {
+  "ASIN_B07P6YN5DG": {
     "price": 103.5,
-    "ts": 1798136835
+    "ts": 1798141394
   },
-  "PROD_B0BD9J465K": {
+  "PROD_B07P6YN5DG": {
     "price": 103.5,
-    "ts": 1798136835
+    "ts": 1798141394
   },
-  "IMG_31X2MBtS14L": {
+  "IMG_41WkcEHY5QL": {
     "price": 103.5,
-    "ts": 1798136835
+    "ts": 1798141394
   },
-  "TITLE_كريم شعر بانثينول من هيبتا 1": {
+  "TITLE_مرطب يومي صن اند سي مع عامل ": {
     "price": 103.5,
-    "ts": 1798136835
-  },
-  "ASIN_B00CI4494E": {
-    "price": 73.5,
-    "ts": 1798136908
-  },
-  "PROD_B00CI4494E": {
-    "price": 73.5,
-    "ts": 1798136908
-  },
-  "IMG_41FJspwD+jL": {
-    "price": 73.5,
-    "ts": 1798136908
-  },
-  "TITLE_عصير برتقال 1 لتر من جهينة": {
-    "price": 73.5,
-    "ts": 1798136908
-  },
-  "ASIN_B093G5FLP8": {
-    "price": 25,
-    "ts": 1798136910
-  },
-  "PROD_B093G5FLP8": {
-    "price": 25,
-    "ts": 1798136910
-  },
-  "IMG_41NmtS2Sl7L": {
-    "price": 25,
-    "ts": 1798136910
-  },
-  "TITLE_بذور الريحان مع عصير التفاح ": {
-    "price": 25,
-    "ts": 1798136910
-  },
-  "ASIN_B0119FIUNS": {
-    "price": 70,
-    "ts": 1798136911
-  },
-  "PROD_B0119FIUNS": {
-    "price": 70,
-    "ts": 1798136911
-  },
-  "IMG_41OoQHJmsEL": {
-    "price": 70,
-    "ts": 1798136911
-  },
-  "TITLE_عصير برتقال وجزر بيور من جهي": {
-    "price": 70,
-    "ts": 1798136911
+    "ts": 1798141394
   },
   "ASIN_B0FY3DF78H": {
     "price": 25,
-    "ts": 1798147415
+    "ts": 1798148391
   },
   "PROD_B0FY3DF78H": {
     "price": 25,
-    "ts": 1798147415
+    "ts": 1798148391
   },
   "IMG_31vBpN0ObBL": {
     "price": 25,
-    "ts": 1798147415
+    "ts": 1798148391
   },
   "TITLE_كريسينا دايت من الاصدقة، 200": {
     "price": 25,
-    "ts": 1798147415
+    "ts": 1798148391
   }
 }
