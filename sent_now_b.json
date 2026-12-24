@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1863,
+    "items": 2048,
     "sent": 0,
-    "max_disc": 55,
+    "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51633214492",
-    "stats_written_at": 1798133464,
+    "run_id": "51635925130",
+    "stats_written_at": 1798134502,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
@@ -483,50 +482,34 @@
   },
   "ASIN_B08X5YTBFW": {
     "price": 28.5,
-    "ts": 1798135452
+    "ts": 1798135845
   },
   "PROD_B08X5YTBFW": {
     "price": 28.5,
-    "ts": 1798135452
+    "ts": 1798135845
   },
   "IMG_318B51FokDL": {
     "price": 28.5,
-    "ts": 1798135452
+    "ts": 1798135845
   },
   "TITLE_فرشاة اسنان للكبار انتردنت م": {
     "price": 28.5,
-    "ts": 1798135452
+    "ts": 1798135845
   },
   "ASIN_B085D3QHQX": {
     "price": 28.5,
-    "ts": 1798135454
+    "ts": 1798135846
   },
   "PROD_B085D3QHQX": {
     "price": 28.5,
-    "ts": 1798135454
+    "ts": 1798135846
   },
   "IMG_31qJjFJ8BrL": {
     "price": 28.5,
-    "ts": 1798135454
+    "ts": 1798135846
   },
   "TITLE_فرشاة فوكس بي ليفل اسنان ثنا": {
     "price": 28.5,
-    "ts": 1798135454
-  },
-  "ASIN_B08X49S1Z6": {
-    "price": 28,
-    "ts": 1798135533
-  },
-  "PROD_B08X49S1Z6": {
-    "price": 28,
-    "ts": 1798135533
-  },
-  "IMG_4135CE8KF1S": {
-    "price": 28,
-    "ts": 1798135533
-  },
-  "TITLE_ويفر مقرمش بحشوة الكاكاو وال": {
-    "price": 28,
-    "ts": 1798135533
+    "ts": 1798135846
   }
 }
