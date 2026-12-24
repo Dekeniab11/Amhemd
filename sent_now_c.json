@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
@@ -966,15 +967,15 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1797935895
+    "ts": 1798123669
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1797935895
+    "ts": 1798123669
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1797935895
+    "ts": 1798123669
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
@@ -1443,5 +1444,9 @@
   "TITLE_عصير برتقال 1 لتر من جهينة": {
     "price": 73.5,
     "ts": 1798105256
+  },
+  "TITLE_مافا طماطم تشيري بونيت 500": {
+    "price": 76,
+    "ts": 1798123669
   }
 }
