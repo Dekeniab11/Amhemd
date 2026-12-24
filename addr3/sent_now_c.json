@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2482,
-    "sent": 0,
+    "items": 2486,
+    "sent": 1,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51506218244",
-    "stats_written_at": 1798086008,
+    "run_id": "51510571346",
+    "stats_written_at": 1798087843,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -1395,5 +1395,21 @@
   "TITLE_عصير برتقال 1 لتر من جهينة": {
     "price": 73.5,
     "ts": 1798075110
+  },
+  "ASIN_B07RRD77HB": {
+    "price": 12,
+    "ts": 1798087460
+  },
+  "PROD_B07RRD77HB": {
+    "price": 12,
+    "ts": 1798087460
+  },
+  "IMG_31fk28gobLL": {
+    "price": 12,
+    "ts": 1798087460
+  },
+  "TITLE_مافا شبت 100 جرام": {
+    "price": 12,
+    "ts": 1798087460
   }
 }
