@@ -1,14 +1,15 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2475,
+    "items": 2458,
     "sent": 1,
     "max_disc": 69,
     "session_healthy": true,
-    "run_id": "51635925130",
-    "stats_written_at": 1798134567,
+    "run_id": "51631116526",
+    "stats_written_at": 1798132806,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -1088,36 +1089,36 @@
     "price": 27.6,
     "ts": 1798101532
   },
-  "ASIN_B0HMNTG79D": {
-    "price": 13.5,
-    "ts": 1798135729
+  "ASIN_B0FWCVN1R9": {
+    "price": 59.75,
+    "ts": 1798135628
   },
-  "PROD_B0HMNTG79D": {
-    "price": 13.5,
-    "ts": 1798135729
+  "PROD_B0FWCVN1R9": {
+    "price": 59.75,
+    "ts": 1798135628
   },
-  "IMG_31tSdjfHbuL": {
-    "price": 13.5,
-    "ts": 1798135729
+  "IMG_312DMLrwjgL": {
+    "price": 59.75,
+    "ts": 1798135628
   },
-  "TITLE_valley greens balady lemon 2": {
-    "price": 13.5,
-    "ts": 1798135729
+  "TITLE_موز محلي من اجروفيت عبوة من ": {
+    "price": 59.75,
+    "ts": 1798135628
   },
-  "ASIN_B0HMNMDJ9S": {
-    "price": 25,
-    "ts": 1798135730
+  "ASIN_B0FTMHYKZ7": {
+    "price": 39.99,
+    "ts": 1798135781
   },
-  "PROD_B0HMNMDJ9S": {
-    "price": 25,
-    "ts": 1798135730
+  "PROD_B0FTMHYKZ7": {
+    "price": 39.99,
+    "ts": 1798135781
   },
-  "IMG_41s3f5qR2cL": {
-    "price": 25,
-    "ts": 1798135730
+  "IMG_413O9O2I9RL": {
+    "price": 39.99,
+    "ts": 1798135781
   },
-  "TITLE_valley greens iceberg lettuc": {
-    "price": 25,
-    "ts": 1798135730
+  "TITLE_كادبوري لوح شوكولاتة بالبندق": {
+    "price": 39.99,
+    "ts": 1798135781
   }
 }
