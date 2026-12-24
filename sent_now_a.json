@@ -723,5 +723,21 @@
   "TITLE_cadbury dairy milk chocolate": {
     "price": 39.99,
     "ts": 1798126449
+  },
+  "ASIN_B07QZNNQZ2": {
+    "price": 20.13,
+    "ts": 1798126536
+  },
+  "PROD_B07QZNNQZ2": {
+    "price": 20.13,
+    "ts": 1798126536
+  },
+  "IMG_41Ki9JyzHPL": {
+    "price": 20.13,
+    "ts": 1798126536
+  },
+  "TITLE_cooks salt 700g": {
+    "price": 20.13,
+    "ts": 1798126536
   }
 }
