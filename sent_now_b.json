@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
@@ -559,5 +560,21 @@
   "TITLE_norica white sesame seeds": {
     "price": 37.6,
     "ts": 1798126544
+  },
+  "ASIN_B08X5YTBFW": {
+    "price": 28.5,
+    "ts": 1798127057
+  },
+  "PROD_B08X5YTBFW": {
+    "price": 28.5,
+    "ts": 1798127057
+  },
+  "IMG_318B51FokDL": {
+    "price": 28.5,
+    "ts": 1798127057
+  },
+  "TITLE_فرشاة اسنان للكبار انتردنت م": {
+    "price": 28.5,
+    "ts": 1798127057
   }
 }
