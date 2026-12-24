@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2091,
+    "items": 2085,
     "sent": 2,
     "max_disc": 74,
     "session_healthy": true,
-    "run_id": "51510571346",
-    "stats_written_at": 1798087696,
+    "run_id": "51514803346",
+    "stats_written_at": 1798089499,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -158,15 +158,15 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798087536
+    "ts": 1798089340
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798087536
+    "ts": 1798089340
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798087536
+    "ts": 1798089340
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 109.02,
@@ -574,7 +574,7 @@
   },
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
-    "ts": 1798087536
+    "ts": 1798089340
   },
   "TITLE_بسكويت كلاسيك كوكيز برقائق ا": {
     "price": 55,
@@ -582,19 +582,19 @@
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798087321
+    "ts": 1798089121
   },
   "PROD_B0DW13GWHT": {
     "price": 18,
-    "ts": 1798087321
+    "ts": 1798089121
   },
   "IMG_31RIQ2qB2jL": {
     "price": 18,
-    "ts": 1798087321
+    "ts": 1798089121
   },
   "TITLE_chupa chups melody pops cola": {
     "price": 18,
-    "ts": 1798087321
+    "ts": 1798089121
   },
   "ASIN_B0FPFRV3WQ": {
     "price": 73.68,
