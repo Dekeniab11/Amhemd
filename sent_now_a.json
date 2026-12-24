@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
@@ -835,5 +836,21 @@
   "TITLE_dobella basil seed drink": {
     "price": 25,
     "ts": 1798126727
+  },
+  "ASIN_B08WJMVXXG": {
+    "price": 132.19,
+    "ts": 1798127152
+  },
+  "PROD_B08WJMVXXG": {
+    "price": 132.19,
+    "ts": 1798127152
+  },
+  "IMG_41Hp4+bnTLL": {
+    "price": 132.19,
+    "ts": 1798127152
+  },
+  "TITLE_شراب كراميل من ماجيك، 700 جر": {
+    "price": 132.19,
+    "ts": 1798127152
   }
 }
