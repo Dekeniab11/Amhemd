@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1926,
-    "sent": 3,
+    "items": 2106,
+    "sent": 2,
     "max_disc": 62,
     "session_healthy": true,
-    "run_id": "51537965785",
-    "stats_written_at": 1798098669,
+    "run_id": "51536399157",
+    "stats_written_at": 1798098132,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B085D3QHQX": {
     "price": 28.5,
@@ -175,19 +174,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798099746
+    "ts": 1798099725
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798099746
+    "ts": 1798099725
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798099746
+    "ts": 1798099725
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
-    "ts": 1798096157
+    "ts": 1798099725
   },
   "ASIN_B08WJN74WN": {
     "price": 47.25,
@@ -668,41 +667,5 @@
   "TITLE_elite flamelite dental floss": {
     "price": 18.4,
     "ts": 1798097661
-  },
-  "ASIN_B08X5YTBFW": {
-    "price": 28.5,
-    "ts": 1798098253
-  },
-  "PROD_B08X5YTBFW": {
-    "price": 28.5,
-    "ts": 1798098253
-  },
-  "IMG_318B51FokDL": {
-    "price": 28.5,
-    "ts": 1798098253
-  },
-  "TITLE_فرشاة اسنان للكبار انتردنت م": {
-    "price": 28.5,
-    "ts": 1798098253
-  },
-  "ASIN_B0BKL3LND8": {
-    "price": 19.99,
-    "ts": 1798098332
-  },
-  "PROD_B0BKL3LND8": {
-    "price": 19.99,
-    "ts": 1798098332
-  },
-  "IMG_41mSma8Xp0L": {
-    "price": 19.99,
-    "ts": 1798098332
-  },
-  "TITLE_كادبوري لوح شوكولاتة اوريو م": {
-    "price": 19.99,
-    "ts": 1798098332
-  },
-  "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
-    "price": 64,
-    "ts": 1798099746
   }
 }
