@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2189,
-    "sent": 4,
-    "max_disc": 62,
+    "items": 2214,
+    "sent": 1,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51557635836",
-    "stats_written_at": 1798105950,
+    "run_id": "51560944888",
+    "stats_written_at": 1798107158,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0FWCVN1R9": {
     "price": 59.75,
@@ -799,19 +798,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798105884
+    "ts": 1798107088
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798105884
+    "ts": 1798107088
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798105884
+    "ts": 1798107088
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
-    "ts": 1798103482
+    "ts": 1798107088
   },
   "ASIN_B08WJMNDNB": {
     "price": 212.86,
@@ -1025,56 +1024,8 @@
     "price": 70,
     "ts": 1798105091
   },
-  "ASIN_B08WJMVXXG": {
-    "price": 132.19,
-    "ts": 1798105544
-  },
-  "PROD_B08WJMVXXG": {
-    "price": 132.19,
-    "ts": 1798105544
-  },
-  "IMG_41Hp4+bnTLL": {
-    "price": 132.19,
-    "ts": 1798105544
-  },
-  "TITLE_شراب كراميل من ماجيك، 700 جر": {
-    "price": 132.19,
-    "ts": 1798105544
-  },
-  "ASIN_B0114C2NRK": {
-    "price": 54.21,
-    "ts": 1798105639
-  },
-  "PROD_B0114C2NRK": {
-    "price": 54.21,
-    "ts": 1798105639
-  },
-  "IMG_41xgYlJGZFL": {
-    "price": 54.21,
-    "ts": 1798105639
-  },
-  "TITLE_مقشر للبشرة بالقهوة من بوبان": {
-    "price": 54.21,
-    "ts": 1798105639
-  },
-  "ASIN_B0BD9J465K": {
-    "price": 103.5,
-    "ts": 1798105640
-  },
-  "PROD_B0BD9J465K": {
-    "price": 103.5,
-    "ts": 1798105640
-  },
-  "IMG_31X2MBtS14L": {
-    "price": 103.5,
-    "ts": 1798105640
-  },
-  "TITLE_كريم شعر بانثينول من هيبتا 1": {
-    "price": 103.5,
-    "ts": 1798105640
-  },
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
-    "ts": 1798105884
+    "ts": 1798105268
   }
 }
