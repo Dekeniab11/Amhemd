@@ -3,174 +3,14 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2076,
-    "sent": 0,
+    "items": 2063,
+    "sent": 3,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51610022589",
-    "stats_written_at": 1798125084,
+    "run_id": "51615150179",
+    "stats_written_at": 1798126922,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
-  },
-  "ASIN_B085D3QHQX": {
-    "price": 28.5,
-    "ts": 1797520870
-  },
-  "PROD_B085D3QHQX": {
-    "price": 28.5,
-    "ts": 1797520870
-  },
-  "IMG_31qJjFJ8BrL": {
-    "price": 28.5,
-    "ts": 1797520870
-  },
-  "TITLE_fuchs tooth brushes bi level": {
-    "price": 28.5,
-    "ts": 1797520870
-  },
-  "ASIN_B09KV4Z9VK": {
-    "price": 62,
-    "ts": 1797520954
-  },
-  "PROD_B09KV4Z9VK": {
-    "price": 62,
-    "ts": 1797520954
-  },
-  "IMG_510JuG4T8HL": {
-    "price": 62,
-    "ts": 1797520954
-  },
-  "TITLE_tuc original salt biscuit 30": {
-    "price": 62,
-    "ts": 1797520954
-  },
-  "ASIN_B08X49S1Z6": {
-    "price": 28,
-    "ts": 1797520955
-  },
-  "PROD_B08X49S1Z6": {
-    "price": 28,
-    "ts": 1797520955
-  },
-  "IMG_4135CE8KF1S": {
-    "price": 28,
-    "ts": 1797520955
-  },
-  "TITLE_loacker crispy wafers": {
-    "price": 28,
-    "ts": 1797520955
-  },
-  "ASIN_B0FKN2KNLS": {
-    "price": 37.6,
-    "ts": 1797520956
-  },
-  "PROD_B0FKN2KNLS": {
-    "price": 37.6,
-    "ts": 1797520956
-  },
-  "IMG_314r6KTe04L": {
-    "price": 37.6,
-    "ts": 1797520956
-  },
-  "TITLE_norica white sesame seeds": {
-    "price": 37.6,
-    "ts": 1797520956
-  },
-  "ASIN_B08WJLGH2H": {
-    "price": 130.19,
-    "ts": 1797520957
-  },
-  "PROD_B08WJLGH2H": {
-    "price": 130.19,
-    "ts": 1797520957
-  },
-  "IMG_41cgPf827ML": {
-    "price": 130.19,
-    "ts": 1797520957
-  },
-  "TITLE_abu auf mixed nuts": {
-    "price": 130.19,
-    "ts": 1797520957
-  },
-  "ASIN_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1797520957
-  },
-  "PROD_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1797520957
-  },
-  "IMG_41iSLxMeJGL": {
-    "price": 18.71,
-    "ts": 1797520957
-  },
-  "TITLE_corona dark chocolate bar": {
-    "price": 18.71,
-    "ts": 1797520957
-  },
-  "ASIN_B07K827QNR": {
-    "price": 8.28,
-    "ts": 1797521039
-  },
-  "PROD_B07K827QNR": {
-    "price": 8.28,
-    "ts": 1797521039
-  },
-  "IMG_41868WHl3pL": {
-    "price": 8.28,
-    "ts": 1797521039
-  },
-  "TITLE_almarai treats yogurt": {
-    "price": 8.28,
-    "ts": 1797521039
-  },
-  "ASIN_B00M3IFUMK": {
-    "price": 1432.8,
-    "ts": 1797521067
-  },
-  "PROD_B00M3IFUMK": {
-    "price": 1432.8,
-    "ts": 1797521067
-  },
-  "IMG_41pRN8Xr6GL": {
-    "price": 1432.8,
-    "ts": 1797521067
-  },
-  "TITLE_armaf club de nuit intense m": {
-    "price": 1432.8,
-    "ts": 1797521067
-  },
-  "ASIN_B0FXH2PZ4Q": {
-    "price": 25.2,
-    "ts": 1797521168
-  },
-  "PROD_B0FXH2PZ4Q": {
-    "price": 25.2,
-    "ts": 1797521168
-  },
-  "IMG_216OADOxwEL": {
-    "price": 25.2,
-    "ts": 1797521168
-  },
-  "TITLE_waterkind electrolyte sparkl": {
-    "price": 25.2,
-    "ts": 1797521168
-  },
-  "ASIN_B0854HDBYB": {
-    "price": 78.7,
-    "ts": 1797521211
-  },
-  "PROD_B0854HDBYB": {
-    "price": 78.7,
-    "ts": 1797521211
-  },
-  "IMG_41bIav5qYmL": {
-    "price": 78.7,
-    "ts": 1797521211
-  },
-  "TITLE_lipton yellow label black te": {
-    "price": 78.7,
-    "ts": 1797521211
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
@@ -187,22 +27,6 @@
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
     "ts": 1798112369
-  },
-  "ASIN_B08WJN74WN": {
-    "price": 47.25,
-    "ts": 1797521304
-  },
-  "PROD_B08WJN74WN": {
-    "price": 47.25,
-    "ts": 1797521304
-  },
-  "IMG_413iNVxeiOL": {
-    "price": 47.25,
-    "ts": 1797521304
-  },
-  "TITLE_feba balsam plus sensitive d": {
-    "price": 47.25,
-    "ts": 1797521304
   },
   "ASIN_B0FWK1BKBV": {
     "price": 46,
@@ -687,5 +511,53 @@
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
     "ts": 1798106936
+  },
+  "ASIN_B085D3QHQX": {
+    "price": 28.5,
+    "ts": 1798126456
+  },
+  "PROD_B085D3QHQX": {
+    "price": 28.5,
+    "ts": 1798126456
+  },
+  "IMG_31qJjFJ8BrL": {
+    "price": 28.5,
+    "ts": 1798126456
+  },
+  "TITLE_fuchs tooth brushes bi level": {
+    "price": 28.5,
+    "ts": 1798126456
+  },
+  "ASIN_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1798126543
+  },
+  "PROD_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1798126543
+  },
+  "IMG_4135CE8KF1S": {
+    "price": 28,
+    "ts": 1798126543
+  },
+  "TITLE_loacker crispy wafers": {
+    "price": 28,
+    "ts": 1798126543
+  },
+  "ASIN_B0FKN2KNLS": {
+    "price": 37.6,
+    "ts": 1798126544
+  },
+  "PROD_B0FKN2KNLS": {
+    "price": 37.6,
+    "ts": 1798126544
+  },
+  "IMG_314r6KTe04L": {
+    "price": 37.6,
+    "ts": 1798126544
+  },
+  "TITLE_norica white sesame seeds": {
+    "price": 37.6,
+    "ts": 1798126544
   }
 }
