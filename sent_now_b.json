@@ -159,15 +159,15 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798089340
+    "ts": 1798092521
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798089340
+    "ts": 1798092521
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798089340
+    "ts": 1798092521
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 109.02,
@@ -575,7 +575,7 @@
   },
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
-    "ts": 1798089340
+    "ts": 1798092521
   },
   "TITLE_بسكويت كلاسيك كوكيز برقائق ا": {
     "price": 55,
@@ -612,5 +612,21 @@
   "TITLE_ehrmann high protein pistach": {
     "price": 73.68,
     "ts": 1798042405
+  },
+  "ASIN_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1798092522
+  },
+  "PROD_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1798092522
+  },
+  "IMG_31crP8RQYrL": {
+    "price": 92.57,
+    "ts": 1798092522
+  },
+  "TITLE_جونسون سائل استحمام وقت النو": {
+    "price": 92.57,
+    "ts": 1798092522
   }
 }
