@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2041,
-    "sent": 0,
+    "items": 2048,
+    "sent": 1,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51626312846",
-    "stats_written_at": 1798130886,
+    "run_id": "51631116526",
+    "stats_written_at": 1798132698,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -627,5 +627,21 @@
   "TITLE_مجموعة خيط تنظيف الأسنان وعو": {
     "price": 18.4,
     "ts": 1798096239
+  },
+  "ASIN_B07T1BVB7H": {
+    "price": 107.95,
+    "ts": 1798132542
+  },
+  "PROD_B07T1BVB7H": {
+    "price": 107.95,
+    "ts": 1798132542
+  },
+  "IMG_31Es1FI65uL": {
+    "price": 107.95,
+    "ts": 1798132542
+  },
+  "TITLE_بلسم للاطفال من جونسون 500 م": {
+    "price": 107.95,
+    "ts": 1798132542
   }
 }
