@@ -1,37 +1,21 @@
 {
- "ts": 1798101867,
+ "ts": 1798103625,
  "receipts": [
   {
-   "ts": 1798101188,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Speed Flash Floor and Bath Cleaner, 900 gm\n💰 27.6 جنيه بدل 44\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJPPYRH",
-   "photo": true,
-   "message_id": 5029
-  },
-  {
-   "ts": 1798101189,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Speed Flash Floor and Bath Cleaner, 900 gm\n💰 27.6 جنيه بدل 44\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJPPYRH",
-   "photo": true,
-   "message_id": 29755
-  },
-  {
-   "ts": 1798101507,
+   "ts": 1798103262,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5030
+   "message_id": 5041
   },
   {
-   "ts": 1798101508,
+   "ts": 1798103263,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 29757
+   "message_id": 29771
   }
  ]
 }
