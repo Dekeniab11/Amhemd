@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2279,
-    "sent": 0,
-    "max_disc": 50,
+    "items": 2469,
+    "sent": 3,
+    "max_disc": 69,
     "session_healthy": true,
-    "run_id": "51703353658",
-    "stats_written_at": 1798163576,
+    "run_id": "51702084801",
+    "stats_written_at": 1798163036,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B07F3QHP22": {
     "price": 99.75,
@@ -95,19 +94,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798162678
+    "ts": 1798164465
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798162678
+    "ts": 1798164465
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798162678
+    "ts": 1798164465
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798162678
+    "ts": 1798164465
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -239,19 +238,19 @@
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798161027
+    "ts": 1798162832
   },
   "PROD_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798161027
+    "ts": 1798162832
   },
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
-    "ts": 1798161027
+    "ts": 1798162832
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
-    "ts": 1798161027
+    "ts": 1798162832
   },
   "ASIN_B0GFNTZCKZ": {
     "price": 14.99,
@@ -503,19 +502,19 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798162676
+    "ts": 1798164463
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798162676
+    "ts": 1798164463
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1798162676
+    "ts": 1798164463
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
-    "ts": 1798162676
+    "ts": 1798164463
   },
   "ASIN_B0G648P62J": {
     "price": 38,
