@@ -7,8 +7,8 @@
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51789779108",
-    "stats_written_at": 1798204714,
+    "run_id": "51793462483",
+    "stats_written_at": 1798206513,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -23,22 +23,6 @@
   "IMG_41MtvC2qxRL": {
     "price": 64,
     "ts": 1798098317
-  },
-  "ASIN_B0BHZMVKBV": {
-    "price": 18.71,
-    "ts": 1797599542
-  },
-  "PROD_B0BHZMVKBV": {
-    "price": 18.71,
-    "ts": 1797599542
-  },
-  "IMG_31kl4CLAOKL": {
-    "price": 18.71,
-    "ts": 1797599542
-  },
-  "TITLE_corona chocolate extra milk ": {
-    "price": 18.71,
-    "ts": 1797599542
   },
   "ASIN_B0G1YLM4PQ": {
     "price": 44,
