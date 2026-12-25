@@ -1,37 +1,53 @@
 {
- "ts": 1798204384,
+ "ts": 1798206232,
  "receipts": [
   {
-   "ts": 1798204030,
+   "ts": 1798205867,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 47% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 28.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
+   "photo": true,
+   "message_id": 5498
+  },
+  {
+   "ts": 1798205867,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 47% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 28.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
+   "photo": true,
+   "message_id": 30425
+  },
+  {
+   "ts": 1798205868,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 5480
+   "message_id": 5499
   },
   {
-   "ts": 1798204038,
+   "ts": 1798205868,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 30403
+   "message_id": 30426
   },
   {
-   "ts": 1798204039,
+   "ts": 1798205870,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5481
+   "message_id": 5500
   },
   {
-   "ts": 1798204040,
+   "ts": 1798205870,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 30404
+   "message_id": 30427
   }
  ]
 }
