@@ -139,6 +139,26 @@ class Checkpointer:
             print("checkpoint: push failed, will retry on the next tick (%s)" % why)
             return False
 
+    def _index_path(self, path):
+        """The path this state file has inside the repository.
+
+        The radar may run from a subdirectory - Cairo from addr2/, Giza from
+        addr3/ - while its state file name is relative to that directory. The
+        commit tree is built from the repository root, so the bare name would
+        publish that area's state over the root file of the same name and wipe
+        another area's record. Hash the file where it actually is, but record
+        it at its real place in the repository.
+        """
+        try:
+            top = (_git(["rev-parse", "--show-toplevel"]).stdout or "").strip()
+            if top:
+                rel = os.path.relpath(os.path.abspath(path), top)
+                if rel != ".." and not rel.startswith(".." + os.sep):
+                    return rel.replace(os.sep, "/")
+        except Exception:
+            pass
+        return path
+
     def _publish(self, attempts=6):
         """Publish the state on top of the newest origin branch.
 
@@ -174,13 +194,14 @@ class Checkpointer:
                 for path in self.paths:
                     if not os.path.exists(path):
                         continue
+                    index_path = self._index_path(path)
                     blob = _run_git(["hash-object", "-w", path], env)
                     sha = (blob.stdout or "").strip()
                     if blob.returncode != 0 or not sha:
                         bad = "hash-object %s: %s" % (path, (blob.stderr or "").strip()[:120])
                         break
                     add = _run_git(["update-index", "--add", "--cacheinfo",
-                                    "100644,%s,%s" % (sha, path)], env)
+                                    "100644,%s,%s" % (sha, index_path)], env)
                     if add.returncode != 0:
                         bad = "update-index %s: %s" % (path, (add.stderr or "").strip()[:120])
                         break
@@ -216,3 +237,4 @@ class Checkpointer:
                     pass
             time.sleep(1 + attempt * 2 + (os.getpid() % 3))
         return False, last
+
