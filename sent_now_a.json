@@ -29,38 +29,6 @@
     "price": 13.5,
     "ts": 1797921512
   },
-  "ASIN_B0FKN8Z6ZQ": {
-    "price": 28.2,
-    "ts": 1797599124
-  },
-  "PROD_B0FKN8Z6ZQ": {
-    "price": 28.2,
-    "ts": 1797599124
-  },
-  "IMG_41bod31xTzL": {
-    "price": 28.2,
-    "ts": 1797599124
-  },
-  "TITLE_norica ground cumin powder": {
-    "price": 28.2,
-    "ts": 1797599124
-  },
-  "ASIN_B08WJKLXG7": {
-    "price": 40,
-    "ts": 1797599125
-  },
-  "PROD_B08WJKLXG7": {
-    "price": 40,
-    "ts": 1797599125
-  },
-  "IMG_31+Ce2oALxL": {
-    "price": 40,
-    "ts": 1797599125
-  },
-  "TITLE_cooks custard": {
-    "price": 40,
-    "ts": 1797599125
-  },
   "ASIN_B07VRSTQ7Z": {
     "price": 46.7,
     "ts": 1797610018
@@ -852,5 +820,37 @@
   "TITLE_مجموعة مصاصات ميلكي من تشوبا": {
     "price": 120.75,
     "ts": 1798195795
+  },
+  "ASIN_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1798205167
+  },
+  "PROD_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1798205167
+  },
+  "IMG_31+Ce2oALxL": {
+    "price": 40,
+    "ts": 1798205167
+  },
+  "TITLE_كاستارد بالفانيلين من كوكس 3": {
+    "price": 40,
+    "ts": 1798205167
+  },
+  "ASIN_B0BHRJN8FW": {
+    "price": 151.23,
+    "ts": 1798205169
+  },
+  "PROD_B0BHRJN8FW": {
+    "price": 151.23,
+    "ts": 1798205169
+  },
+  "IMG_31ikIvtCdoL": {
+    "price": 151.23,
+    "ts": 1798205169
+  },
+  "TITLE_جوزة الطيب المطحونة من ابو ع": {
+    "price": 151.23,
+    "ts": 1798205169
   }
 }
