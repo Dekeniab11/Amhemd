@@ -1080,5 +1080,21 @@
   "TITLE_valley greens iceberg lettuc": {
     "price": 28,
     "ts": 1798180977
+  },
+  "ASIN_B09GLLGL7B": {
+    "price": 78.75,
+    "ts": 1798182181
+  },
+  "PROD_B09GLLGL7B": {
+    "price": 78.75,
+    "ts": 1798182181
+  },
+  "IMG_21QMH8tkxOL": {
+    "price": 78.75,
+    "ts": 1798182181
+  },
+  "TITLE_فطر من فريش روتس، 200 جرام، ": {
+    "price": 78.75,
+    "ts": 1798182181
   }
 }
