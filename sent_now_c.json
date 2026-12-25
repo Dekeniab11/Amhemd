@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2461,
-    "sent": 3,
-    "max_disc": 69,
+    "items": 2299,
+    "sent": 0,
+    "max_disc": 50,
     "session_healthy": true,
-    "run_id": "51713490301",
-    "stats_written_at": 1798168417,
+    "run_id": "51718607462",
+    "stats_written_at": 1798170771,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B07F3QHP22": {
     "price": 99.75,
@@ -238,19 +239,19 @@
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798170008
+    "ts": 1798168209
   },
   "PROD_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798170008
+    "ts": 1798168209
   },
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
-    "ts": 1798170008
+    "ts": 1798168209
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
-    "ts": 1798170008
+    "ts": 1798168209
   },
   "ASIN_B0GFNTZCKZ": {
     "price": 14.99,
