@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2267,
+    "items": 2266,
     "sent": 0,
-    "max_disc": 60,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51767859321",
-    "stats_written_at": 1798193953,
+    "run_id": "51771618937",
+    "stats_written_at": 1798195719,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -27,102 +27,6 @@
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
     "ts": 1797919814
-  },
-  "ASIN_B0FWCY94ZV": {
-    "price": 32.5,
-    "ts": 1797588550
-  },
-  "PROD_B0FWCY94ZV": {
-    "price": 32.5,
-    "ts": 1797588550
-  },
-  "IMG_21H+4dcqyyL": {
-    "price": 32.5,
-    "ts": 1797588550
-  },
-  "TITLE_fresh roots tomatoes": {
-    "price": 32.5,
-    "ts": 1797588550
-  },
-  "ASIN_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1797588685
-  },
-  "PROD_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1797588685
-  },
-  "IMG_41iSLxMeJGL": {
-    "price": 18.71,
-    "ts": 1797588685
-  },
-  "TITLE_corona dark chocolate bar": {
-    "price": 18.71,
-    "ts": 1797588685
-  },
-  "ASIN_B0BHZMVKBV": {
-    "price": 18.71,
-    "ts": 1797588686
-  },
-  "PROD_B0BHZMVKBV": {
-    "price": 18.71,
-    "ts": 1797588686
-  },
-  "IMG_31kl4CLAOKL": {
-    "price": 18.71,
-    "ts": 1797588686
-  },
-  "TITLE_corona chocolate extra milk ": {
-    "price": 18.71,
-    "ts": 1797588686
-  },
-  "ASIN_B0HH934FF1": {
-    "price": 23.1,
-    "ts": 1797588862
-  },
-  "PROD_B0HH934FF1": {
-    "price": 23.1,
-    "ts": 1797588862
-  },
-  "IMG_31g3y28vZPL": {
-    "price": 23.1,
-    "ts": 1797588862
-  },
-  "TITLE_diva mini foaming hand wash ": {
-    "price": 23.1,
-    "ts": 1797588862
-  },
-  "ASIN_B0D5W9MHQ5": {
-    "price": 39.03,
-    "ts": 1797588864
-  },
-  "PROD_B0D5W9MHQ5": {
-    "price": 39.03,
-    "ts": 1797588864
-  },
-  "IMG_61l1XLn5EnL": {
-    "price": 39.03,
-    "ts": 1797588864
-  },
-  "TITLE_lisher self cleaning hair br": {
-    "price": 39.03,
-    "ts": 1797588864
-  },
-  "ASIN_B0BVBVV1SW": {
-    "price": 12.53,
-    "ts": 1797589122
-  },
-  "PROD_B0BVBVV1SW": {
-    "price": 12.53,
-    "ts": 1797589122
-  },
-  "IMG_51j2bGuw5OL": {
-    "price": 12.53,
-    "ts": 1797589122
-  },
-  "TITLE_knorr shish tawook mix pack ": {
-    "price": 12.53,
-    "ts": 1797589122
   },
   "ASIN_B07VRSTQ7Z": {
     "price": 46.7,
