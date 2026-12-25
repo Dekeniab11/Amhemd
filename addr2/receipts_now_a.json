@@ -1,4 +1,21 @@
 {
- "ts": 1798215179,
- "receipts": []
+ "ts": 1798216971,
+ "receipts": [
+  {
+   "ts": 1798216634,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 ILLUVA Skin and Eyebrow Peeling Tool, Dermapline Facial Shaver with Precision Cover for Women and Men, Pack of 6\n💰 46.7 جنيه بدل 80\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07VRSTQ7Z",
+   "photo": true,
+   "message_id": 5533
+  },
+  {
+   "ts": 1798216635,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 ILLUVA Skin and Eyebrow Peeling Tool, Dermapline Facial Shaver with Precision Cover for Women and Men, Pack of 6\n💰 46.7 جنيه بدل 80\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07VRSTQ7Z",
+   "photo": true,
+   "message_id": 30481
+  }
+ ]
 }
