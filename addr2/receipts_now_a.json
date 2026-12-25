@@ -1,37 +1,101 @@
 {
- "ts": 1798195385,
+ "ts": 1798197195,
  "receipts": [
   {
-   "ts": 1798194957,
+   "ts": 1798196613,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Cadbury Dairy Milk Oreo Chocolate\n💰 79.99 جنيه بدل 140\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08LM9Y1PX",
+   "photo": false,
+   "message_id": 5438
+  },
+  {
+   "ts": 1798196613,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Cadbury Dairy Milk Oreo Chocolate\n💰 79.99 جنيه بدل 140\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08LM9Y1PX",
+   "photo": true,
+   "message_id": 30348
+  },
+  {
+   "ts": 1798196671,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Minis Chocolate Bars\n💰 99.99 جنيه بدل 200\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0F4MYXBBW",
+   "photo": true,
+   "message_id": 5439
+  },
+  {
+   "ts": 1798196673,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Minis Chocolate Bars\n💰 99.99 جنيه بدل 200\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0F4MYXBBW",
+   "photo": true,
+   "message_id": 30349
+  },
+  {
+   "ts": 1798196757,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Mafaza Beef Frankfurters\n💰 108.5 جنيه بدل 270\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
    "photo": true,
-   "message_id": 5424
+   "message_id": 5442
   },
   {
-   "ts": 1798194958,
+   "ts": 1798196758,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Mafaza Beef Frankfurters\n💰 108.5 جنيه بدل 270\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
    "photo": true,
-   "message_id": 30331
+   "message_id": 30352
   },
   {
-   "ts": 1798195313,
+   "ts": 1798196850,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Vatika Naturals Blackseed (Habba Sauda) Shampoo (180mL) + 15% OFF | Natural Extracts of Blackseed | Promotes Strength and Shine to Weak and Dull Hair\n💰 59.92 جنيه بدل 96\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07MVYJ7Z6",
+   "photo": true,
+   "message_id": 5445
+  },
+  {
+   "ts": 1798196851,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Vatika Naturals Blackseed (Habba Sauda) Shampoo (180mL) + 15% OFF | Natural Extracts of Blackseed | Promotes Strength and Shine to Weak and Dull Hair\n💰 59.92 جنيه بدل 96\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07MVYJ7Z6",
+   "photo": true,
+   "message_id": 30355
+  },
+  {
+   "ts": 1798196980,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Chupa Chups Milky Lollipops\n💰 120.75 جنيه بدل 282.81\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00EOLEXD6",
+   "photo": true,
+   "message_id": 5448
+  },
+  {
+   "ts": 1798196980,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Chupa Chups Milky Lollipops\n💰 120.75 جنيه بدل 282.81\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00EOLEXD6",
+   "photo": true,
+   "message_id": 30358
+  },
+  {
+   "ts": 1798197124,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 5429
+   "message_id": 5455
   },
   {
-   "ts": 1798195314,
+   "ts": 1798197125,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 30336
+   "message_id": 30365
   }
  ]
 }
