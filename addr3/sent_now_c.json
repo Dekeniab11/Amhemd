@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2483,
+    "items": 2479,
     "sent": 1,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "51691311635",
-    "stats_written_at": 1798158021,
+    "run_id": "51695214877",
+    "stats_written_at": 1798159831,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -202,15 +202,15 @@
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798157797
+    "ts": 1798159607
   },
   "PROD_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798157797
+    "ts": 1798159607
   },
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
-    "ts": 1798157797
+    "ts": 1798159607
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 155,
@@ -1202,6 +1202,6 @@
   },
   "TITLE_فرانكفورترز لحم بقري من مفاز": {
     "price": 108.5,
-    "ts": 1798157797
+    "ts": 1798159607
   }
 }
