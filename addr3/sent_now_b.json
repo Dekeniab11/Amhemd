@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2045,
+    "items": 2043,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51767859321",
-    "stats_written_at": 1798193900,
+    "run_id": "51771618937",
+    "stats_written_at": 1798195697,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -23,22 +23,6 @@
   "IMG_41MtvC2qxRL": {
     "price": 64,
     "ts": 1798098317
-  },
-  "ASIN_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1797589111
-  },
-  "PROD_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1797589111
-  },
-  "IMG_41iSLxMeJGL": {
-    "price": 18.71,
-    "ts": 1797589111
-  },
-  "TITLE_corona dark chocolate bar": {
-    "price": 18.71,
-    "ts": 1797589111
   },
   "ASIN_B0BHZMVKBV": {
     "price": 18.71,
