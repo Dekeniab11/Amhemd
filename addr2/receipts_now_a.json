@@ -1,37 +1,37 @@
 {
- "ts": 1798179166,
+ "ts": 1798180916,
  "receipts": [
   {
-   "ts": 1798178739,
+   "ts": 1798180505,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Mafaza Beef Frankfurters\n💰 108.5 جنيه بدل 270\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
    "photo": true,
-   "message_id": 5361
+   "message_id": 5367
   },
   {
-   "ts": 1798178740,
+   "ts": 1798180505,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Mafaza Beef Frankfurters\n💰 108.5 جنيه بدل 270\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
    "photo": true,
-   "message_id": 30236
+   "message_id": 30246
   },
   {
-   "ts": 1798179094,
+   "ts": 1798180846,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 5366
+   "message_id": 5372
   },
   {
-   "ts": 1798179095,
+   "ts": 1798180846,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 30241
+   "message_id": 30251
   }
  ]
 }
