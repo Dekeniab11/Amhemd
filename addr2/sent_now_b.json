@@ -28,70 +28,6 @@
     "price": 64,
     "ts": 1798195148
   },
-  "ASIN_B0G1ZGGVNW": {
-    "price": 82.5,
-    "ts": 1797589936
-  },
-  "PROD_B0G1ZGGVNW": {
-    "price": 82.5,
-    "ts": 1797589936
-  },
-  "IMG_31euPQrgKcL": {
-    "price": 82.5,
-    "ts": 1797589936
-  },
-  "TITLE_pico black seed honey": {
-    "price": 82.5,
-    "ts": 1797589936
-  },
-  "ASIN_B00EOLEXD6": {
-    "price": 120.75,
-    "ts": 1797590106
-  },
-  "PROD_B00EOLEXD6": {
-    "price": 120.75,
-    "ts": 1797590106
-  },
-  "IMG_41oTzxSZTdL": {
-    "price": 120.75,
-    "ts": 1797590106
-  },
-  "TITLE_chupa chups milky lollipops": {
-    "price": 120.75,
-    "ts": 1797590106
-  },
-  "ASIN_B0FSKXJ1FM": {
-    "price": 89.99,
-    "ts": 1797590107
-  },
-  "PROD_B0FSKXJ1FM": {
-    "price": 89.99,
-    "ts": 1797590107
-  },
-  "IMG_41P2YKy1IHL": {
-    "price": 89.99,
-    "ts": 1797590107
-  },
-  "TITLE_cadbury dairy milk chocolate": {
-    "price": 89.99,
-    "ts": 1797590107
-  },
-  "ASIN_B08LM9Y1PX": {
-    "price": 79.99,
-    "ts": 1797590109
-  },
-  "PROD_B08LM9Y1PX": {
-    "price": 79.99,
-    "ts": 1797590109
-  },
-  "IMG_51t-EZRoJ8L": {
-    "price": 79.99,
-    "ts": 1797590109
-  },
-  "TITLE_cadbury dairy milk oreo choc": {
-    "price": 79.99,
-    "ts": 1797590109
-  },
   "ASIN_B0FWK3H1K7": {
     "price": 73,
     "ts": 1797697952
@@ -511,5 +447,37 @@
   "TITLE_eva man look expert masculin": {
     "price": 63.25,
     "ts": 1798144709
+  },
+  "ASIN_B00EOLEXD6": {
+    "price": 120.75,
+    "ts": 1798196727
+  },
+  "PROD_B00EOLEXD6": {
+    "price": 120.75,
+    "ts": 1798196727
+  },
+  "IMG_41oTzxSZTdL": {
+    "price": 120.75,
+    "ts": 1798196727
+  },
+  "TITLE_chupa chups milky lollipops": {
+    "price": 120.75,
+    "ts": 1798196727
+  },
+  "ASIN_B08LM9Y1PX": {
+    "price": 79.99,
+    "ts": 1798196728
+  },
+  "PROD_B08LM9Y1PX": {
+    "price": 79.99,
+    "ts": 1798196728
+  },
+  "IMG_51t-EZRoJ8L": {
+    "price": 79.99,
+    "ts": 1798196728
+  },
+  "TITLE_cadbury dairy milk oreo choc": {
+    "price": 79.99,
+    "ts": 1798196728
   }
 }
