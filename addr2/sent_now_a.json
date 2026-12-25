@@ -7,8 +7,8 @@
     "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51728450204",
-    "stats_written_at": 1798175545,
+    "run_id": "51732253357",
+    "stats_written_at": 1798177378,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -222,19 +222,19 @@
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798175122
+    "ts": 1798176957
   },
   "PROD_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798175122
+    "ts": 1798176957
   },
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
-    "ts": 1798175122
+    "ts": 1798176957
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
-    "ts": 1798175122
+    "ts": 1798176957
   },
   "ASIN_B0GDMHXQ5P": {
     "price": 89.99,
@@ -446,19 +446,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798175476
+    "ts": 1798177309
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798175476
+    "ts": 1798177309
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798175476
+    "ts": 1798177309
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
-    "ts": 1798175476
+    "ts": 1798177309
   },
   "ASIN_B08WJMNDNB": {
     "price": 212.86,
