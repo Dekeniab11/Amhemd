@@ -1,69 +1,69 @@
 {
- "ts": 1798182836,
+ "ts": 1798184623,
  "receipts": [
   {
-   "ts": 1798182461,
+   "ts": 1798184255,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 5379
+   "message_id": 5387
   },
   {
-   "ts": 1798182462,
+   "ts": 1798184255,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 30261
+   "message_id": 30273
   },
   {
-   "ts": 1798182464,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
-   "photo": true,
-   "message_id": 5380
-  },
-  {
-   "ts": 1798182465,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
-   "photo": true,
-   "message_id": 30262
-  },
-  {
-   "ts": 1798182466,
+   "ts": 1798184256,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5381
+   "message_id": 5388
   },
   {
-   "ts": 1798182466,
+   "ts": 1798184256,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 30263
+   "message_id": 30274
   },
   {
-   "ts": 1798182624,
+   "ts": 1798184412,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Mafaza Beef Frankfurters\n💰 108.5 جنيه بدل 270\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
    "photo": true,
-   "message_id": 5383
+   "message_id": 5390
   },
   {
-   "ts": 1798182625,
+   "ts": 1798184413,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Mafaza Beef Frankfurters\n💰 108.5 جنيه بدل 270\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
    "photo": true,
-   "message_id": 30265
+   "message_id": 30276
+  },
+  {
+   "ts": 1798184461,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Velveta Automatic Washing Gel 1.5 Liter, Lavender\n💰 115 جنيه بدل 241\n🏷 القسم: بحث ناو: تايد (Tide AR)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0CL4NSLWP",
+   "photo": true,
+   "message_id": 5392
+  },
+  {
+   "ts": 1798184461,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Velveta Automatic Washing Gel 1.5 Liter, Lavender\n💰 115 جنيه بدل 241\n🏷 القسم: بحث ناو: تايد (Tide AR)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0CL4NSLWP",
+   "photo": true,
+   "message_id": 30278
   }
  ]
 }
