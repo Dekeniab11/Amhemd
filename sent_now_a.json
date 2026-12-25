@@ -29,22 +29,6 @@
     "price": 13.5,
     "ts": 1797921512
   },
-  "ASIN_B07VRSTQ7Z": {
-    "price": 46.7,
-    "ts": 1797610018
-  },
-  "PROD_B07VRSTQ7Z": {
-    "price": 46.7,
-    "ts": 1797610018
-  },
-  "IMG_41C6bUF6C9L": {
-    "price": 46.7,
-    "ts": 1797610018
-  },
-  "TITLE_illuva skin and eyebrow peel": {
-    "price": 46.7,
-    "ts": 1797610018
-  },
   "ASIN_B0FWCVVMFH": {
     "price": 36.25,
     "ts": 1797618940
@@ -868,5 +852,21 @@
   "TITLE_ليفة صناعية صغيرة من ميراكس": {
     "price": 27.45,
     "ts": 1798206449
+  },
+  "ASIN_B07VRSTQ7Z": {
+    "price": 46.7,
+    "ts": 1798216056
+  },
+  "PROD_B07VRSTQ7Z": {
+    "price": 46.7,
+    "ts": 1798216056
+  },
+  "IMG_41C6bUF6C9L": {
+    "price": 46.7,
+    "ts": 1798216056
+  },
+  "TITLE_ايلوفا اداة تقشير البشرة وال": {
+    "price": 46.7,
+    "ts": 1798216056
   }
 }
