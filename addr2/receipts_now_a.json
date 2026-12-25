@@ -1,21 +1,4 @@
 {
- "ts": 1798213387,
- "receipts": [
-  {
-   "ts": 1798213315,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
-   "photo": true,
-   "message_id": 5525
-  },
-  {
-   "ts": 1798213315,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
-   "photo": true,
-   "message_id": 30466
-  }
- ]
+ "ts": 1798215179,
+ "receipts": []
 }
