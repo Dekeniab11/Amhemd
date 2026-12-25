@@ -1,4 +1,21 @@
 {
- "ts": 1798233488,
- "receipts": []
+ "ts": 1798235248,
+ "receipts": [
+  {
+   "ts": 1798235208,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 54% في أمازون ناو\n📦 لبنة المراعي طازجة بوزن 250 جرام\n💰 116.15 جنيه بدل 250\n🏷 القسم: بحث ناو: Almarai\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HBXQFGMM",
+   "photo": true,
+   "message_id": 5573
+  },
+  {
+   "ts": 1798235209,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 54% في أمازون ناو\n📦 لبنة المراعي طازجة بوزن 250 جرام\n💰 116.15 جنيه بدل 250\n🏷 القسم: بحث ناو: Almarai\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HBXQFGMM",
+   "photo": true,
+   "message_id": 30557
+  }
+ ]
 }
