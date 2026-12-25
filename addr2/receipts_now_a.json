@@ -1,53 +1,37 @@
 {
- "ts": 1798161155,
+ "ts": 1798162962,
  "receipts": [
   {
-   "ts": 1798160731,
+   "ts": 1798162530,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Mafaza Beef Frankfurters\n💰 108.5 جنيه بدل 270\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
    "photo": true,
-   "message_id": 5281
+   "message_id": 5287
   },
   {
-   "ts": 1798160731,
+   "ts": 1798162531,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Mafaza Beef Frankfurters\n💰 108.5 جنيه بدل 270\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
    "photo": true,
-   "message_id": 30121
+   "message_id": 30131
   },
   {
-   "ts": 1798160732,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 59% في أمازون ناو\n📦 Magic Moments Natural Caramel Syrup, 700g\n💰 132.19 جنيه بدل 320\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJMVXXG",
-   "photo": true,
-   "message_id": 5282
-  },
-  {
-   "ts": 1798160732,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 59% في أمازون ناو\n📦 Magic Moments Natural Caramel Syrup, 700g\n💰 132.19 جنيه بدل 320\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJMVXXG",
-   "photo": true,
-   "message_id": 30122
-  },
-  {
-   "ts": 1798161084,
+   "ts": 1798162891,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 5286
+   "message_id": 5292
   },
   {
-   "ts": 1798161085,
+   "ts": 1798162891,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 30126
+   "message_id": 30136
   }
  ]
 }
