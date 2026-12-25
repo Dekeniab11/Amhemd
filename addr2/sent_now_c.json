@@ -1079,5 +1079,21 @@
   "TITLE_velveta automatic washing ge": {
     "price": 115,
     "ts": 1798184461
+  },
+  "ASIN_B09GLLGL7B": {
+    "price": 78.75,
+    "ts": 1798194731
+  },
+  "PROD_B09GLLGL7B": {
+    "price": 78.75,
+    "ts": 1798194731
+  },
+  "IMG_21QMH8tkxOL": {
+    "price": 78.75,
+    "ts": 1798194731
+  },
+  "TITLE_fresh roots mushrooms": {
+    "price": 78.75,
+    "ts": 1798194731
   }
 }
