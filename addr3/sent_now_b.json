@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2013,
+    "items": 2016,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51808237712",
-    "stats_written_at": 1798213696,
+    "run_id": "51811922006",
+    "stats_written_at": 1798215496,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -23,38 +23,6 @@
   "IMG_41MtvC2qxRL": {
     "price": 64,
     "ts": 1798098317
-  },
-  "ASIN_B0G1YLM4PQ": {
-    "price": 44,
-    "ts": 1797608361
-  },
-  "PROD_B0G1YLM4PQ": {
-    "price": 44,
-    "ts": 1797608361
-  },
-  "IMG_31HvyzIq6NL": {
-    "price": 44,
-    "ts": 1797608361
-  },
-  "TITLE_hipro mixed berry yogurt dri": {
-    "price": 44,
-    "ts": 1797608361
-  },
-  "ASIN_B0FWKHY1RD": {
-    "price": 22,
-    "ts": 1797608362
-  },
-  "PROD_B0FWKHY1RD": {
-    "price": 22,
-    "ts": 1797608362
-  },
-  "IMG_41Koa+WQ+GL": {
-    "price": 22,
-    "ts": 1797608362
-  },
-  "TITLE_yopolis greek yoghurt": {
-    "price": 22,
-    "ts": 1797608362
   },
   "ASIN_B0854HDBYB": {
     "price": 78.7,
