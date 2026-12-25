@@ -1,37 +1,53 @@
 {
- "ts": 1798218820,
+ "ts": 1798220622,
  "receipts": [
   {
-   "ts": 1798218457,
+   "ts": 1798220257,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 5535
+   "message_id": 5539
   },
   {
-   "ts": 1798218457,
+   "ts": 1798220258,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 30486
+   "message_id": 30494
   },
   {
-   "ts": 1798218458,
+   "ts": 1798220259,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5536
+   "message_id": 5540
   },
   {
-   "ts": 1798218458,
+   "ts": 1798220259,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 30487
+   "message_id": 30495
+  },
+  {
+   "ts": 1798220412,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Temry Chicken Wings\n💰 81.66 جنيه بدل 149.94\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZF1M73",
+   "photo": true,
+   "message_id": 5541
+  },
+  {
+   "ts": 1798220413,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Temry Chicken Wings\n💰 81.66 جنيه بدل 149.94\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZF1M73",
+   "photo": true,
+   "message_id": 30496
   }
  ]
 }
