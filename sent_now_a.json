@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2248,
+    "items": 2250,
     "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51717350977",
-    "stats_written_at": 1798170150,
+    "run_id": "51721013841",
+    "stats_written_at": 1798171932,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -446,19 +446,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798170080
+    "ts": 1798171863
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798170080
+    "ts": 1798171863
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798170080
+    "ts": 1798171863
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
-    "ts": 1798170080
+    "ts": 1798171863
   },
   "ASIN_B08WJMNDNB": {
     "price": 212.86,
