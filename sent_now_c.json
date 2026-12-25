@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2350,
-    "sent": 0,
-    "max_disc": 50,
+    "items": 2468,
+    "sent": 3,
+    "max_disc": 69,
     "session_healthy": true,
-    "run_id": "51738582339",
-    "stats_written_at": 1798180426,
+    "run_id": "51735981408",
+    "stats_written_at": 1798179208,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B07F3QHP22": {
     "price": 99.75,
@@ -95,19 +94,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798177072
+    "ts": 1798180635
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798177072
+    "ts": 1798180635
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798177072
+    "ts": 1798180635
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798177072
+    "ts": 1798180635
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -239,19 +238,19 @@
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798175423
+    "ts": 1798178997
   },
   "PROD_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798175423
+    "ts": 1798178997
   },
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
-    "ts": 1798175423
+    "ts": 1798178997
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
-    "ts": 1798175423
+    "ts": 1798178997
   },
   "ASIN_B0GFNTZCKZ": {
     "price": 14.99,
@@ -503,19 +502,19 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798177070
+    "ts": 1798180634
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798177070
+    "ts": 1798180634
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1798177070
+    "ts": 1798180634
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
-    "ts": 1798177070
+    "ts": 1798180634
   },
   "ASIN_B0G648P62J": {
     "price": 38,
@@ -1064,21 +1063,5 @@
   "TITLE_frida air freshner rose gold": {
     "price": 92.63,
     "ts": 1798128518
-  },
-  "ASIN_B0HMNMDJ9S": {
-    "price": 28,
-    "ts": 1798177386
-  },
-  "PROD_B0HMNMDJ9S": {
-    "price": 28,
-    "ts": 1798177386
-  },
-  "IMG_41s3f5qR2cL": {
-    "price": 28,
-    "ts": 1798177386
-  },
-  "TITLE_valley greens iceberg lettuc": {
-    "price": 28,
-    "ts": 1798177386
   }
 }
