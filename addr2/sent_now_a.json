@@ -28,22 +28,6 @@
     "price": 13.5,
     "ts": 1797921512
   },
-  "ASIN_B07VRSTQ7Z": {
-    "price": 46.7,
-    "ts": 1797610018
-  },
-  "PROD_B07VRSTQ7Z": {
-    "price": 46.7,
-    "ts": 1797610018
-  },
-  "IMG_41C6bUF6C9L": {
-    "price": 46.7,
-    "ts": 1797610018
-  },
-  "TITLE_illuva skin and eyebrow peel": {
-    "price": 46.7,
-    "ts": 1797610018
-  },
   "ASIN_B0FWCVVMFH": {
     "price": 36.25,
     "ts": 1797618940
@@ -803,5 +787,21 @@
   "TITLE_abu auf ground nutmeg": {
     "price": 151.23,
     "ts": 1798205736
+  },
+  "ASIN_B07VRSTQ7Z": {
+    "price": 46.7,
+    "ts": 1798216635
+  },
+  "PROD_B07VRSTQ7Z": {
+    "price": 46.7,
+    "ts": 1798216635
+  },
+  "IMG_41C6bUF6C9L": {
+    "price": 46.7,
+    "ts": 1798216635
+  },
+  "TITLE_illuva skin and eyebrow peel": {
+    "price": 46.7,
+    "ts": 1798216635
   }
 }
