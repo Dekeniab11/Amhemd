@@ -1,21 +1,53 @@
 {
- "ts": 1798195306,
+ "ts": 1798197116,
  "receipts": [
   {
-   "ts": 1798195148,
+   "ts": 1798196727,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Chupa Chups Milky Lollipops\n💰 120.75 جنيه بدل 282.81\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00EOLEXD6",
+   "photo": true,
+   "message_id": 5440
+  },
+  {
+   "ts": 1798196727,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Chupa Chups Milky Lollipops\n💰 120.75 جنيه بدل 282.81\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00EOLEXD6",
+   "photo": true,
+   "message_id": 30350
+  },
+  {
+   "ts": 1798196728,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Cadbury Dairy Milk Oreo Chocolate\n💰 79.99 جنيه بدل 140\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08LM9Y1PX",
+   "photo": true,
+   "message_id": 5441
+  },
+  {
+   "ts": 1798196728,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Cadbury Dairy Milk Oreo Chocolate\n💰 79.99 جنيه بدل 140\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08LM9Y1PX",
+   "photo": true,
+   "message_id": 30351
+  },
+  {
+   "ts": 1798196959,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 5427
+   "message_id": 5446
   },
   {
-   "ts": 1798195148,
+   "ts": 1798196959,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 30334
+   "message_id": 30356
   }
  ]
 }
