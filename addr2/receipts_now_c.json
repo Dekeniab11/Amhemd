@@ -1,53 +1,53 @@
 {
- "ts": 1798186434,
+ "ts": 1798188208,
  "receipts": [
   {
-   "ts": 1798186064,
+   "ts": 1798187844,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 5394
+   "message_id": 5400
   },
   {
-   "ts": 1798186065,
+   "ts": 1798187844,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 30283
+   "message_id": 30293
   },
   {
-   "ts": 1798186065,
+   "ts": 1798187845,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5395
+   "message_id": 5401
   },
   {
-   "ts": 1798186066,
+   "ts": 1798187846,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 30284
+   "message_id": 30294
   },
   {
-   "ts": 1798186223,
+   "ts": 1798187997,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Mafaza Beef Frankfurters\n💰 108.5 جنيه بدل 270\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
    "photo": true,
-   "message_id": 5397
+   "message_id": 5403
   },
   {
-   "ts": 1798186223,
+   "ts": 1798187998,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Mafaza Beef Frankfurters\n💰 108.5 جنيه بدل 270\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
    "photo": true,
-   "message_id": 30286
+   "message_id": 30296
   }
  ]
 }
