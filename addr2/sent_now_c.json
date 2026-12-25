@@ -30,51 +30,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798204040
+    "ts": 1798205870
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798204040
+    "ts": 1798205870
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798204040
+    "ts": 1798205870
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798204040
-  },
-  "ASIN_B01BUEK1OE": {
-    "price": 15,
-    "ts": 1797598931
-  },
-  "PROD_B01BUEK1OE": {
-    "price": 15,
-    "ts": 1797598931
-  },
-  "IMG_418NU1Gl1WL": {
-    "price": 15,
-    "ts": 1797598931
-  },
-  "TITLE_mafa iceberg 1 pc": {
-    "price": 15,
-    "ts": 1797598931
-  },
-  "ASIN_B07MJM1LVJ": {
-    "price": 103.32,
-    "ts": 1797598934
-  },
-  "PROD_B07MJM1LVJ": {
-    "price": 103.32,
-    "ts": 1797598934
-  },
-  "IMG_41LOGjWd+YL": {
-    "price": 103.32,
-    "ts": 1797598934
-  },
-  "TITLE_veet hair removal cold wax s": {
-    "price": 103.32,
-    "ts": 1797598934
+    "ts": 1798205870
   },
   "ASIN_B0G64JQLM9": {
     "price": 31,
@@ -374,19 +342,19 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798204038
+    "ts": 1798205868
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798204038
+    "ts": 1798205868
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1798204038
+    "ts": 1798205868
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
-    "ts": 1798204038
+    "ts": 1798205868
   },
   "ASIN_B0G648P62J": {
     "price": 38,
@@ -1031,5 +999,21 @@
   "TITLE_cadbury minis chocolate bars": {
     "price": 99.99,
     "ts": 1798197007
+  },
+  "ASIN_B0G3V8FMSD": {
+    "price": 15,
+    "ts": 1798205867
+  },
+  "PROD_B0G3V8FMSD": {
+    "price": 15,
+    "ts": 1798205867
+  },
+  "IMG_21fY2ln+sSL": {
+    "price": 15,
+    "ts": 1798205867
+  },
+  "TITLE_fresh pick iceberg lettuce": {
+    "price": 15,
+    "ts": 1798205867
   }
 }
