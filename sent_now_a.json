@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2094,
-    "sent": 4,
-    "max_disc": 60,
+    "items": 2223,
+    "sent": 1,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51695597425",
-    "stats_written_at": 1798159939,
+    "run_id": "51694289866",
+    "stats_written_at": 1798159328,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0FWCY94ZV": {
     "price": 32.5,
@@ -223,19 +222,19 @@
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798158910
+    "ts": 1798160731
   },
   "PROD_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798158910
+    "ts": 1798160731
   },
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
-    "ts": 1798158910
+    "ts": 1798160731
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
-    "ts": 1798158910
+    "ts": 1798160731
   },
   "ASIN_B0GDMHXQ5P": {
     "price": 89.99,
@@ -837,68 +836,20 @@
     "price": 25,
     "ts": 1798126727
   },
-  "ASIN_B0FY3DF78H": {
-    "price": 25,
-    "ts": 1798159409
-  },
-  "PROD_B0FY3DF78H": {
-    "price": 25,
-    "ts": 1798159409
-  },
-  "IMG_31vBpN0ObBL": {
-    "price": 25,
-    "ts": 1798159409
-  },
-  "TITLE_كريسينا دايت من الاصدقة، 200": {
-    "price": 25,
-    "ts": 1798159409
-  },
-  "ASIN_B0FSKXJ1FM": {
-    "price": 89.99,
-    "ts": 1798159464
-  },
-  "PROD_B0FSKXJ1FM": {
-    "price": 89.99,
-    "ts": 1798159464
-  },
-  "IMG_41P2YKy1IHL": {
-    "price": 89.99,
-    "ts": 1798159464
-  },
-  "TITLE_قالب شوكولاتة بالبندق ديري م": {
-    "price": 89.99,
-    "ts": 1798159464
-  },
   "ASIN_B08WJMVXXG": {
     "price": 132.19,
-    "ts": 1798159547
+    "ts": 1798160732
   },
   "PROD_B08WJMVXXG": {
     "price": 132.19,
-    "ts": 1798159547
+    "ts": 1798160732
   },
   "IMG_41Hp4+bnTLL": {
     "price": 132.19,
-    "ts": 1798159547
+    "ts": 1798160732
   },
-  "TITLE_شراب كراميل من ماجيك، 700 جر": {
+  "TITLE_magic moments natural carame": {
     "price": 132.19,
-    "ts": 1798159547
-  },
-  "ASIN_B0BD9J465K": {
-    "price": 103.5,
-    "ts": 1798159645
-  },
-  "PROD_B0BD9J465K": {
-    "price": 103.5,
-    "ts": 1798159645
-  },
-  "IMG_31X2MBtS14L": {
-    "price": 103.5,
-    "ts": 1798159645
-  },
-  "TITLE_كريم شعر بانثينول من هيبتا 1": {
-    "price": 103.5,
-    "ts": 1798159645
+    "ts": 1798160732
   }
 }
