@@ -1,53 +1,21 @@
 {
- "ts": 1798206158,
+ "ts": 1798207959,
  "receipts": [
   {
-   "ts": 1798205735,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Cooks Custard\n💰 40 جنيه بدل 69\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKLXG7",
-   "photo": true,
-   "message_id": 5496
-  },
-  {
-   "ts": 1798205735,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Cooks Custard\n💰 40 جنيه بدل 69\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKLXG7",
-   "photo": true,
-   "message_id": 30423
-  },
-  {
-   "ts": 1798205736,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Abu Auf Ground Nutmeg\n💰 151.23 جنيه بدل 235\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHRJN8FW",
-   "photo": true,
-   "message_id": 5497
-  },
-  {
-   "ts": 1798205736,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Abu Auf Ground Nutmeg\n💰 151.23 جنيه بدل 235\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BHRJN8FW",
-   "photo": true,
-   "message_id": 30424
-  },
-  {
-   "ts": 1798206087,
+   "ts": 1798207887,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 5502
+   "message_id": 5510
   },
   {
-   "ts": 1798206088,
+   "ts": 1798207887,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Cerelac 3 Fruits with Milk\n💰 64 جنيه بدل 170\n🏷 القسم: بحث ناو: Nestle\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 30429
+   "message_id": 30440
   }
  ]
 }
