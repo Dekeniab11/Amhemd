@@ -12,70 +12,6 @@
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
-  "ASIN_B07F3QHP22": {
-    "price": 99.75,
-    "ts": 1797589985
-  },
-  "PROD_B07F3QHP22": {
-    "price": 99.75,
-    "ts": 1797589985
-  },
-  "IMG_31U1+VRn4WL": {
-    "price": 99.75,
-    "ts": 1797589985
-  },
-  "TITLE_johnson s baby bedtime oil f": {
-    "price": 99.75,
-    "ts": 1797589985
-  },
-  "ASIN_B09H6LZR7Y": {
-    "price": 20.85,
-    "ts": 1797589986
-  },
-  "PROD_B09H6LZR7Y": {
-    "price": 20.85,
-    "ts": 1797589986
-  },
-  "IMG_41RudQSuHFL": {
-    "price": 20.85,
-    "ts": 1797589986
-  },
-  "TITLE_other fresh keeping bags foo": {
-    "price": 20.85,
-    "ts": 1797589986
-  },
-  "ASIN_B0FWCQBG1V": {
-    "price": 17.25,
-    "ts": 1797590315
-  },
-  "PROD_B0FWCQBG1V": {
-    "price": 17.25,
-    "ts": 1797590315
-  },
-  "IMG_31CEuK6Hp8L": {
-    "price": 17.25,
-    "ts": 1797590315
-  },
-  "TITLE_agrovate fresh beetroot": {
-    "price": 17.25,
-    "ts": 1797590315
-  },
-  "ASIN_B0FWCY94ZV": {
-    "price": 32.5,
-    "ts": 1797590317
-  },
-  "PROD_B0FWCY94ZV": {
-    "price": 32.5,
-    "ts": 1797590317
-  },
-  "IMG_21H+4dcqyyL": {
-    "price": 32.5,
-    "ts": 1797590317
-  },
-  "TITLE_fresh roots tomatoes": {
-    "price": 32.5,
-    "ts": 1797590317
-  },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
     "ts": 1798182465
@@ -107,70 +43,6 @@
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
     "ts": 1798195055
-  },
-  "ASIN_B08LM9Y1PX": {
-    "price": 79.99,
-    "ts": 1797590504
-  },
-  "PROD_B08LM9Y1PX": {
-    "price": 79.99,
-    "ts": 1797590504
-  },
-  "IMG_51t-EZRoJ8L": {
-    "price": 79.99,
-    "ts": 1797590504
-  },
-  "TITLE_cadbury dairy milk oreo choc": {
-    "price": 79.99,
-    "ts": 1797590504
-  },
-  "ASIN_B083PGNGWB": {
-    "price": 54.99,
-    "ts": 1797590505
-  },
-  "PROD_B083PGNGWB": {
-    "price": 54.99,
-    "ts": 1797590505
-  },
-  "IMG_416I6VFEoQL": {
-    "price": 54.99,
-    "ts": 1797590505
-  },
-  "TITLE_cadbury chocolate bar": {
-    "price": 54.99,
-    "ts": 1797590505
-  },
-  "ASIN_B0F4MYXBBW": {
-    "price": 99.99,
-    "ts": 1797590507
-  },
-  "PROD_B0F4MYXBBW": {
-    "price": 99.99,
-    "ts": 1797590507
-  },
-  "IMG_51JWMJ6zZmL": {
-    "price": 99.99,
-    "ts": 1797590507
-  },
-  "TITLE_cadbury minis chocolate bars": {
-    "price": 99.99,
-    "ts": 1797590507
-  },
-  "ASIN_B08WJJNGWH": {
-    "price": 92.57,
-    "ts": 1797590551
-  },
-  "PROD_B08WJJNGWH": {
-    "price": 92.57,
-    "ts": 1797590551
-  },
-  "IMG_31crP8RQYrL": {
-    "price": 92.57,
-    "ts": 1797590551
-  },
-  "TITLE_johnson s baby bath sleep ti": {
-    "price": 92.57,
-    "ts": 1797590551
   },
   "ASIN_B01BUEK1OE": {
     "price": 15,
@@ -1095,5 +967,21 @@
   "TITLE_fresh roots mushrooms": {
     "price": 78.75,
     "ts": 1798194731
+  },
+  "ASIN_B09H6LZR7Y": {
+    "price": 20.85,
+    "ts": 1798196529
+  },
+  "PROD_B09H6LZR7Y": {
+    "price": 20.85,
+    "ts": 1798196529
+  },
+  "IMG_41RudQSuHFL": {
+    "price": 20.85,
+    "ts": 1798196529
+  },
+  "TITLE_other fresh keeping bags foo": {
+    "price": 20.85,
+    "ts": 1798196529
   }
 }
