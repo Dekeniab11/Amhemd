@@ -45,70 +45,6 @@
     "price": 17.75,
     "ts": 1798180635
   },
-  "ASIN_B08LM9Y1PX": {
-    "price": 79.99,
-    "ts": 1797590504
-  },
-  "PROD_B08LM9Y1PX": {
-    "price": 79.99,
-    "ts": 1797590504
-  },
-  "IMG_51t-EZRoJ8L": {
-    "price": 79.99,
-    "ts": 1797590504
-  },
-  "TITLE_cadbury dairy milk oreo choc": {
-    "price": 79.99,
-    "ts": 1797590504
-  },
-  "ASIN_B083PGNGWB": {
-    "price": 54.99,
-    "ts": 1797590505
-  },
-  "PROD_B083PGNGWB": {
-    "price": 54.99,
-    "ts": 1797590505
-  },
-  "IMG_416I6VFEoQL": {
-    "price": 54.99,
-    "ts": 1797590505
-  },
-  "TITLE_cadbury chocolate bar": {
-    "price": 54.99,
-    "ts": 1797590505
-  },
-  "ASIN_B0F4MYXBBW": {
-    "price": 99.99,
-    "ts": 1797590507
-  },
-  "PROD_B0F4MYXBBW": {
-    "price": 99.99,
-    "ts": 1797590507
-  },
-  "IMG_51JWMJ6zZmL": {
-    "price": 99.99,
-    "ts": 1797590507
-  },
-  "TITLE_cadbury minis chocolate bars": {
-    "price": 99.99,
-    "ts": 1797590507
-  },
-  "ASIN_B08WJJNGWH": {
-    "price": 92.57,
-    "ts": 1797590551
-  },
-  "PROD_B08WJJNGWH": {
-    "price": 92.57,
-    "ts": 1797590551
-  },
-  "IMG_31crP8RQYrL": {
-    "price": 92.57,
-    "ts": 1797590551
-  },
-  "TITLE_johnson s baby bath sleep ti": {
-    "price": 92.57,
-    "ts": 1797590551
-  },
   "ASIN_B01BUEK1OE": {
     "price": 15,
     "ts": 1797598931
@@ -1048,5 +984,53 @@
   "TITLE_أكياس حفظ الطعام طازجة، 100 ": {
     "price": 20.85,
     "ts": 1798195393
+  },
+  "ASIN_B08LM9Y1PX": {
+    "price": 79.99,
+    "ts": 1798197047
+  },
+  "PROD_B08LM9Y1PX": {
+    "price": 79.99,
+    "ts": 1798197047
+  },
+  "IMG_51t-EZRoJ8L": {
+    "price": 79.99,
+    "ts": 1798197047
+  },
+  "TITLE_شوكولاتة كادبوري ديري ميلك ب": {
+    "price": 79.99,
+    "ts": 1798197047
+  },
+  "ASIN_B083PGNGWB": {
+    "price": 54.99,
+    "ts": 1798197048
+  },
+  "PROD_B083PGNGWB": {
+    "price": 54.99,
+    "ts": 1798197048
+  },
+  "IMG_416I6VFEoQL": {
+    "price": 54.99,
+    "ts": 1798197048
+  },
+  "TITLE_شوكولاتة كادبوري بالحليب محش": {
+    "price": 54.99,
+    "ts": 1798197048
+  },
+  "ASIN_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1798197049
+  },
+  "PROD_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1798197049
+  },
+  "IMG_51JWMJ6zZmL": {
+    "price": 99.99,
+    "ts": 1798197049
+  },
+  "TITLE_ألواح شوكولاتة ديري ميلك مين": {
+    "price": 99.99,
+    "ts": 1798197049
   }
 }
