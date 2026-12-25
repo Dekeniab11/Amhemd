@@ -30,19 +30,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798240078
+    "ts": 1798241839
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798240078
+    "ts": 1798241839
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798240078
+    "ts": 1798241839
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798240078
+    "ts": 1798241839
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
@@ -310,19 +310,19 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798240076
+    "ts": 1798241837
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798240076
+    "ts": 1798241837
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1798240076
+    "ts": 1798241837
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
-    "ts": 1798240076
+    "ts": 1798241837
   },
   "ASIN_B0G648P62J": {
     "price": 38,
@@ -999,5 +999,21 @@
   "TITLE_temry chicken wings": {
     "price": 81.66,
     "ts": 1798220413
+  },
+  "ASIN_B0FWCQBG1V": {
+    "price": 17.25,
+    "ts": 1798241836
+  },
+  "PROD_B0FWCQBG1V": {
+    "price": 17.25,
+    "ts": 1798241836
+  },
+  "IMG_31CEuK6Hp8L": {
+    "price": 17.25,
+    "ts": 1798241836
+  },
+  "TITLE_agrovate fresh beetroot": {
+    "price": 17.25,
+    "ts": 1798241836
   }
 }
