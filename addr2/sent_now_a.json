@@ -28,38 +28,6 @@
     "price": 13.5,
     "ts": 1797921512
   },
-  "ASIN_B0FKN8Z6ZQ": {
-    "price": 28.2,
-    "ts": 1797599124
-  },
-  "PROD_B0FKN8Z6ZQ": {
-    "price": 28.2,
-    "ts": 1797599124
-  },
-  "IMG_41bod31xTzL": {
-    "price": 28.2,
-    "ts": 1797599124
-  },
-  "TITLE_norica ground cumin powder": {
-    "price": 28.2,
-    "ts": 1797599124
-  },
-  "ASIN_B08WJKLXG7": {
-    "price": 40,
-    "ts": 1797599125
-  },
-  "PROD_B08WJKLXG7": {
-    "price": 40,
-    "ts": 1797599125
-  },
-  "IMG_31+Ce2oALxL": {
-    "price": 40,
-    "ts": 1797599125
-  },
-  "TITLE_cooks custard": {
-    "price": 40,
-    "ts": 1797599125
-  },
   "ASIN_B07VRSTQ7Z": {
     "price": 46.7,
     "ts": 1797610018
@@ -803,5 +771,37 @@
   "TITLE_chupa chups milky lollipops": {
     "price": 120.75,
     "ts": 1798196980
+  },
+  "ASIN_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1798205735
+  },
+  "PROD_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1798205735
+  },
+  "IMG_31+Ce2oALxL": {
+    "price": 40,
+    "ts": 1798205735
+  },
+  "TITLE_cooks custard": {
+    "price": 40,
+    "ts": 1798205735
+  },
+  "ASIN_B0BHRJN8FW": {
+    "price": 151.23,
+    "ts": 1798205736
+  },
+  "PROD_B0BHRJN8FW": {
+    "price": 151.23,
+    "ts": 1798205736
+  },
+  "IMG_31ikIvtCdoL": {
+    "price": 151.23,
+    "ts": 1798205736
+  },
+  "TITLE_abu auf ground nutmeg": {
+    "price": 151.23,
+    "ts": 1798205736
   }
 }
