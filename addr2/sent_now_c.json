@@ -110,19 +110,19 @@
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798195212
+    "ts": 1798196979
   },
   "PROD_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798195212
+    "ts": 1798196979
   },
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
-    "ts": 1798195212
+    "ts": 1798196979
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
-    "ts": 1798195212
+    "ts": 1798196979
   },
   "ASIN_B0GFNTZCKZ": {
     "price": 14.99,
@@ -983,5 +983,53 @@
   "TITLE_other fresh keeping bags foo": {
     "price": 20.85,
     "ts": 1798196529
+  },
+  "ASIN_B08LM9Y1PX": {
+    "price": 79.99,
+    "ts": 1798197004
+  },
+  "PROD_B08LM9Y1PX": {
+    "price": 79.99,
+    "ts": 1798197004
+  },
+  "IMG_51t-EZRoJ8L": {
+    "price": 79.99,
+    "ts": 1798197004
+  },
+  "TITLE_cadbury dairy milk oreo choc": {
+    "price": 79.99,
+    "ts": 1798197004
+  },
+  "ASIN_B083PGNGWB": {
+    "price": 54.99,
+    "ts": 1798197006
+  },
+  "PROD_B083PGNGWB": {
+    "price": 54.99,
+    "ts": 1798197006
+  },
+  "IMG_416I6VFEoQL": {
+    "price": 54.99,
+    "ts": 1798197006
+  },
+  "TITLE_cadbury chocolate bar": {
+    "price": 54.99,
+    "ts": 1798197006
+  },
+  "ASIN_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1798197007
+  },
+  "PROD_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1798197007
+  },
+  "IMG_51JWMJ6zZmL": {
+    "price": 99.99,
+    "ts": 1798197007
+  },
+  "TITLE_cadbury minis chocolate bars": {
+    "price": 99.99,
+    "ts": 1798197007
   }
 }
