@@ -1,21 +1,4 @@
 {
- "ts": 1798220503,
- "receipts": [
-  {
-   "ts": 1798220198,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Almarai Plain 5% Fat Greek Yogurt 170 g\n💰 21 جنيه بدل 42\n🏷 القسم: الألبان والبيض\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWBZ2KJ4",
-   "photo": true,
-   "message_id": 5538
-  },
-  {
-   "ts": 1798220198,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Almarai Plain 5% Fat Greek Yogurt 170 g\n💰 21 جنيه بدل 42\n🏷 القسم: الألبان والبيض\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWBZ2KJ4",
-   "photo": true,
-   "message_id": 30493
-  }
- ]
+ "ts": 1798222315,
+ "receipts": []
 }
