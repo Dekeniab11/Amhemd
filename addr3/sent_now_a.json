@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2220,
-    "sent": 0,
+    "items": 2225,
+    "sent": 1,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "51687513697",
-    "stats_written_at": 1798156157,
+    "run_id": "51691311635",
+    "stats_written_at": 1798157929,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -221,16 +221,16 @@
     "ts": 1797640862
   },
   "ASIN_B0FWCD6MVF": {
-    "price": 155,
-    "ts": 1797640947
+    "price": 108.5,
+    "ts": 1798157514
   },
   "PROD_B0FWCD6MVF": {
-    "price": 155,
-    "ts": 1797640947
+    "price": 108.5,
+    "ts": 1798157514
   },
   "IMG_41YCpVjmXwL": {
-    "price": 155,
-    "ts": 1797640947
+    "price": 108.5,
+    "ts": 1798157514
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 155,
@@ -947,5 +947,9 @@
   "TITLE_مقشر القدمين من ايفا، للجنسي": {
     "price": 43.13,
     "ts": 1798148616
+  },
+  "TITLE_فرانكفورترز لحم بقري من مفاز": {
+    "price": 108.5,
+    "ts": 1798157514
   }
 }
