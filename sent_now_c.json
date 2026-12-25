@@ -13,70 +13,6 @@
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
-  "ASIN_B07F3QHP22": {
-    "price": 99.75,
-    "ts": 1797589985
-  },
-  "PROD_B07F3QHP22": {
-    "price": 99.75,
-    "ts": 1797589985
-  },
-  "IMG_31U1+VRn4WL": {
-    "price": 99.75,
-    "ts": 1797589985
-  },
-  "TITLE_johnson s baby bedtime oil f": {
-    "price": 99.75,
-    "ts": 1797589985
-  },
-  "ASIN_B09H6LZR7Y": {
-    "price": 20.85,
-    "ts": 1797589986
-  },
-  "PROD_B09H6LZR7Y": {
-    "price": 20.85,
-    "ts": 1797589986
-  },
-  "IMG_41RudQSuHFL": {
-    "price": 20.85,
-    "ts": 1797589986
-  },
-  "TITLE_other fresh keeping bags foo": {
-    "price": 20.85,
-    "ts": 1797589986
-  },
-  "ASIN_B0FWCQBG1V": {
-    "price": 17.25,
-    "ts": 1797590315
-  },
-  "PROD_B0FWCQBG1V": {
-    "price": 17.25,
-    "ts": 1797590315
-  },
-  "IMG_31CEuK6Hp8L": {
-    "price": 17.25,
-    "ts": 1797590315
-  },
-  "TITLE_agrovate fresh beetroot": {
-    "price": 17.25,
-    "ts": 1797590315
-  },
-  "ASIN_B0FWCY94ZV": {
-    "price": 32.5,
-    "ts": 1797590317
-  },
-  "PROD_B0FWCY94ZV": {
-    "price": 32.5,
-    "ts": 1797590317
-  },
-  "IMG_21H+4dcqyyL": {
-    "price": 32.5,
-    "ts": 1797590317
-  },
-  "TITLE_fresh roots tomatoes": {
-    "price": 32.5,
-    "ts": 1797590317
-  },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
     "ts": 1798096057
@@ -1096,5 +1032,21 @@
   "TITLE_فطر من فريش روتس، 200 جرام، ": {
     "price": 78.75,
     "ts": 1798182181
+  },
+  "ASIN_B09H6LZR7Y": {
+    "price": 20.85,
+    "ts": 1798195393
+  },
+  "PROD_B09H6LZR7Y": {
+    "price": 20.85,
+    "ts": 1798195393
+  },
+  "IMG_41RudQSuHFL": {
+    "price": 20.85,
+    "ts": 1798195393
+  },
+  "TITLE_أكياس حفظ الطعام طازجة، 100 ": {
+    "price": 20.85,
+    "ts": 1798195393
   }
 }
