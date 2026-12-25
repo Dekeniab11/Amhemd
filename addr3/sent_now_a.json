@@ -28,22 +28,6 @@
     "price": 13.5,
     "ts": 1797919814
   },
-  "ASIN_B07VRSTQ7Z": {
-    "price": 46.7,
-    "ts": 1797596039
-  },
-  "PROD_B07VRSTQ7Z": {
-    "price": 46.7,
-    "ts": 1797596039
-  },
-  "IMG_41C6bUF6C9L": {
-    "price": 46.7,
-    "ts": 1797596039
-  },
-  "TITLE_illuva skin and eyebrow peel": {
-    "price": 46.7,
-    "ts": 1797596039
-  },
   "ASIN_B08WJKLXG7": {
     "price": 40,
     "ts": 1797599518
@@ -903,5 +887,21 @@
   "TITLE_فاتيكا ناتشورالز الحبة السود": {
     "price": 59.92,
     "ts": 1798197221
+  },
+  "ASIN_B07VRSTQ7Z": {
+    "price": 46.7,
+    "ts": 1798202651
+  },
+  "PROD_B07VRSTQ7Z": {
+    "price": 46.7,
+    "ts": 1798202651
+  },
+  "IMG_41C6bUF6C9L": {
+    "price": 46.7,
+    "ts": 1798202651
+  },
+  "TITLE_ايلوفا اداة تقشير البشرة وال": {
+    "price": 46.7,
+    "ts": 1798202651
   }
 }
