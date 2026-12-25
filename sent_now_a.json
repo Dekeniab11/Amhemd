@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2111,
-    "sent": 3,
-    "max_disc": 60,
+    "items": 2244,
+    "sent": 2,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51711010695",
-    "stats_written_at": 1798167171,
+    "run_id": "51709726299",
+    "stats_written_at": 1798166544,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0FWCY94ZV": {
     "price": 32.5,
@@ -223,19 +222,19 @@
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798166121
+    "ts": 1798167924
   },
   "PROD_B0FWCD6MVF": {
     "price": 108.5,
-    "ts": 1798166121
+    "ts": 1798167924
   },
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
-    "ts": 1798166121
+    "ts": 1798167924
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
-    "ts": 1798166121
+    "ts": 1798167924
   },
   "ASIN_B0GDMHXQ5P": {
     "price": 89.99,
@@ -447,19 +446,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798164687
+    "ts": 1798166475
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798164687
+    "ts": 1798166475
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798164687
+    "ts": 1798166475
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
-    "ts": 1798164687
+    "ts": 1798166475
   },
   "ASIN_B08WJMNDNB": {
     "price": 212.86,
@@ -852,53 +851,5 @@
   "TITLE_magic moments natural carame": {
     "price": 132.19,
     "ts": 1798160732
-  },
-  "ASIN_B0FY3DF78H": {
-    "price": 25,
-    "ts": 1798166622
-  },
-  "PROD_B0FY3DF78H": {
-    "price": 25,
-    "ts": 1798166622
-  },
-  "IMG_31vBpN0ObBL": {
-    "price": 25,
-    "ts": 1798166622
-  },
-  "TITLE_كريسينا دايت من الاصدقة، 200": {
-    "price": 25,
-    "ts": 1798166622
-  },
-  "ASIN_B0FSKXJ1FM": {
-    "price": 89.99,
-    "ts": 1798166679
-  },
-  "PROD_B0FSKXJ1FM": {
-    "price": 89.99,
-    "ts": 1798166679
-  },
-  "IMG_41P2YKy1IHL": {
-    "price": 89.99,
-    "ts": 1798166679
-  },
-  "TITLE_قالب شوكولاتة بالبندق ديري م": {
-    "price": 89.99,
-    "ts": 1798166679
-  },
-  "ASIN_B0BD9J465K": {
-    "price": 103.5,
-    "ts": 1798166868
-  },
-  "PROD_B0BD9J465K": {
-    "price": 103.5,
-    "ts": 1798166868
-  },
-  "IMG_31X2MBtS14L": {
-    "price": 103.5,
-    "ts": 1798166868
-  },
-  "TITLE_كريم شعر بانثينول من هيبتا 1": {
-    "price": 103.5,
-    "ts": 1798166868
   }
 }
