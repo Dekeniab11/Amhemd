@@ -479,5 +479,21 @@
   "TITLE_cadbury dairy milk oreo choc": {
     "price": 79.99,
     "ts": 1798196728
+  },
+  "ASIN_B0FWBZ2KJ4": {
+    "price": 21,
+    "ts": 1798220198
+  },
+  "PROD_B0FWBZ2KJ4": {
+    "price": 21,
+    "ts": 1798220198
+  },
+  "IMG_51swugupBIL": {
+    "price": 21,
+    "ts": 1798220198
+  },
+  "TITLE_almarai plain 5 fat greek yo": {
+    "price": 21,
+    "ts": 1798220198
   }
 }
