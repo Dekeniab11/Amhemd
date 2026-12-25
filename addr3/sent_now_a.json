@@ -28,38 +28,6 @@
     "price": 13.5,
     "ts": 1797919814
   },
-  "ASIN_B08WJKLXG7": {
-    "price": 40,
-    "ts": 1797599518
-  },
-  "PROD_B08WJKLXG7": {
-    "price": 40,
-    "ts": 1797599518
-  },
-  "IMG_31+Ce2oALxL": {
-    "price": 40,
-    "ts": 1797599518
-  },
-  "TITLE_cooks custard": {
-    "price": 40,
-    "ts": 1797599518
-  },
-  "ASIN_B0DYZYRQRW": {
-    "price": 43.98,
-    "ts": 1797599607
-  },
-  "PROD_B0DYZYRQRW": {
-    "price": 43.98,
-    "ts": 1797599607
-  },
-  "IMG_210lIaPkCkL": {
-    "price": 43.98,
-    "ts": 1797599607
-  },
-  "TITLE_bobana whitening milk mask f": {
-    "price": 43.98,
-    "ts": 1797599607
-  },
   "ASIN_B0FWKHY1RD": {
     "price": 22,
     "ts": 1797608326
@@ -903,5 +871,37 @@
   "TITLE_ايلوفا اداة تقشير البشرة وال": {
     "price": 46.7,
     "ts": 1798202651
+  },
+  "ASIN_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1798206150
+  },
+  "PROD_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1798206150
+  },
+  "IMG_31+Ce2oALxL": {
+    "price": 40,
+    "ts": 1798206150
+  },
+  "TITLE_كاستارد بالفانيلين من كوكس 3": {
+    "price": 40,
+    "ts": 1798206150
+  },
+  "ASIN_B0BHRJN8FW": {
+    "price": 151.23,
+    "ts": 1798206151
+  },
+  "PROD_B0BHRJN8FW": {
+    "price": 151.23,
+    "ts": 1798206151
+  },
+  "IMG_31ikIvtCdoL": {
+    "price": 151.23,
+    "ts": 1798206151
+  },
+  "TITLE_جوزة الطيب المطحونة من ابو ع": {
+    "price": 151.23,
+    "ts": 1798206151
   }
 }
