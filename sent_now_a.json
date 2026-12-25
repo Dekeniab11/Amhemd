@@ -13,70 +13,6 @@
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
-  "ASIN_B0FWCY94ZV": {
-    "price": 32.5,
-    "ts": 1797589905
-  },
-  "PROD_B0FWCY94ZV": {
-    "price": 32.5,
-    "ts": 1797589905
-  },
-  "IMG_21H+4dcqyyL": {
-    "price": 32.5,
-    "ts": 1797589905
-  },
-  "TITLE_fresh roots tomatoes": {
-    "price": 32.5,
-    "ts": 1797589905
-  },
-  "ASIN_B08LM9Y1PX": {
-    "price": 79.99,
-    "ts": 1797589979
-  },
-  "PROD_B08LM9Y1PX": {
-    "price": 79.99,
-    "ts": 1797589979
-  },
-  "IMG_51t-EZRoJ8L": {
-    "price": 79.99,
-    "ts": 1797589979
-  },
-  "TITLE_cadbury dairy milk oreo choc": {
-    "price": 79.99,
-    "ts": 1797589979
-  },
-  "ASIN_B0F4MYXBBW": {
-    "price": 99.99,
-    "ts": 1797590039
-  },
-  "PROD_B0F4MYXBBW": {
-    "price": 99.99,
-    "ts": 1797590039
-  },
-  "IMG_51JWMJ6zZmL": {
-    "price": 99.99,
-    "ts": 1797590039
-  },
-  "TITLE_cadbury minis chocolate bars": {
-    "price": 99.99,
-    "ts": 1797590039
-  },
-  "ASIN_B088MQTLGX": {
-    "price": 186.99,
-    "ts": 1797590228
-  },
-  "PROD_B088MQTLGX": {
-    "price": 186.99,
-    "ts": 1797590228
-  },
-  "IMG_314hYSi+T4L": {
-    "price": 186.99,
-    "ts": 1797590228
-  },
-  "TITLE_tresemmé botanix conditioner": {
-    "price": 186.99,
-    "ts": 1797590228
-  },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
     "ts": 1797921512
@@ -92,38 +28,6 @@
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
     "ts": 1797921512
-  },
-  "ASIN_B00EOLEXD6": {
-    "price": 120.75,
-    "ts": 1797590355
-  },
-  "PROD_B00EOLEXD6": {
-    "price": 120.75,
-    "ts": 1797590355
-  },
-  "IMG_41oTzxSZTdL": {
-    "price": 120.75,
-    "ts": 1797590355
-  },
-  "TITLE_chupa chups milky lollipops": {
-    "price": 120.75,
-    "ts": 1797590355
-  },
-  "ASIN_B083PGNGWB": {
-    "price": 54.99,
-    "ts": 1797590477
-  },
-  "PROD_B083PGNGWB": {
-    "price": 54.99,
-    "ts": 1797590477
-  },
-  "IMG_416I6VFEoQL": {
-    "price": 54.99,
-    "ts": 1797590477
-  },
-  "TITLE_cadbury chocolate bar": {
-    "price": 54.99,
-    "ts": 1797590477
   },
   "ASIN_B0BVBVV1SW": {
     "price": 12.53,
@@ -900,5 +804,37 @@
   "TITLE_كريم شعر بانثينول من هيبتا 1": {
     "price": 103.5,
     "ts": 1798181263
+  },
+  "ASIN_B08LM9Y1PX": {
+    "price": 79.99,
+    "ts": 1798195428
+  },
+  "PROD_B08LM9Y1PX": {
+    "price": 79.99,
+    "ts": 1798195428
+  },
+  "IMG_51t-EZRoJ8L": {
+    "price": 79.99,
+    "ts": 1798195428
+  },
+  "TITLE_شوكولاتة كادبوري ديري ميلك ب": {
+    "price": 79.99,
+    "ts": 1798195428
+  },
+  "ASIN_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1798195484
+  },
+  "PROD_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1798195484
+  },
+  "IMG_51JWMJ6zZmL": {
+    "price": 99.99,
+    "ts": 1798195484
+  },
+  "TITLE_ألواح شوكولاتة ديري ميلك مين": {
+    "price": 99.99,
+    "ts": 1798195484
   }
 }
