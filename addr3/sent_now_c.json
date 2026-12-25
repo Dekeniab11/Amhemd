@@ -40,102 +40,6 @@
     "price": 76,
     "ts": 1798139629
   },
-  "ASIN_B09GLLGL7B": {
-    "price": 78.75,
-    "ts": 1797588711
-  },
-  "PROD_B09GLLGL7B": {
-    "price": 78.75,
-    "ts": 1797588711
-  },
-  "IMG_21QMH8tkxOL": {
-    "price": 78.75,
-    "ts": 1797588711
-  },
-  "TITLE_fresh roots mushrooms": {
-    "price": 78.75,
-    "ts": 1797588711
-  },
-  "ASIN_B09GLK96SQ": {
-    "price": 28.75,
-    "ts": 1797588712
-  },
-  "PROD_B09GLK96SQ": {
-    "price": 28.75,
-    "ts": 1797588712
-  },
-  "IMG_31AaWQhmEmL": {
-    "price": 28.75,
-    "ts": 1797588712
-  },
-  "TITLE_fresh roots lemons": {
-    "price": 28.75,
-    "ts": 1797588712
-  },
-  "ASIN_B07F3QHP22": {
-    "price": 99.75,
-    "ts": 1797588714
-  },
-  "PROD_B07F3QHP22": {
-    "price": 99.75,
-    "ts": 1797588714
-  },
-  "IMG_31U1+VRn4WL": {
-    "price": 99.75,
-    "ts": 1797588714
-  },
-  "TITLE_johnson s baby bedtime oil f": {
-    "price": 99.75,
-    "ts": 1797588714
-  },
-  "ASIN_B0FWCQBG1V": {
-    "price": 17.25,
-    "ts": 1797589046
-  },
-  "PROD_B0FWCQBG1V": {
-    "price": 17.25,
-    "ts": 1797589046
-  },
-  "IMG_31CEuK6Hp8L": {
-    "price": 17.25,
-    "ts": 1797589046
-  },
-  "TITLE_agrovate fresh beetroot": {
-    "price": 17.25,
-    "ts": 1797589046
-  },
-  "ASIN_B0FWCY94ZV": {
-    "price": 32.5,
-    "ts": 1797589047
-  },
-  "PROD_B0FWCY94ZV": {
-    "price": 32.5,
-    "ts": 1797589047
-  },
-  "IMG_21H+4dcqyyL": {
-    "price": 32.5,
-    "ts": 1797589047
-  },
-  "TITLE_fresh roots tomatoes": {
-    "price": 32.5,
-    "ts": 1797589047
-  },
-  "ASIN_B0FWCSS4VT": {
-    "price": 24.75,
-    "ts": 1797589048
-  },
-  "PROD_B0FWCSS4VT": {
-    "price": 24.75,
-    "ts": 1797589048
-  },
-  "IMG_21f0nEGv0jL": {
-    "price": 24.75,
-    "ts": 1797589048
-  },
-  "TITLE_agrovate iceberg lettuce": {
-    "price": 24.75,
-    "ts": 1797589048
-  },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
     "ts": 1798026239
@@ -151,22 +55,6 @@
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
     "ts": 1797885885
-  },
-  "ASIN_B08WJMNDNB": {
-    "price": 212.86,
-    "ts": 1797589276
-  },
-  "PROD_B08WJMNDNB": {
-    "price": 212.86,
-    "ts": 1797589276
-  },
-  "IMG_41-I+GcnzNL": {
-    "price": 212.86,
-    "ts": 1797589276
-  },
-  "TITLE_hero baby follow on formula ": {
-    "price": 212.86,
-    "ts": 1797589276
   },
   "ASIN_B0HGN3G1H7": {
     "price": 84,
@@ -1219,5 +1107,37 @@
   "TITLE_جل غسيل أوتوماتيك برائحة الل": {
     "price": 115,
     "ts": 1798183018
+  },
+  "ASIN_B0FWCQBG1V": {
+    "price": 17.25,
+    "ts": 1798195459
+  },
+  "PROD_B0FWCQBG1V": {
+    "price": 17.25,
+    "ts": 1798195459
+  },
+  "IMG_31CEuK6Hp8L": {
+    "price": 17.25,
+    "ts": 1798195459
+  },
+  "TITLE_جذر الشمندر من اجروفيت 500 ج": {
+    "price": 17.25,
+    "ts": 1798195459
+  },
+  "ASIN_B0FWCSS4VT": {
+    "price": 24.75,
+    "ts": 1798195460
+  },
+  "PROD_B0FWCSS4VT": {
+    "price": 24.75,
+    "ts": 1798195460
+  },
+  "IMG_21f0nEGv0jL": {
+    "price": 24.75,
+    "ts": 1798195460
+  },
+  "TITLE_خس ايسبرغ من اجروفات، مصر": {
+    "price": 24.75,
+    "ts": 1798195460
   }
 }
