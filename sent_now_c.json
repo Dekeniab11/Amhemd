@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2294,
+    "items": 2298,
     "sent": 0,
     "max_disc": 50,
     "session_healthy": true,
-    "run_id": "51806116525",
-    "stats_written_at": 1798212800,
+    "run_id": "51808597224",
+    "stats_written_at": 1798213967,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -44,38 +44,6 @@
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
     "ts": 1798180635
-  },
-  "ASIN_B0G64JQLM9": {
-    "price": 31,
-    "ts": 1797608238
-  },
-  "PROD_B0G64JQLM9": {
-    "price": 31,
-    "ts": 1797608238
-  },
-  "IMG_41PhTFYv-WL": {
-    "price": 31,
-    "ts": 1797608238
-  },
-  "TITLE_fresh source lemon": {
-    "price": 31,
-    "ts": 1797608238
-  },
-  "ASIN_B0FWC9M58T": {
-    "price": 171,
-    "ts": 1797608389
-  },
-  "PROD_B0FWC9M58T": {
-    "price": 171,
-    "ts": 1797608389
-  },
-  "IMG_51ASIJr++jL": {
-    "price": 171,
-    "ts": 1797608389
-  },
-  "TITLE_mafaza whole chicken": {
-    "price": 171,
-    "ts": 1797608389
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
