@@ -1,21 +1,37 @@
 {
- "ts": 1798303373,
+ "ts": 1798305225,
  "receipts": [
   {
-   "ts": 1798303031,
+   "ts": 1798304562,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Valley Greens - Carrot 1kg\n💰 35.7 جنيه بدل 56\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNDYJR1",
+   "photo": true,
+   "message_id": 5753
+  },
+  {
+   "ts": 1798304562,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Valley Greens - Carrot 1kg\n💰 35.7 جنيه بدل 56\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNDYJR1",
+   "photo": true,
+   "message_id": 30872
+  },
+  {
+   "ts": 1798304878,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5749
+   "message_id": 5754
   },
   {
-   "ts": 1798303032,
+   "ts": 1798304879,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 30865
+   "message_id": 30873
   }
  ]
 }
