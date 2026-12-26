@@ -4,12 +4,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1820,
+    "items": 1819,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51885291085",
-    "stats_written_at": 1798253436,
+    "run_id": "51887367799",
+    "stats_written_at": 1798254675,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -24,22 +24,6 @@
   "IMG_41MtvC2qxRL": {
     "price": 64,
     "ts": 1798205375
-  },
-  "ASIN_B0854HDBYB": {
-    "price": 78.7,
-    "ts": 1797648403
-  },
-  "PROD_B0854HDBYB": {
-    "price": 78.7,
-    "ts": 1797648403
-  },
-  "IMG_41bIav5qYmL": {
-    "price": 78.7,
-    "ts": 1797648403
-  },
-  "TITLE_lipton yellow label black te": {
-    "price": 78.7,
-    "ts": 1797648403
   },
   "ASIN_B00EOLEXD6": {
     "price": 115.49,
