@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2235,
+    "items": 2238,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "51900020419",
-    "stats_written_at": 1798261960,
+    "run_id": "51903186364",
+    "stats_written_at": 1798263747,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -43,22 +43,6 @@
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
     "ts": 1798196758
-  },
-  "ASIN_B0D429542W": {
-    "price": 26,
-    "ts": 1797656911
-  },
-  "PROD_B0D429542W": {
-    "price": 26,
-    "ts": 1797656911
-  },
-  "IMG_31PwYjbvKwL": {
-    "price": 26,
-    "ts": 1797656911
-  },
-  "TITLE_pepsi fizz soft drink": {
-    "price": 26,
-    "ts": 1797656911
   },
   "ASIN_B0FWKHY1RD": {
     "price": 22,
