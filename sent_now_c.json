@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2299,
+    "items": 2300,
     "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "51974375895",
-    "stats_written_at": 1798302810,
+    "run_id": "51976788673",
+    "stats_written_at": 1798303995,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -69,38 +69,6 @@
     "price": 17.75,
     "ts": 1798205291
   },
-  "ASIN_B0HMNHTB6Y": {
-    "price": 22,
-    "ts": 1797697969
-  },
-  "PROD_B0HMNHTB6Y": {
-    "price": 22,
-    "ts": 1797697969
-  },
-  "IMG_31fABJmXY7L": {
-    "price": 22,
-    "ts": 1797697969
-  },
-  "TITLE_valley greens black arous eg": {
-    "price": 22,
-    "ts": 1797697969
-  },
-  "ASIN_B0HMNDYJR1": {
-    "price": 35,
-    "ts": 1797697972
-  },
-  "PROD_B0HMNDYJR1": {
-    "price": 35,
-    "ts": 1797697972
-  },
-  "IMG_31RGBj8dm-L": {
-    "price": 35,
-    "ts": 1797697972
-  },
-  "TITLE_valley greens carrot 1kg": {
-    "price": 35,
-    "ts": 1797697972
-  },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
     "ts": 1798205290
@@ -116,54 +84,6 @@
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
     "ts": 1798180634
-  },
-  "ASIN_B0G648P62J": {
-    "price": 38,
-    "ts": 1797698290
-  },
-  "PROD_B0G648P62J": {
-    "price": 38,
-    "ts": 1797698290
-  },
-  "IMG_31NRexrcepL": {
-    "price": 38,
-    "ts": 1797698290
-  },
-  "TITLE_fresh source mixed pepper": {
-    "price": 38,
-    "ts": 1797698290
-  },
-  "ASIN_B0FWK3H1K7": {
-    "price": 73,
-    "ts": 1797698438
-  },
-  "PROD_B0FWK3H1K7": {
-    "price": 73,
-    "ts": 1797698438
-  },
-  "IMG_41UpKmcm1YL": {
-    "price": 73,
-    "ts": 1797698438
-  },
-  "TITLE_shahd meal chicken": {
-    "price": 73,
-    "ts": 1797698438
-  },
-  "ASIN_B0FWK3LWD9": {
-    "price": 139,
-    "ts": 1797698440
-  },
-  "PROD_B0FWK3LWD9": {
-    "price": 139,
-    "ts": 1797698440
-  },
-  "IMG_41+9UDtNGPL": {
-    "price": 139,
-    "ts": 1797698440
-  },
-  "TITLE_shahd whole chicken": {
-    "price": 139,
-    "ts": 1797698440
   },
   "ASIN_B0HMNR1HNS": {
     "price": 29,
