@@ -371,6 +371,30 @@ class NavBlocked(Exception):
     pass
 
 
+def empty_page_fingerprint(page):
+    """What an area's page actually was when it yielded no products at all.
+
+    The scan gives up on an area whose pages carry no product cards and no
+    anti-bot wording, and until now nothing recorded what that page was, so a
+    soft block and a genuinely empty zone looked identical. Final URL, title
+    and the first 200 characters of the body, no cookies and no values.
+    """
+    info = {}
+    try:
+        info["url"] = (page.url or "")[:300]
+    except Exception as e:
+        info["url"] = "err " + type(e).__name__
+    try:
+        info["title"] = (page.title() or "")[:160]
+    except Exception as e:
+        info["title"] = "err " + type(e).__name__
+    try:
+        info["body"] = (page.inner_text("body") or "")[:200].replace("\n", " ")
+    except Exception as e:
+        info["body"] = "err " + type(e).__name__
+    return info
+
+
 def scan(page, url):
     global OG_LOOKUP
     OG_LOOKUP = lambda href: og_image(page.context, href)
@@ -531,6 +555,7 @@ def scan_main():
     stats = {"nav_failures": 0, "blocked": False, "blocked_any": False,
              "blocked_areas": [], "recovered_areas": [], "empty_areas": [],
              "blocked_retries": 0,
+             "empty_pages": {},
              "areas": {}}
     sent_here = set()
     send_stats = {"alerts": 0, "prio": 0, "fails": [], "sent": []}
@@ -683,6 +708,11 @@ def scan_main():
                 stats["blocked"] = False
                 page = open_area(browser, area)
                 run_area(page, area)
+                if (not stats["blocked"]
+                        and sum(per_area.values()) == before
+                        and area["name"] not in stats["empty_pages"]):
+                    stats["empty_pages"][area["name"]] = empty_page_fingerprint(page)
+                    print(f"empty page [{area['name']}]:", stats["empty_pages"][area["name"]])
                 try:
                     page.context.close()
                 except Exception:
@@ -766,6 +796,7 @@ def scan_main():
         "blocked_areas": stats["blocked_areas"],
         "recovered_areas": stats["recovered_areas"],
         "empty_areas": stats["empty_areas"],
+        "empty_pages": stats["empty_pages"],
         "blocked_retries": stats["blocked_retries"],
         "nav_failures": stats["nav_failures"],
         "seconds": int(time.time() - START_TS),
@@ -976,6 +1007,7 @@ def report_main():
             "blocked_areas": g.get("blocked_areas") or [],
             "recovered_areas": g.get("recovered_areas") or [],
             "empty_areas": g.get("empty_areas") or [],
+            "empty_pages": g.get("empty_pages") or {},
             "blocked_retries": g.get("blocked_retries") or 0,
             "nav_failures": g.get("nav_failures"),
         } for g in groups},
@@ -1077,3 +1109,4 @@ if __name__ == "__main__":
         report_main()
     else:
         scan_main()
+
