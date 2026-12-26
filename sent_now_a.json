@@ -8,8 +8,8 @@
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51883118838",
-    "stats_written_at": 1798252316,
+    "run_id": "51885291085",
+    "stats_written_at": 1798253507,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -44,22 +44,6 @@
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
     "ts": 1798180505
-  },
-  "ASIN_B0GDMHXQ5P": {
-    "price": 89.99,
-    "ts": 1797647657
-  },
-  "PROD_B0GDMHXQ5P": {
-    "price": 89.99,
-    "ts": 1797647657
-  },
-  "IMG_41Z51iGqL-L": {
-    "price": 89.99,
-    "ts": 1797647657
-  },
-  "TITLE_cadbury selections gifting b": {
-    "price": 89.99,
-    "ts": 1797647657
   },
   "ASIN_B0D429542W": {
     "price": 26,
