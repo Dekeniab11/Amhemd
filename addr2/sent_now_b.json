@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2059,
+    "items": 2052,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51975581657",
-    "stats_written_at": 1798303291,
+    "run_id": "51979177411",
+    "stats_written_at": 1798305102,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -27,70 +27,6 @@
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
     "ts": 1798213128
-  },
-  "ASIN_B0FWK3H1K7": {
-    "price": 73,
-    "ts": 1797697952
-  },
-  "PROD_B0FWK3H1K7": {
-    "price": 73,
-    "ts": 1797697952
-  },
-  "IMG_41UpKmcm1YL": {
-    "price": 73,
-    "ts": 1797697952
-  },
-  "TITLE_shahd meal chicken": {
-    "price": 73,
-    "ts": 1797697952
-  },
-  "ASIN_B0G1YPVLD8": {
-    "price": 31,
-    "ts": 1797697954
-  },
-  "PROD_B0G1YPVLD8": {
-    "price": 31,
-    "ts": 1797697954
-  },
-  "IMG_31RM6QQaX0L": {
-    "price": 31,
-    "ts": 1797697954
-  },
-  "TITLE_hipro cookies yogurt drink": {
-    "price": 31,
-    "ts": 1797697954
-  },
-  "ASIN_B0G1YPW241": {
-    "price": 12,
-    "ts": 1797697955
-  },
-  "PROD_B0G1YPW241": {
-    "price": 12,
-    "ts": 1797697955
-  },
-  "IMG_41nLJBqOxiL": {
-    "price": 12,
-    "ts": 1797697955
-  },
-  "TITLE_danone greek yoghurt cup": {
-    "price": 12,
-    "ts": 1797697955
-  },
-  "ASIN_B0FWKHY1RD": {
-    "price": 22,
-    "ts": 1797697957
-  },
-  "PROD_B0FWKHY1RD": {
-    "price": 22,
-    "ts": 1797697957
-  },
-  "IMG_41Koa+WQ+GL": {
-    "price": 22,
-    "ts": 1797697957
-  },
-  "TITLE_yopolis greek yoghurt": {
-    "price": 22,
-    "ts": 1797697957
   },
   "ASIN_B0BHZMVKBV": {
     "price": 18.71,
