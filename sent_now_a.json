@@ -8,8 +8,8 @@
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "51876666647",
-    "stats_written_at": 1798248754,
+    "run_id": "51878818603",
+    "stats_written_at": 1798249985,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -28,22 +28,6 @@
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
     "ts": 1797921512
-  },
-  "ASIN_B0GFNTZCKZ": {
-    "price": 14.99,
-    "ts": 1797644034
-  },
-  "PROD_B0GFNTZCKZ": {
-    "price": 14.99,
-    "ts": 1797644034
-  },
-  "IMG_41ou-xwKvWL": {
-    "price": 14.99,
-    "ts": 1797644034
-  },
-  "TITLE_cadbury dairy milk bubbly st": {
-    "price": 14.99,
-    "ts": 1797644034
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,

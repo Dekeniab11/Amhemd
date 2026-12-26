@@ -8,8 +8,8 @@
     "sent": 0,
     "max_disc": 50,
     "session_healthy": true,
-    "run_id": "51876666647",
-    "stats_written_at": 1798248810,
+    "run_id": "51878818603",
+    "stats_written_at": 1798250041,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -60,38 +60,6 @@
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
     "ts": 1798178997
-  },
-  "ASIN_B0GFNTZCKZ": {
-    "price": 14.99,
-    "ts": 1797644468
-  },
-  "PROD_B0GFNTZCKZ": {
-    "price": 14.99,
-    "ts": 1797644468
-  },
-  "IMG_41ou-xwKvWL": {
-    "price": 14.99,
-    "ts": 1797644468
-  },
-  "TITLE_cadbury dairy milk bubbly st": {
-    "price": 14.99,
-    "ts": 1797644468
-  },
-  "ASIN_B0GSZNMQKG": {
-    "price": 9.99,
-    "ts": 1797644470
-  },
-  "PROD_B0GSZNMQKG": {
-    "price": 9.99,
-    "ts": 1797644470
-  },
-  "IMG_41tSelSxbCL": {
-    "price": 9.99,
-    "ts": 1797644470
-  },
-  "TITLE_moro peanuts nougat bar coat": {
-    "price": 9.99,
-    "ts": 1797644470
   },
   "ASIN_B08WJPYF9B": {
     "price": 42,
