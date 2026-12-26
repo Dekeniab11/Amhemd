@@ -8,8 +8,8 @@
     "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "51914687793",
-    "stats_written_at": 1798270435,
+    "run_id": "51916769292",
+    "stats_written_at": 1798271635,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -68,22 +68,6 @@
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
     "ts": 1798205291
-  },
-  "ASIN_B0947518XC": {
-    "price": 153.3,
-    "ts": 1797665951
-  },
-  "PROD_B0947518XC": {
-    "price": 153.3,
-    "ts": 1797665951
-  },
-  "IMG_41EKqjNoH1L": {
-    "price": 153.3,
-    "ts": 1797665951
-  },
-  "TITLE_extra hygiene wet wipes fres": {
-    "price": 153.3,
-    "ts": 1797665951
   },
   "ASIN_B09MKDQKCN": {
     "price": 329.78,
