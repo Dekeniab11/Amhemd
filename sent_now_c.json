@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2346,
+    "items": 2352,
     "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "51895880103",
-    "stats_written_at": 1798259633,
+    "run_id": "51897986175",
+    "stats_written_at": 1798260814,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -68,22 +68,6 @@
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
     "ts": 1798205291
-  },
-  "ASIN_B0D429542W": {
-    "price": 26,
-    "ts": 1797655264
-  },
-  "PROD_B0D429542W": {
-    "price": 26,
-    "ts": 1797655264
-  },
-  "IMG_31PwYjbvKwL": {
-    "price": 26,
-    "ts": 1797655264
-  },
-  "TITLE_pepsi fizz soft drink": {
-    "price": 26,
-    "ts": 1797655264
   },
   "ASIN_B0947518XC": {
     "price": 153.3,
