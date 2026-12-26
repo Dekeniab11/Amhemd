@@ -30,19 +30,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798299432
+    "ts": 1798301256
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798299432
+    "ts": 1798301256
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798299432
+    "ts": 1798301256
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798299432
+    "ts": 1798301256
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
@@ -855,5 +855,37 @@
   "TITLE_cadbury dairy milk chocolate": {
     "price": 39.99,
     "ts": 1798299614
+  },
+  "ASIN_B0G3V12TL3": {
+    "price": 24.85,
+    "ts": 1798301254
+  },
+  "PROD_B0G3V12TL3": {
+    "price": 24.85,
+    "ts": 1798301254
+  },
+  "IMG_31XjLNbzbnL": {
+    "price": 24.85,
+    "ts": 1798301254
+  },
+  "TITLE_fresh pick ready pumpkin": {
+    "price": 24.85,
+    "ts": 1798301254
+  },
+  "ASIN_B0HMNTPP12": {
+    "price": 13.3,
+    "ts": 1798301255
+  },
+  "PROD_B0HMNTPP12": {
+    "price": 13.3,
+    "ts": 1798301255
+  },
+  "IMG_31DwzpuTcqL": {
+    "price": 13.3,
+    "ts": 1798301255
+  },
+  "TITLE_valley greens italian lemon ": {
+    "price": 13.3,
+    "ts": 1798301255
   }
 }
