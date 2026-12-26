@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2267,
+    "items": 2265,
     "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52000817120",
-    "stats_written_at": 1798316009,
+    "run_id": "52003239860",
+    "stats_written_at": 1798317191,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -60,10 +60,6 @@
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
     "ts": 1798178997
-  },
-  "TITLE_ليمون اجروفيت 250 جرام، مصر": {
-    "price": 13.5,
-    "ts": 1797710816
   },
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
