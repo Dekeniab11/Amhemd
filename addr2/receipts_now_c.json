@@ -1,37 +1,53 @@
 {
- "ts": 1798256605,
+ "ts": 1798258431,
  "receipts": [
   {
-   "ts": 1798256242,
+   "ts": 1798257752,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Entemah French Press Coffee Maker, Coffee Press with Heat Resistant Thickened Borosilicate Glass, 12oz(350ml) French press pot\n💰 165 جنيه بدل 264\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B09NW4H146",
+   "photo": true,
+   "message_id": 5631
+  },
+  {
+   "ts": 1798257752,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Entemah French Press Coffee Maker, Coffee Press with Heat Resistant Thickened Borosilicate Glass, 12oz(350ml) French press pot\n💰 165 جنيه بدل 264\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B09NW4H146",
+   "photo": true,
+   "message_id": 30659
+  },
+  {
+   "ts": 1798258068,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 5625
+   "message_id": 5632
   },
   {
-   "ts": 1798256242,
+   "ts": 1798258068,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 30650
+   "message_id": 30660
   },
   {
-   "ts": 1798256243,
+   "ts": 1798258069,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5626
+   "message_id": 5633
   },
   {
-   "ts": 1798256244,
+   "ts": 1798258069,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 30651
+   "message_id": 30661
   }
  ]
 }
