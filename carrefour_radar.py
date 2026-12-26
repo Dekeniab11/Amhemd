@@ -554,6 +554,7 @@ def scan_main():
     deals = {}
     stats = {"nav_failures": 0, "blocked": False, "blocked_any": False,
              "blocked_areas": [], "recovered_areas": [], "empty_areas": [],
+             "blank_areas": [],
              "blocked_retries": 0,
              "empty_pages": {},
              "areas": {}}
@@ -613,6 +614,25 @@ def scan_main():
                 stats["blocked"] = True
                 print("anti-bot page detected at", url)
                 return pnum, True
+            if not items and not stats.get("reloaded"):
+                # A page that comes back with nothing gets one reload in the
+                # same context before the area is written off. It replaces the
+                # old nine-minute wait in a fresh context, which never brought
+                # an area back in forty rounds and cost the round ten minutes.
+                stats["reloaded"] = True
+                print("empty page, reloading once:", url)
+                try:
+                    page.reload(wait_until="domcontentloaded", timeout=45000)
+                    try:
+                        page.wait_for_selector('a[href*="/p/"]', timeout=10000)
+                    except Exception:
+                        pass
+                    page.wait_for_timeout(1500)
+                    items = page.evaluate(CARD_JS)
+                    if items:
+                        print("reload recovered products at", url)
+                except Exception as e:
+                    print("reload failed:", type(e).__name__)
             if not items:
                 return pnum, True
             if seen_first and items[0]["id"] == seen_first:
@@ -695,59 +715,45 @@ def scan_main():
             "--disable-blink-features=AutomationControlled", "--no-sandbox"])
 
         # 1) Priority, meat and promo pages for every area in this group's slice.
-        # Carrefour sometimes answers the very first request with its anti-bot
-        # page, which used to end that area's round on the spot. The area now
-        # gets one more go in a fresh browser context after a short backoff, and
-        # only when that second attempt is refused too is it marked blocked.
+        # Carrefour answers in three shapes and each is recorded separately: the
+        # anti-bot wall (written off at once), a blank document with no title and
+        # no body (a page that never rendered), and a real page that simply
+        # carried no products. An empty page gets one reload in the same context
+        # before the area is written off; the old nine-minute wait in a fresh
+        # context never brought an area back in forty rounds.
         for area in GROUP_AREAS:
             if not ok():
                 break
             before = sum(per_area.values())
-            retried = False
-            for attempt in (1, 2):
-                stats["blocked"] = False
-                page = open_area(browser, area)
-                run_area(page, area)
-                if (not stats["blocked"]
-                        and sum(per_area.values()) == before
-                        and area["name"] not in stats["empty_pages"]):
-                    stats["empty_pages"][area["name"]] = empty_page_fingerprint(page)
-                    print(f"empty page [{area['name']}]:", stats["empty_pages"][area["name"]])
-                try:
-                    page.context.close()
-                except Exception:
-                    pass
-                got = sum(per_area.values()) - before
-                # An area is only done when it actually read something. A page
-                # that answers with the anti-bot wall, or with nothing at all,
-                # ends the area's round early, so both get the same second go in
-                # a fresh context before the area is written off.
-                if not stats["blocked"] and got:
-                    if attempt == 2 and area["name"] not in stats["recovered_areas"]:
-                        stats["recovered_areas"].append(area["name"])
-                    break
-                reason = "anti-bot page" if stats["blocked"] else "no products at all"
-                if attempt == 2:
-                    if stats["blocked"]:
-                        stats["blocked_any"] = True
-                        if area["name"] not in stats["blocked_areas"]:
-                            stats["blocked_areas"].append(area["name"])
-                    elif area["name"] not in stats["empty_areas"]:
-                        stats["empty_areas"].append(area["name"])
-                    break
-                stats["blocked_retries"] += 1
-                retried = True
-                left = (MAX_RUN_SECONDS + RETRY_EXTRA_SECONDS) - (time.time() - START_TS)
-                wait = int(min(BLOCKED_RETRY_DELAY_SECONDS,
-                               max(0, left - MIN_RETRY_SECONDS)))
-                print(f"area {area['name']}: {reason} on attempt {attempt}, "
-                      f"retrying once in {wait}s with a fresh browser context")
-                time.sleep(wait)
-                DEADLINE[0] = MAX_RUN_SECONDS + RETRY_EXTRA_SECONDS
-            if retried:
-                # The extension belongs to the retry attempt, not to the rest of
-                # the group's work.
-                DEADLINE[0] = MAX_RUN_SECONDS
+            stats["blocked"] = False
+            stats["reloaded"] = False
+            page = open_area(browser, area)
+            run_area(page, area)
+            got = sum(per_area.values()) - before
+            if stats["blocked"]:
+                # The anti-bot wall: written off straight away. The old nine
+                # minute wait never brought a zone back and cost the round the
+                # rest of its slot.
+                stats["blocked_any"] = True
+                if area["name"] not in stats["blocked_areas"]:
+                    stats["blocked_areas"].append(area["name"])
+                print(f"area {area['name']}: anti-bot page, written off")
+            elif not got:
+                # Nothing at all. A document with no title and no body is not
+                # an empty zone and not the anti-bot wall either: it is a page
+                # that never rendered, so it gets its own name in the record.
+                fp = empty_page_fingerprint(page)
+                stats["empty_pages"][area["name"]] = fp
+                blank = not (fp.get("title") or "").strip() and not (fp.get("body") or "").strip()
+                bucket = "blank_areas" if blank else "empty_areas"
+                if area["name"] not in stats[bucket]:
+                    stats[bucket].append(area["name"])
+                label = "blank document" if blank else "empty page"
+                print(f"{label} [{area['name']}]:", fp)
+            try:
+                page.context.close()
+            except Exception:
+                pass
 
         # 2) Deep catalog sweep: one area per round, rotating through the slice.
         if mine and ok():
@@ -796,6 +802,7 @@ def scan_main():
         "blocked_areas": stats["blocked_areas"],
         "recovered_areas": stats["recovered_areas"],
         "empty_areas": stats["empty_areas"],
+        "blank_areas": stats["blank_areas"],
         "empty_pages": stats["empty_pages"],
         "blocked_retries": stats["blocked_retries"],
         "nav_failures": stats["nav_failures"],
@@ -947,6 +954,7 @@ def report_main():
     blocked_zones = []
     recovered_zones = []
     empty_zones = []
+    blank_zones = []
     for g in groups:
         for z in (g.get("blocked_areas") or []):
             if z not in blocked_zones:
@@ -957,6 +965,9 @@ def report_main():
         for z in (g.get("empty_areas") or []):
             if z not in empty_zones and z not in blocked_zones:
                 empty_zones.append(z)
+        for z in (g.get("blank_areas") or []):
+            if z not in blank_zones and z not in blocked_zones:
+                blank_zones.append(z)
     deals_by_label = {}
     for d in deals.values():
         k = d.get("label") or "?"
@@ -1007,6 +1018,7 @@ def report_main():
             "blocked_areas": g.get("blocked_areas") or [],
             "recovered_areas": g.get("recovered_areas") or [],
             "empty_areas": g.get("empty_areas") or [],
+            "blank_areas": g.get("blank_areas") or [],
             "empty_pages": g.get("empty_pages") or {},
             "blocked_retries": g.get("blocked_retries") or 0,
             "nav_failures": g.get("nav_failures"),
@@ -1045,10 +1057,13 @@ def report_main():
                     fh.write(f"- scanned: {scanned}\n")
                     fh.write(f"- bad groups: {', '.join(bad)}\n")
                     if blocked_zones:
-                        fh.write("- blocked zones (anti-bot, retried once in a fresh context): "
+                        fh.write("- blocked zones (anti-bot page, written off): "
                                  + ", ".join(blocked_zones) + "\n")
+                    if blank_zones:
+                        fh.write("- zones whose page came back blank (no title, no body): "
+                                 + ", ".join(blank_zones) + "\n")
                     if empty_zones:
-                        fh.write("- zones that returned no products in either attempt: "
+                        fh.write("- zones that loaded a real page but no products: "
                                  + ", ".join(empty_zones) + "\n")
                     for g in groups:
                         fh.write(f"- group {g.get('group')}: blocked={bool(g.get('blocked'))} "
@@ -1058,13 +1073,15 @@ def report_main():
                 print("step summary write failed", e)
     status = "سليمة ✅" if not bad else f"مجموعات فيها مشاكل ⚠️: {', '.join(bad)}"
     if blocked_zones:
-        status += ("\n🚫 مناطق ردّت صفحة الحماية مرتين: "
+        status += ("\n🚫 مناطق ردّت صفحة الحماية: "
                    + "، ".join(blocked_zones))
     if recovered_zones:
-        status += ("\n🔁 مناطق ردّت صفحة الحماية مرة واشتغلت في المحاولة التانية: "
+        status += ("\n🔁 مناطق اشتغلت بعد إعادة تحميل الصفحة: "
                    + "، ".join(recovered_zones))
+    if blank_zones:
+        status += ("\n⬜ مناطق رجعت صفحة فاضية (مفيش عنوان ولا محتوى): " + "، ".join(blank_zones))
     if empty_zones:
-        status += ("\n🚫 مناطق مرجعتش ولا منتج في المحاولتين: " + "، ".join(empty_zones))
+        status += ("\n🚫 مناطق فتحت صفحة عادية بس من غير منتجات: " + "، ".join(empty_zones))
     if empty_groups:
         status += ("\n⚠️ مجموعات مفحصتش ولا منتج: " + "، ".join(empty_groups)
                    + " (منطقتها مش ظاهرة في القايمة تحت)")
