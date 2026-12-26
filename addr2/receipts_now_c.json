@@ -1,37 +1,21 @@
 {
- "ts": 1798263833,
+ "ts": 1798265590,
  "receipts": [
   {
-   "ts": 1798263132,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Valley Greens - Iceberg Lettuce 1pc\n💰 25 جنيه بدل 44.9\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNMDJ9S",
-   "photo": true,
-   "message_id": 5647
-  },
-  {
-   "ts": 1798263132,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Valley Greens - Iceberg Lettuce 1pc\n💰 25 جنيه بدل 44.9\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNMDJ9S",
-   "photo": true,
-   "message_id": 30685
-  },
-  {
-   "ts": 1798263463,
+   "ts": 1798265234,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5648
+   "message_id": 5652
   },
   {
-   "ts": 1798263464,
+   "ts": 1798265235,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 30687
+   "message_id": 30694
   }
  ]
 }
