@@ -5,31 +5,30 @@
   "ts": 1798262151.9583468
  },
  "__last_stats__": {
-  "ts": 1798277178,
-  "run_id": "51925159679",
-  "scanned": 7894,
+  "ts": 1798280173,
+  "run_id": "51931608620",
+  "scanned": 8732,
   "deals_30plus": 242,
   "alerts_sent": 0,
   "prio_alerts": 0,
   "top_discount": 55,
   "groups": 8,
-  "bad_groups": [
-   "8"
-  ],
+  "bad_groups": [],
   "per_area": {
-   "الإسكندرية": 2680,
-   "سموحة": 2536,
-   "برج العرب": 2048,
-   "القاهرة": 2930,
-   "القاهرة الجديدة": 2646,
-   "المعادي": 3084,
-   "الجيزة": 3241
+   "الإسكندرية": 2682,
+   "سموحة": 2549,
+   "برج العرب": 2047,
+   "القاهرة": 2934,
+   "القاهرة الجديدة": 2650,
+   "المعادي": 3112,
+   "الجيزة": 3245,
+   "الساحل الشمالي": 2684
   },
   "per_group": {
    "1": {
     "pages": 148,
-    "seconds": 820,
-    "scanned": 2680,
+    "seconds": 816,
+    "scanned": 2682,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -40,9 +39,9 @@
     "nav_failures": 0
    },
    "2": {
-    "pages": 141,
-    "seconds": 809,
-    "scanned": 2536,
+    "pages": 139,
+    "seconds": 818,
+    "scanned": 2549,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -53,9 +52,9 @@
     "nav_failures": 0
    },
    "3": {
-    "pages": 94,
-    "seconds": 687,
-    "scanned": 2048,
+    "pages": 96,
+    "seconds": 694,
+    "scanned": 2047,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -67,8 +66,8 @@
    },
    "4": {
     "pages": 140,
-    "seconds": 796,
-    "scanned": 2930,
+    "seconds": 838,
+    "scanned": 2934,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -79,9 +78,9 @@
     "nav_failures": 0
    },
    "5": {
-    "pages": 116,
-    "seconds": 692,
-    "scanned": 2646,
+    "pages": 115,
+    "seconds": 698,
+    "scanned": 2650,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -92,9 +91,9 @@
     "nav_failures": 0
    },
    "6": {
-    "pages": 134,
-    "seconds": 784,
-    "scanned": 3084,
+    "pages": 135,
+    "seconds": 825,
+    "scanned": 3112,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -105,9 +104,9 @@
     "nav_failures": 0
    },
    "7": {
-    "pages": 153,
-    "seconds": 804,
-    "scanned": 3241,
+    "pages": 158,
+    "seconds": 841,
+    "scanned": 3245,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -118,71 +117,65 @@
     "nav_failures": 0
    },
    "8": {
-    "pages": 0,
-    "seconds": 1444,
-    "scanned": 0,
+    "pages": 133,
+    "seconds": 806,
+    "scanned": 2684,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
     "recovered_areas": [],
-    "empty_areas": [
-     "الساحل الشمالي"
-    ],
-    "empty_pages": {
-     "الساحل الشمالي": {
-      "url": "https://www.carrefouregypt.com/mafegy/ar/search?keyword=%D9%85%D9%86%D8%B8%D9%81%D8%A7%D8%AA",
-      "title": "",
-      "body": ""
-     }
-    },
-    "blocked_retries": 1,
+    "empty_areas": [],
+    "empty_pages": {},
+    "blocked_retries": 0,
     "nav_failures": 0
    }
   },
   "per_label": {
-   "جبنة": 1568,
-   "الألبان": 160,
-   "لبن": 467,
-   "نسكافيه": 1568,
-   "شوكولاتة": 1610,
-   "السوبر ماركت (أطعمة)": 277,
-   "الأطعمة المجمدة": 462,
-   "لحوم ودواجن": 581,
-   "سمك ومأكولات بحرية": 381,
-   "مقبلات لحوم": 1095,
-   "لحوم ودواجن مجمدة": 244,
+   "جبنة": 1792,
+   "الألبان": 219,
+   "لبن": 521,
+   "نسكافيه": 1792,
+   "شوكولاتة": 1833,
+   "السوبر ماركت (أطعمة)": 328,
+   "الأطعمة المجمدة": 511,
+   "لحوم ودواجن": 621,
+   "سمك ومأكولات بحرية": 424,
+   "مقبلات لحوم": 1166,
+   "لحوم ودواجن مجمدة": 272,
    "سمك مجمد": 13,
-   "خصومات كبيرة": 672,
-   "أفضل سعر": 274,
-   "الأكثر طلبًا": 705,
-   "ركن العروض": 194,
-   "المشروبات": 368,
-   "سناكس": 451,
-   "مستلزمات الغسيل": 579,
-   "المناديل": 252,
-   "مستلزمات الأطفال": 257,
-   "زيت وسمنة": 266,
-   "أرز ومكرونة": 359,
-   "سكر": 341,
+   "خصومات كبيرة": 762,
+   "أفضل سعر": 317,
+   "الأكثر طلبًا": 800,
+   "ركن العروض": 219,
+   "المشروبات": 417,
+   "سناكس": 512,
+   "مستلزمات الغسيل": 652,
+   "المناديل": 286,
+   "مستلزمات الأطفال": 295,
+   "زيت وسمنة": 305,
+   "أرز ومكرونة": 411,
+   "سكر": 388,
    "قهوة وشاي": 20,
-   "مياه وعصير": 306,
-   "تونة ومعلبات": 328,
-   "بسكويت وحلويات": 356,
-   "منظفات": 387,
+   "مياه وعصير": 341,
+   "تونة ومعلبات": 367,
+   "بسكويت وحلويات": 408,
+   "منظفات": 438,
    "السوبر ماركت (كامل)": 378,
-   "المشروبات (كامل)": 394,
-   "أطعمة طازجة": 123,
-   "المخبوزات": 200,
+   "المشروبات (كامل)": 393,
+   "أطعمة طازجة": 124,
+   "المخبوزات": 210,
    "أطعمة مجمدة (كامل)": 144,
    "أغذية عضوية وحيوية": 56,
    "الجمال والعناية الشخصية": 559,
-   "مستلزمات الأطفال (كامل)": 219,
-   "أدوات التنظيف المنزلية": 476,
-   "منتجات ورقية": 48,
+   "مستلزمات الأطفال (كامل)": 222,
+   "أدوات التنظيف المنزلية": 477,
+   "منتجات ورقية": 49,
    "منتجات المنزل والحدائق": 588,
-   "أدوات مدرسية ومكتبية": 323,
+   "أدوات مدرسية ومكتبية": 320,
    "الإلكترونيات والأجهزة المنزلية": 527,
-   "موبيلات والكترونيات": 589
+   "موبيلات والكترونيات": 589,
+   "ملابس وحقائب": 249,
+   "ألعاب أطفال": 588
   },
   "deals_by_label": {
    "جبنة": 4,
@@ -221,18 +214,19 @@
    "القاهرة": "mafegy-preferred-delivery-area=Cairo Governorate, Egypt ; posInfo=express=733_Zone02,food=215_Zone03,nonfood=299_Zone15",
    "القاهرة الجديدة": "mafegy-preferred-delivery-area=Cairo Governorate, Egypt ; posInfo=express=222_Zone01,food=208_Zone01,nonfood=299_Zone11",
    "المعادي": "mafegy-preferred-delivery-area=Cairo Governorate, Egypt ; posInfo=food=201_Zone02,express=700_Zone02,QCOMM=700_Zone01,nonfood=299_Zone10",
-   "الجيزة": "mafegy-preferred-delivery-area=Giza Governorate, Egypt ; posInfo=express=218_Zone01,food=211_Zone01,nonfood=299_Zone18"
+   "الجيزة": "mafegy-preferred-delivery-area=Giza Governorate, Egypt ; posInfo=express=218_Zone01,food=211_Zone01,nonfood=299_Zone18",
+   "الساحل الشمالي": "mafegy-preferred-delivery-area=Matrouh Governorate, Egypt ; posInfo=food=206_Zone03,nonfood=299_Zone06"
   }
  },
  "__last_send__": {
-  "ts": 1798277179,
+  "ts": 1798280173,
   "alerts_sent": 0,
   "summary_ok": true,
   "receipts": [
    {
     "chat": "027",
-    "message_id": 5109,
-    "ts": 1798277179
+    "message_id": 5110,
+    "ts": 1798280173
    }
   ]
  },
@@ -252,9 +246,9 @@
   "ts": 1798262151.958472
  },
  "__cursor_g7_الجيزة__": {
-  "idx": 0,
+  "idx": 1,
   "page": 20,
-  "ts": 1798272941.0953865
+  "ts": 1798280173.1523197
  },
  "__cursor_g8_الساحل الشمالي__": {
   "idx": 0,
