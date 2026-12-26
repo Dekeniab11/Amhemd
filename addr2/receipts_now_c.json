@@ -1,53 +1,21 @@
 {
- "ts": 1798301614,
+ "ts": 1798303373,
  "receipts": [
   {
-   "ts": 1798301254,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Pick Ready Pumpkin\n💰 24.85 جنيه بدل 38.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3V12TL3",
-   "photo": true,
-   "message_id": 5742
-  },
-  {
-   "ts": 1798301254,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Pick Ready Pumpkin\n💰 24.85 جنيه بدل 38.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3V12TL3",
-   "photo": true,
-   "message_id": 30854
-  },
-  {
-   "ts": 1798301255,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Valley Greens - Italian Lemon 250g\n💰 13.3 جنيه بدل 22.8\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTPP12",
-   "photo": true,
-   "message_id": 5743
-  },
-  {
-   "ts": 1798301255,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Valley Greens - Italian Lemon 250g\n💰 13.3 جنيه بدل 22.8\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNTPP12",
-   "photo": true,
-   "message_id": 30855
-  },
-  {
-   "ts": 1798301256,
+   "ts": 1798303031,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5744
+   "message_id": 5749
   },
   {
-   "ts": 1798301256,
+   "ts": 1798303032,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 30856
+   "message_id": 30865
   }
  ]
 }
