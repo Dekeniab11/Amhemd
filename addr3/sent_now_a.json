@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2221,
+    "items": 2225,
     "sent": 1,
     "max_disc": 62,
     "session_healthy": true,
-    "run_id": "51983668285",
-    "stats_written_at": 1798307329,
+    "run_id": "51987279671",
+    "stats_written_at": 1798309142,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -434,19 +434,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798307258
+    "ts": 1798309070
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798307258
+    "ts": 1798309070
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798307258
+    "ts": 1798309070
   },
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
-    "ts": 1798307258
+    "ts": 1798309070
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
