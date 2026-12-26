@@ -7,8 +7,8 @@
     "sent": 1,
     "max_disc": 62,
     "session_healthy": true,
-    "run_id": "51976439958",
-    "stats_written_at": 1798303719,
+    "run_id": "51980051411",
+    "stats_written_at": 1798305543,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -39,22 +39,6 @@
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
     "ts": 1798162900
-  },
-  "ASIN_B0FXMWCX55": {
-    "price": 19,
-    "ts": 1797698697
-  },
-  "PROD_B0FXMWCX55": {
-    "price": 19,
-    "ts": 1797698697
-  },
-  "IMG_31apM+LD6lL": {
-    "price": 19,
-    "ts": 1797698697
-  },
-  "TITLE_dina farms fresh juice": {
-    "price": 19,
-    "ts": 1797698697
   },
   "ASIN_B08WJMVXXG": {
     "price": 134,
@@ -450,19 +434,19 @@
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
-    "ts": 1798303648
+    "ts": 1798305471
   },
   "PROD_B08WJKTV74": {
     "price": 64,
-    "ts": 1798303648
+    "ts": 1798305471
   },
   "IMG_41MtvC2qxRL": {
     "price": 64,
-    "ts": 1798303648
+    "ts": 1798305471
   },
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
-    "ts": 1798303648
+    "ts": 1798305471
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
