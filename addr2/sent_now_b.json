@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2057,
+    "items": 2055,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52004424162",
-    "stats_written_at": 1798317680,
+    "run_id": "52007896328",
+    "stats_written_at": 1798319501,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -27,22 +27,6 @@
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
     "ts": 1798213128
-  },
-  "ASIN_B0BHZMVKBV": {
-    "price": 18.71,
-    "ts": 1797712512
-  },
-  "PROD_B0BHZMVKBV": {
-    "price": 18.71,
-    "ts": 1797712512
-  },
-  "IMG_31kl4CLAOKL": {
-    "price": 18.71,
-    "ts": 1797712512
-  },
-  "TITLE_corona chocolate extra milk ": {
-    "price": 18.71,
-    "ts": 1797712512
   },
   "ASIN_B0F4MYXBBW": {
     "price": 99.99,
