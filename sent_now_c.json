@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2306,
+    "items": 2309,
     "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "51957927821",
-    "stats_written_at": 1798294366,
+    "run_id": "51960263696",
+    "stats_written_at": 1798295607,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -68,22 +68,6 @@
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
     "ts": 1798205291
-  },
-  "ASIN_B09MKDQKCN": {
-    "price": 329.78,
-    "ts": 1797689477
-  },
-  "PROD_B09MKDQKCN": {
-    "price": 329.78,
-    "ts": 1797689477
-  },
-  "IMG_41pZsQMeA1L": {
-    "price": 329.78,
-    "ts": 1797689477
-  },
-  "TITLE_hero baby nutrasense 2 milk ": {
-    "price": 329.78,
-    "ts": 1797689477
   },
   "ASIN_B0FTMHYKZ7": {
     "price": 39.99,
