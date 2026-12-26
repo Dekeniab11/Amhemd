@@ -86,7 +86,7 @@ jobs:
         run: |
           # Groups are spread a minute apart so eight sessions never hit
           # Carrefour's search page inside the same minute.
-          sleep $(( (GROUP - 1) * 60 ))
+          sleep $(( (GROUP - 1) * 7 ))
           xvfb-run -a python carrefour_radar.py scan
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
