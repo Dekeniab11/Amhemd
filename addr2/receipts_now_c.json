@@ -1,37 +1,37 @@
 {
- "ts": 1798262046,
+ "ts": 1798263833,
  "receipts": [
   {
-   "ts": 1798261676,
+   "ts": 1798263132,
    "status": 200,
    "chat": "496",
-   "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
+   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Valley Greens - Iceberg Lettuce 1pc\n💰 25 جنيه بدل 44.9\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNMDJ9S",
    "photo": true,
-   "message_id": 5642
+   "message_id": 5647
   },
   {
-   "ts": 1798261676,
+   "ts": 1798263132,
    "status": 200,
    "chat": "027",
-   "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
+   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Valley Greens - Iceberg Lettuce 1pc\n💰 25 جنيه بدل 44.9\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNMDJ9S",
    "photo": true,
-   "message_id": 30677
+   "message_id": 30685
   },
   {
-   "ts": 1798261677,
+   "ts": 1798263463,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5643
+   "message_id": 5648
   },
   {
-   "ts": 1798261678,
+   "ts": 1798263464,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 30678
+   "message_id": 30687
   }
  ]
 }
