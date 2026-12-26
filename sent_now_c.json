@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2310,
-    "sent": 0,
+    "items": 2331,
+    "sent": 2,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "51940285472",
-    "stats_written_at": 1798284767,
+    "run_id": "51942438873",
+    "stats_written_at": 1798286024,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -891,18 +891,18 @@
   },
   "ASIN_B0D1YJZ2N3": {
     "price": 18,
-    "ts": 1798285636
+    "ts": 1798285932
   },
   "PROD_B0D1YJZ2N3": {
     "price": 18,
-    "ts": 1798285636
+    "ts": 1798285932
   },
   "IMG_41Kb+PsUTNL": {
     "price": 18,
-    "ts": 1798285636
+    "ts": 1798285932
   },
   "TITLE_قهوة من نسكافيه سائلة بعلبة ": {
     "price": 18,
-    "ts": 1798285636
+    "ts": 1798285932
   }
 }
