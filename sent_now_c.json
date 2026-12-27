@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2307,
+    "items": 2308,
     "sent": 3,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52064027316",
-    "stats_written_at": 1798350819,
+    "run_id": "52065989880",
+    "stats_written_at": 1798352029,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -727,19 +727,19 @@
   },
   "ASIN_B0D1YJZ2N3": {
     "price": 18,
-    "ts": 1798351631
+    "ts": 1798351936
   },
   "PROD_B0D1YJZ2N3": {
     "price": 18,
-    "ts": 1798351631
+    "ts": 1798351936
   },
   "IMG_41Kb+PsUTNL": {
     "price": 18,
-    "ts": 1798351631
+    "ts": 1798351936
   },
   "TITLE_قهوة من نسكافيه سائلة بعلبة ": {
     "price": 18,
-    "ts": 1798351631
+    "ts": 1798351936
   },
   "ASIN_B0FTMHYKZ7": {
     "price": 39.99,
@@ -775,18 +775,18 @@
   },
   "ASIN_B0FCS526BM": {
     "price": 16.4,
-    "ts": 1798350777
+    "ts": 1798351987
   },
   "PROD_B0FCS526BM": {
     "price": 16.4,
-    "ts": 1798350777
+    "ts": 1798351987
   },
   "IMG_518qb4ufJgL": {
     "price": 16.4,
-    "ts": 1798350777
+    "ts": 1798351987
   },
   "TITLE_خلطة فيجيتار بروست حار من كن": {
     "price": 16.4,
-    "ts": 1798350777
+    "ts": 1798351987
   }
 }
