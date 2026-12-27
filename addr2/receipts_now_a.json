@@ -1,21 +1,4 @@
 {
- "ts": 1798404144,
- "receipts": [
-  {
-   "ts": 1798403725,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 55% في أمازون ناو\n📦 Fresh Farm Beef Pastrami\n💰 92.5 جنيه بدل 203.5\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FY2VVLXD",
-   "photo": true,
-   "message_id": 6044
-  },
-  {
-   "ts": 1798403725,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 55% في أمازون ناو\n📦 Fresh Farm Beef Pastrami\n💰 92.5 جنيه بدل 203.5\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FY2VVLXD",
-   "photo": true,
-   "message_id": 31356
-  }
- ]
+ "ts": 1798405911,
+ "receipts": []
 }
