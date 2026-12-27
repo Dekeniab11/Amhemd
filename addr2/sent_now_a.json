@@ -7,8 +7,8 @@
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52081661334",
-    "stats_written_at": 1798360931,
+    "run_id": "52084903447",
+    "stats_written_at": 1798362756,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -43,22 +43,6 @@
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
     "ts": 1798196758
-  },
-  "ASIN_B085XN787M": {
-    "price": 35,
-    "ts": 1797755924
-  },
-  "PROD_B085XN787M": {
-    "price": 35,
-    "ts": 1797755924
-  },
-  "IMG_41sWCSwhF3L": {
-    "price": 35,
-    "ts": 1797755924
-  },
-  "TITLE_cadbury 3 in 1 hot chocolate": {
-    "price": 35,
-    "ts": 1797755924
   },
   "ASIN_B09SLF5ZH8": {
     "price": 705.33,
