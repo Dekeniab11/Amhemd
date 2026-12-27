@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2466,
+    "items": 2470,
     "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52065996816",
-    "stats_written_at": 1798352027,
+    "run_id": "52069100304",
+    "stats_written_at": 1798353838,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -790,18 +790,18 @@
   },
   "ASIN_B0FCS526BM": {
     "price": 16.4,
-    "ts": 1798351986
+    "ts": 1798353798
   },
   "PROD_B0FCS526BM": {
     "price": 16.4,
-    "ts": 1798351986
+    "ts": 1798353798
   },
   "IMG_518qb4ufJgL": {
     "price": 16.4,
-    "ts": 1798351986
+    "ts": 1798353798
   },
   "TITLE_knorr vegetar broast mix": {
     "price": 16.4,
-    "ts": 1798351986
+    "ts": 1798353798
   }
 }
