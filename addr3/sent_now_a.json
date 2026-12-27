@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2222,
+    "items": 2217,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52135030938",
-    "stats_written_at": 1798388370,
+    "run_id": "52138779202",
+    "stats_written_at": 1798390101,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -55,22 +55,6 @@
   "TITLE_norica garlic powder": {
     "price": 28.2,
     "ts": 1797885736
-  },
-  "ASIN_B0FWC4T3VZ": {
-    "price": 12,
-    "ts": 1797782923
-  },
-  "PROD_B0FWC4T3VZ": {
-    "price": 12,
-    "ts": 1797782923
-  },
-  "IMG_41bMr+exyWL": {
-    "price": 12,
-    "ts": 1797782923
-  },
-  "TITLE_almarai yogurt drink": {
-    "price": 12,
-    "ts": 1797782923
   },
   "ASIN_B0G3V7YG53": {
     "price": 6,
