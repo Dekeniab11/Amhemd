@@ -1,69 +1,53 @@
 {
- "ts": 1798387968,
+ "ts": 1798389833,
  "receipts": [
   {
-   "ts": 1798387625,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Agrovate Fresh Avocados\n💰 104.82 جنيه بدل 189\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCSYLXR",
-   "photo": true,
-   "message_id": 5993
-  },
-  {
-   "ts": 1798387625,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Agrovate Fresh Avocados\n💰 104.82 جنيه بدل 189\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCSYLXR",
-   "photo": true,
-   "message_id": 31273
-  },
-  {
-   "ts": 1798387626,
+   "ts": 1798389474,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 5994
+   "message_id": 6005
   },
   {
-   "ts": 1798387626,
+   "ts": 1798389475,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 31274
+   "message_id": 31289
   },
   {
-   "ts": 1798387627,
+   "ts": 1798389476,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5995
+   "message_id": 6006
   },
   {
-   "ts": 1798387627,
+   "ts": 1798389477,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 31275
+   "message_id": 31290
   },
   {
-   "ts": 1798387628,
+   "ts": 1798389726,
    "status": 200,
    "chat": "496",
-   "caption": "🛒 خصم 43% في أمازون ناو\n📦 MAFA Adalia Lemon Net 1 Kg\n💰 25.2 جنيه بدل 44\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0H2WMBJBV",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Juhayna Greek Yoghurt\n💰 22.5 جنيه بدل 45\n🏷 القسم: بحث ناو: Juhayna\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCYYYJJ",
    "photo": true,
-   "message_id": 5996
+   "message_id": 6007
   },
   {
-   "ts": 1798387629,
+   "ts": 1798389727,
    "status": 200,
    "chat": "027",
-   "caption": "🛒 خصم 43% في أمازون ناو\n📦 MAFA Adalia Lemon Net 1 Kg\n💰 25.2 جنيه بدل 44\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0H2WMBJBV",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Juhayna Greek Yoghurt\n💰 22.5 جنيه بدل 45\n🏷 القسم: بحث ناو: Juhayna\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCYYYJJ",
    "photo": true,
-   "message_id": 31276
+   "message_id": 31291
   }
  ]
 }
