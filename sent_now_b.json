@@ -25,54 +25,6 @@
     "price": 64,
     "ts": 1798205375
   },
-  "ASIN_B00EOLEXD6": {
-    "price": 115.49,
-    "ts": 1797727324
-  },
-  "PROD_B00EOLEXD6": {
-    "price": 115.49,
-    "ts": 1797727324
-  },
-  "IMG_41oTzxSZTdL": {
-    "price": 115.49,
-    "ts": 1797727324
-  },
-  "TITLE_chupa chups milky lollipops": {
-    "price": 115.49,
-    "ts": 1797727324
-  },
-  "ASIN_B0G1HK3PPN": {
-    "price": 59.84,
-    "ts": 1797727325
-  },
-  "PROD_B0G1HK3PPN": {
-    "price": 59.84,
-    "ts": 1797727325
-  },
-  "IMG_41yB-hae49L": {
-    "price": 59.84,
-    "ts": 1797727325
-  },
-  "TITLE_cadbury dairy milk chocolate": {
-    "price": 59.84,
-    "ts": 1797727325
-  },
-  "ASIN_B0BKL3LND8": {
-    "price": 19.99,
-    "ts": 1797727326
-  },
-  "PROD_B0BKL3LND8": {
-    "price": 19.99,
-    "ts": 1797727326
-  },
-  "IMG_41mSma8Xp0L": {
-    "price": 19.99,
-    "ts": 1797727326
-  },
-  "TITLE_cadbury dairy milk oreo choc": {
-    "price": 19.99,
-    "ts": 1797727326
-  },
   "ASIN_B0F4MYXBBW": {
     "price": 99.99,
     "ts": 1797810968
@@ -528,5 +480,21 @@
   "TITLE_المراعي زبادي يوناني سادة 5 ": {
     "price": 21,
     "ts": 1798220855
+  },
+  "ASIN_B0BKL3LND8": {
+    "price": 19.99,
+    "ts": 1798333565
+  },
+  "PROD_B0BKL3LND8": {
+    "price": 19.99,
+    "ts": 1798333565
+  },
+  "IMG_41mSma8Xp0L": {
+    "price": 19.99,
+    "ts": 1798333565
+  },
+  "TITLE_كادبوري لوح شوكولاتة اوريو م": {
+    "price": 19.99,
+    "ts": 1798333565
   }
 }
