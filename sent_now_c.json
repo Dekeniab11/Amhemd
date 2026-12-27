@@ -8,8 +8,8 @@
     "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52080565748",
-    "stats_written_at": 1798360390,
+    "run_id": "52082754434",
+    "stats_written_at": 1798361578,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -80,22 +80,6 @@
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
     "ts": 1798180634
-  },
-  "ASIN_B085XN787M": {
-    "price": 35,
-    "ts": 1797756063
-  },
-  "PROD_B085XN787M": {
-    "price": 35,
-    "ts": 1797756063
-  },
-  "IMG_41sWCSwhF3L": {
-    "price": 35,
-    "ts": 1797756063
-  },
-  "TITLE_cadbury 3 in 1 hot chocolate": {
-    "price": 35,
-    "ts": 1797756063
   },
   "ASIN_B0HMNT5Y6S": {
     "price": 25,
