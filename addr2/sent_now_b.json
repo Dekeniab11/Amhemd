@@ -415,5 +415,21 @@
   "TITLE_cadbury dairy milk chocolate": {
     "price": 39.99,
     "ts": 1798398335
+  },
+  "ASIN_B0FY2VVLXD": {
+    "price": 92.5,
+    "ts": 1798403570
+  },
+  "PROD_B0FY2VVLXD": {
+    "price": 92.5,
+    "ts": 1798403570
+  },
+  "IMG_419qCRyQT6L": {
+    "price": 92.5,
+    "ts": 1798403570
+  },
+  "TITLE_fresh farm beef pastrami": {
+    "price": 92.5,
+    "ts": 1798403570
   }
 }
