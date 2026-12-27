@@ -559,5 +559,21 @@
   "TITLE_مكرونة سربنتيني ايطاليانو 40": {
     "price": 10.8,
     "ts": 1798350371
+  },
+  "ASIN_B0HJ5SN1BZ": {
+    "price": 75,
+    "ts": 1798355624
+  },
+  "PROD_B0HJ5SN1BZ": {
+    "price": 75,
+    "ts": 1798355624
+  },
+  "IMG_31vnztGUXOL": {
+    "price": 75,
+    "ts": 1798355624
+  },
+  "TITLE_ehrmann high protein caffe l": {
+    "price": 75,
+    "ts": 1798355624
   }
 }
