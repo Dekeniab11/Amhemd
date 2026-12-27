@@ -1,21 +1,37 @@
 {
- "ts": 1798346601,
+ "ts": 1798348503,
  "receipts": [
   {
-   "ts": 1798346244,
+   "ts": 1798348139,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5855
+   "message_id": 5862
   },
   {
-   "ts": 1798346244,
+   "ts": 1798348140,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 31055
+   "message_id": 31065
+  },
+  {
+   "ts": 1798348459,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Knorr Vegetar Broast Mix\n💰 16.4 جنيه بدل 43\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FCS526BM",
+   "photo": true,
+   "message_id": 5867
+  },
+  {
+   "ts": 1798348459,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Knorr Vegetar Broast Mix\n💰 16.4 جنيه بدل 43\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FCS526BM",
+   "photo": true,
+   "message_id": 31071
   }
  ]
 }
