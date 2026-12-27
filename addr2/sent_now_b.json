@@ -415,5 +415,21 @@
   "TITLE_almarai plain 5 fat greek yo": {
     "price": 21,
     "ts": 1798220198
+  },
+  "ASIN_B00VHV3HK6": {
+    "price": 10.8,
+    "ts": 1798348219
+  },
+  "PROD_B00VHV3HK6": {
+    "price": 10.8,
+    "ts": 1798348219
+  },
+  "IMG_315aIgh9R+L": {
+    "price": 10.8,
+    "ts": 1798348219
+  },
+  "TITLE_italiano serpentini": {
+    "price": 10.8,
+    "ts": 1798348219
   }
 }
