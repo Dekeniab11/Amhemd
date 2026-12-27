@@ -557,6 +557,16 @@ def scan_main():
              "blank_areas": [],
              "blocked_retries": 0,
              "empty_pages": {},
+             # A page that comes back empty gets one reload of its own. The list
+             # is keyed by URL, not by group: one blank page must not use up the
+             # reload of every later page in the same group.
+             "reloaded_urls": [],
+             "reloads": 0,
+             # Pages asked for and targets walked, counted apart from the pages
+             # that actually returned products, so a round where every page came
+             # back blank cannot read the same as a round that did nothing.
+             "pages_tried": 0,
+             "targets": 0,
              "areas": {}}
     sent_here = set()
     send_stats = {"alerts": 0, "prio": 0, "fails": [], "sent": []}
@@ -591,11 +601,13 @@ def scan_main():
     def run_target(page, label, path, start_page, max_pages, area):
         seen_first = None
         pnum = start_page
+        stats["targets"] += 1
         while pnum < start_page + max_pages:
             if time_up():
                 return pnum, False
             sep = "&" if "?" in path else "?"
             url = f"{BASE}{path}" + (f"{sep}currentPage={pnum}" if pnum else "")
+            stats["pages_tried"] += 1
             try:
                 items = scan(page, url)
             except NavBlocked as e:
@@ -614,12 +626,15 @@ def scan_main():
                 stats["blocked"] = True
                 print("anti-bot page detected at", url)
                 return pnum, True
-            if not items and not stats.get("reloaded"):
+            if not items and url not in stats["reloaded_urls"]:
                 # A page that comes back with nothing gets one reload in the
                 # same context before the area is written off. It replaces the
                 # old nine-minute wait in a fresh context, which never brought
                 # an area back in forty rounds and cost the round ten minutes.
-                stats["reloaded"] = True
+                # The reload belongs to this URL alone: every empty page gets
+                # its own single reload.
+                stats["reloaded_urls"].append(url)
+                stats["reloads"] += 1
                 print("empty page, reloading once:", url)
                 try:
                     page.reload(wait_until="domcontentloaded", timeout=45000)
@@ -726,7 +741,6 @@ def scan_main():
                 break
             before = sum(per_area.values())
             stats["blocked"] = False
-            stats["reloaded"] = False
             page = open_area(browser, area)
             run_area(page, area)
             got = sum(per_area.values()) - before
@@ -806,6 +820,9 @@ def scan_main():
         "empty_pages": stats["empty_pages"],
         "blocked_retries": stats["blocked_retries"],
         "nav_failures": stats["nav_failures"],
+        "reloads": stats["reloads"],
+        "pages_tried": stats["pages_tried"],
+        "targets": stats["targets"],
         "seconds": int(time.time() - START_TS),
         "areas": stats["areas"],
         "area_plan": [a["name"] for a in GROUP_AREAS],
@@ -816,7 +833,9 @@ def scan_main():
           f"blocked_areas={stats['blocked_areas']} recovered={stats['recovered_areas']} "
           f"empty_areas={stats['empty_areas']} "
           f"retries={stats['blocked_retries']} "
-          f"nav_failures={stats['nav_failures']} seconds={res['seconds']} "
+          f"nav_failures={stats['nav_failures']} "
+          f"pages_tried={stats['pages_tried']} targets={stats['targets']} "
+          f"reloads={stats['reloads']} seconds={res['seconds']} "
           f"areas={list(per_area)} stop={list(cursors.values())[0]['stop'] if cursors else ''}")
 
 
@@ -1022,6 +1041,9 @@ def report_main():
             "empty_pages": g.get("empty_pages") or {},
             "blocked_retries": g.get("blocked_retries") or 0,
             "nav_failures": g.get("nav_failures"),
+            "pages_tried": g.get("pages_tried") or 0,
+            "targets": g.get("targets") or 0,
+            "reloads": g.get("reloads") or 0,
         } for g in groups},
         "per_label": per_label,
         "deals_by_label": deals_by_label,
