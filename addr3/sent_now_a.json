@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2217,
+    "items": 2211,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52138779202",
-    "stats_written_at": 1798390101,
+    "run_id": "52142464832",
+    "stats_written_at": 1798391924,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -55,38 +55,6 @@
   "TITLE_norica garlic powder": {
     "price": 28.2,
     "ts": 1797885736
-  },
-  "ASIN_B0G3V7YG53": {
-    "price": 6,
-    "ts": 1797784934
-  },
-  "PROD_B0G3V7YG53": {
-    "price": 6,
-    "ts": 1797784934
-  },
-  "IMG_31L4Bn8geML": {
-    "price": 6,
-    "ts": 1797784934
-  },
-  "TITLE_fresh pick thyme": {
-    "price": 6,
-    "ts": 1797784934
-  },
-  "ASIN_B0CFRHXDD3": {
-    "price": 94.5,
-    "ts": 1797785024
-  },
-  "PROD_B0CFRHXDD3": {
-    "price": 94.5,
-    "ts": 1797785024
-  },
-  "IMG_31oYG24q3DL": {
-    "price": 94.5,
-    "ts": 1797785024
-  },
-  "TITLE_skinside hyaluronic acid dai": {
-    "price": 94.5,
-    "ts": 1797785024
   },
   "ASIN_B0B4HDF4RC": {
     "price": 295,
