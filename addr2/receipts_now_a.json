@@ -1,21 +1,37 @@
 {
- "ts": 1798350123,
+ "ts": 1798351947,
  "receipts": [
   {
-   "ts": 1798349705,
+   "ts": 1798351516,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Italiano Serpentini\n💰 10.8 جنيه بدل 29\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00VHV3HK6",
    "photo": true,
-   "message_id": 5878
+   "message_id": 5894
   },
   {
-   "ts": 1798349705,
+   "ts": 1798351516,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Italiano Serpentini\n💰 10.8 جنيه بدل 29\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00VHV3HK6",
    "photo": true,
-   "message_id": 31085
+   "message_id": 31104
+  },
+  {
+   "ts": 1798351517,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Norica Coriander Powder\n💰 18.8 جنيه بدل 33.13\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN6QXLQ",
+   "photo": true,
+   "message_id": 5895
+  },
+  {
+   "ts": 1798351518,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Norica Coriander Powder\n💰 18.8 جنيه بدل 33.13\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN6QXLQ",
+   "photo": true,
+   "message_id": 31105
   }
  ]
 }
