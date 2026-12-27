@@ -8,8 +8,8 @@
     "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52035022690",
-    "stats_written_at": 1798334027,
+    "run_id": "52037213434",
+    "stats_written_at": 1798335216,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -96,22 +96,6 @@
   "TITLE_cadbury 3 in 1 hot chocolate": {
     "price": 35,
     "ts": 1797756063
-  },
-  "ASIN_B08WJMNDNB": {
-    "price": 212.86,
-    "ts": 1797729086
-  },
-  "PROD_B08WJMNDNB": {
-    "price": 212.86,
-    "ts": 1797729086
-  },
-  "IMG_41-I+GcnzNL": {
-    "price": 212.86,
-    "ts": 1797729086
-  },
-  "TITLE_hero baby follow on formula ": {
-    "price": 212.86,
-    "ts": 1797729086
   },
   "ASIN_B0HMNT5Y6S": {
     "price": 25,
