@@ -60,22 +60,6 @@
     "price": 35,
     "ts": 1797755924
   },
-  "ASIN_B0FKN6QXLQ": {
-    "price": 18.8,
-    "ts": 1797744905
-  },
-  "PROD_B0FKN6QXLQ": {
-    "price": 18.8,
-    "ts": 1797744905
-  },
-  "IMG_41vA-NQhq3L": {
-    "price": 18.8,
-    "ts": 1797744905
-  },
-  "TITLE_norica coriander powder": {
-    "price": 18.8,
-    "ts": 1797744905
-  },
   "ASIN_B09SLF5ZH8": {
     "price": 705.33,
     "ts": 1797771997
@@ -726,18 +710,34 @@
   },
   "ASIN_B00VHV3HK6": {
     "price": 10.8,
-    "ts": 1798349705
+    "ts": 1798351516
   },
   "PROD_B00VHV3HK6": {
     "price": 10.8,
-    "ts": 1798349705
+    "ts": 1798351516
   },
   "IMG_315aIgh9R+L": {
     "price": 10.8,
-    "ts": 1798349705
+    "ts": 1798351516
   },
   "TITLE_italiano serpentini": {
     "price": 10.8,
-    "ts": 1798349705
+    "ts": 1798351516
+  },
+  "ASIN_B0FKN6QXLQ": {
+    "price": 18.8,
+    "ts": 1798351518
+  },
+  "PROD_B0FKN6QXLQ": {
+    "price": 18.8,
+    "ts": 1798351518
+  },
+  "IMG_41vA-NQhq3L": {
+    "price": 18.8,
+    "ts": 1798351518
+  },
+  "TITLE_norica coriander powder": {
+    "price": 18.8,
+    "ts": 1798351518
   }
 }
