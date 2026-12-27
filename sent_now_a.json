@@ -4,12 +4,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2098,
+    "items": 2104,
     "sent": 0,
-    "max_disc": 56,
+    "max_disc": 50,
     "session_healthy": true,
-    "run_id": "52112204085",
-    "stats_written_at": 1798377118,
+    "run_id": "52114630043",
+    "stats_written_at": 1798378374,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -44,22 +44,6 @@
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
     "ts": 1798180505
-  },
-  "ASIN_B09SLF5ZH8": {
-    "price": 705.33,
-    "ts": 1797771997
-  },
-  "PROD_B09SLF5ZH8": {
-    "price": 705.33,
-    "ts": 1797771997
-  },
-  "IMG_31b63Xu2ukL": {
-    "price": 705.33,
-    "ts": 1797771997
-  },
-  "TITLE_anthelios uvmune 400 fluide ": {
-    "price": 705.33,
-    "ts": 1797771997
   },
   "ASIN_B0G1HK3PPN": {
     "price": 59.84,
