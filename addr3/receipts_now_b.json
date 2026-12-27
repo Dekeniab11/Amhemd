@@ -1,21 +1,37 @@
 {
- "ts": 1798354100,
+ "ts": 1798355922,
  "receipts": [
   {
-   "ts": 1798353939,
+   "ts": 1798355624,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Ehrmann High Protein Caffe Latte Drink - 330 ml\n💰 75 جنيه بدل 120\n🏷 القسم: الألبان والبيض\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HJ5SN1BZ",
+   "photo": true,
+   "message_id": 5928
+  },
+  {
+   "ts": 1798355624,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Ehrmann High Protein Caffe Latte Drink - 330 ml\n💰 75 جنيه بدل 120\n🏷 القسم: الألبان والبيض\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HJ5SN1BZ",
+   "photo": true,
+   "message_id": 31145
+  },
+  {
+   "ts": 1798355765,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 سيريلاك بالفاكهة والقمح مع اللبن من نستلة، 500جم , عدد 1\n💰 64 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 5913
+   "message_id": 5931
   },
   {
-   "ts": 1798353939,
+   "ts": 1798355765,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 سيريلاك بالفاكهة والقمح مع اللبن من نستلة، 500جم , عدد 1\n💰 64 جنيه بدل 170\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJKTV74",
    "photo": true,
-   "message_id": 31128
+   "message_id": 31150
   }
  ]
 }
