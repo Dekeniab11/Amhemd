@@ -30,19 +30,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798411053
+    "ts": 1798412848
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798411053
+    "ts": 1798412848
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798411053
+    "ts": 1798412848
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798411053
+    "ts": 1798412848
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
@@ -66,19 +66,19 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798411052
+    "ts": 1798412847
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798411052
+    "ts": 1798412847
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1798411052
+    "ts": 1798412847
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
-    "ts": 1798411052
+    "ts": 1798412847
   },
   "ASIN_B0FX2S9ZWG": {
     "price": 166.75,
@@ -803,5 +803,21 @@
   "TITLE_fresh farm beef pastrami": {
     "price": 92.5,
     "ts": 1798403553
+  },
+  "ASIN_B0HMNR1HNS": {
+    "price": 18.25,
+    "ts": 1798412845
+  },
+  "PROD_B0HMNR1HNS": {
+    "price": 18.25,
+    "ts": 1798412845
+  },
+  "IMG_31eJSoiBdcL": {
+    "price": 18.25,
+    "ts": 1798412845
+  },
+  "TITLE_valley greens yellow bell pe": {
+    "price": 18.25,
+    "ts": 1798412845
   }
 }
