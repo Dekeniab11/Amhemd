@@ -5,11 +5,11 @@
     "cats_done": 17,
     "cats_total": 17,
     "items": 2301,
-    "sent": 2,
+    "sent": 3,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52057997750",
-    "stats_written_at": 1798347203,
+    "run_id": "52059934765",
+    "stats_written_at": 1798348417,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -727,19 +727,19 @@
   },
   "ASIN_B0D1YJZ2N3": {
     "price": 18,
-    "ts": 1798348023
+    "ts": 1798348324
   },
   "PROD_B0D1YJZ2N3": {
     "price": 18,
-    "ts": 1798348023
+    "ts": 1798348324
   },
   "IMG_41Kb+PsUTNL": {
     "price": 18,
-    "ts": 1798348023
+    "ts": 1798348324
   },
   "TITLE_قهوة من نسكافيه سائلة بعلبة ": {
     "price": 18,
-    "ts": 1798348023
+    "ts": 1798348324
   },
   "ASIN_B0FTMHYKZ7": {
     "price": 39.99,
@@ -772,5 +772,21 @@
   "TITLE_كادبوري لوح شوكولاتة اوريو م": {
     "price": 19.99,
     "ts": 1798299043
+  },
+  "ASIN_B0FCS526BM": {
+    "price": 16.4,
+    "ts": 1798348375
+  },
+  "PROD_B0FCS526BM": {
+    "price": 16.4,
+    "ts": 1798348375
+  },
+  "IMG_518qb4ufJgL": {
+    "price": 16.4,
+    "ts": 1798348375
+  },
+  "TITLE_خلطة فيجيتار بروست حار من كن": {
+    "price": 16.4,
+    "ts": 1798348375
   }
 }
