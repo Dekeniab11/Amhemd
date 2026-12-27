@@ -183,7 +183,17 @@ NUM_GROUPS = int((os.environ.get("NUM_GROUPS") or "4").strip())
 # Each parallel group takes its own slice of the areas, so every area's
 # priority and promo pages are scanned every round.
 GROUP_AREAS = [a for i, a in enumerate(AREAS) if i % NUM_GROUPS == (GROUP - 1) % NUM_GROUPS] or AREAS[:1]
+# Every target each of this group's areas is meant to walk, before the clock has
+# any say: the four lists below, once per area. The catalogue sweep is extra.
+TARGETS_TOTAL = (len(PRIORITY_TARGETS) + len(MEAT_TARGETS) + len(REGULAR_TARGETS)
+                 + len(EXTRA_TARGETS)) * len(GROUP_AREAS)
 PRIORITY_PAGES = int((os.environ.get("PRIORITY_PAGES") or "8").strip())
+# A page that comes back empty gets one reload, but a bad night can make every
+# page empty and then the reloads eat the round: on 2026-12-27 a group spent
+# 15-19 reloads and walked 20-27 targets instead of 33. Coverage matters more
+# than rescuing every blank page, so a group may spend at most this many
+# reloads in a round; past it the blank page is written off and counted.
+RELOAD_CAP = int((os.environ.get("RELOAD_CAP") or "6").strip())
 MAX_CATALOG_PAGES = 400
 EXTRA_PAGES = int((os.environ.get("EXTRA_PAGES") or "2").strip())
 CURSOR_KEY = "__cursor__"
@@ -567,6 +577,11 @@ def scan_main():
              # back blank cannot read the same as a round that did nothing.
              "pages_tried": 0,
              "targets": 0,
+             # Targets walked against the plan (the catalogue sweep is extra),
+             # plus the reloads refused by the cap, so a capped round can be
+             # told apart from a full one.
+             "targets_plan": 0,
+             "reloads_skipped": 0,
              "areas": {}}
     sent_here = set()
     send_stats = {"alerts": 0, "prio": 0, "fails": [], "sent": []}
@@ -598,10 +613,12 @@ def scan_main():
             if can_send:
                 send_item(deals[it["id"]], state, round_id, sent_here, send_stats)
 
-    def run_target(page, label, path, start_page, max_pages, area):
+    def run_target(page, label, path, start_page, max_pages, area, plan=True):
         seen_first = None
         pnum = start_page
         stats["targets"] += 1
+        if plan:
+            stats["targets_plan"] += 1
         while pnum < start_page + max_pages:
             if time_up():
                 return pnum, False
@@ -626,13 +643,20 @@ def scan_main():
                 stats["blocked"] = True
                 print("anti-bot page detected at", url)
                 return pnum, True
-            if not items and url not in stats["reloaded_urls"]:
+            if not items and url not in stats["reloaded_urls"] and stats["reloads"] >= RELOAD_CAP:
+                # The group has spent its reload budget for this round. The
+                # page is written off as blank and counted, rather than the
+                # reloads walking the round out of its targets.
+                stats["reloaded_urls"].append(url)
+                stats["reloads_skipped"] += 1
+                print(f"reload cap {RELOAD_CAP} spent, blank written off:", url)
+            elif not items and url not in stats["reloaded_urls"]:
                 # A page that comes back with nothing gets one reload in the
                 # same context before the area is written off. It replaces the
                 # old nine-minute wait in a fresh context, which never brought
                 # an area back in forty rounds and cost the round ten minutes.
                 # The reload belongs to this URL alone: every empty page gets
-                # its own single reload.
+                # its own single reload, up to the group's cap.
                 stats["reloaded_urls"].append(url)
                 stats["reloads"] += 1
                 print("empty page, reloading once:", url)
@@ -781,7 +805,8 @@ def scan_main():
             while ok() and steps < len(mine) * 2:
                 label, path = mine[cat_idx]
                 nxt, finished = run_target(page, label, path, cat_page,
-                                            MAX_CATALOG_PAGES, area["name"])
+                                            MAX_CATALOG_PAGES, area["name"],
+                                            plan=False)
                 if finished:
                     cat_idx = (cat_idx + 1) % len(mine)
                     cat_page = 0
@@ -821,8 +846,14 @@ def scan_main():
         "blocked_retries": stats["blocked_retries"],
         "nav_failures": stats["nav_failures"],
         "reloads": stats["reloads"],
+        "reloads_skipped": stats["reloads_skipped"],
         "pages_tried": stats["pages_tried"],
         "targets": stats["targets"],
+        "targets_walked": stats["targets_plan"],
+        "targets_total": TARGETS_TOTAL,
+        # A group that runs out of clock stops walking its plan. That used to
+        # look like a full round in the state; now it says so.
+        "truncated": bool(time_up() and stats["targets_plan"] < TARGETS_TOTAL),
         "seconds": int(time.time() - START_TS),
         "areas": stats["areas"],
         "area_plan": [a["name"] for a in GROUP_AREAS],
@@ -835,7 +866,9 @@ def scan_main():
           f"retries={stats['blocked_retries']} "
           f"nav_failures={stats['nav_failures']} "
           f"pages_tried={stats['pages_tried']} targets={stats['targets']} "
-          f"reloads={stats['reloads']} seconds={res['seconds']} "
+          f"reloads={stats['reloads']} skipped={stats['reloads_skipped']} "
+          f"plan={stats['targets_plan']}/{TARGETS_TOTAL} truncated={res['truncated']} "
+          f"seconds={res['seconds']} "
           f"areas={list(per_area)} stop={list(cursors.values())[0]['stop'] if cursors else ''}")
 
 
@@ -1044,6 +1077,10 @@ def report_main():
             "pages_tried": g.get("pages_tried") or 0,
             "targets": g.get("targets") or 0,
             "reloads": g.get("reloads") or 0,
+            "reloads_skipped": g.get("reloads_skipped") or 0,
+            "truncated": bool(g.get("truncated")),
+            "targets_walked": g.get("targets_walked") or 0,
+            "targets_total": g.get("targets_total") or 0,
         } for g in groups},
         "per_label": per_label,
         "deals_by_label": deals_by_label,
