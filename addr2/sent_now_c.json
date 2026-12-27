@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2460,
-    "sent": 1,
+    "items": 2462,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52056988846",
-    "stats_written_at": 1798346601,
+    "run_id": "52059939839",
+    "stats_written_at": 1798348501,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -787,5 +787,21 @@
   "TITLE_valley greens carrot 1kg": {
     "price": 35.7,
     "ts": 1798304562
+  },
+  "ASIN_B0FCS526BM": {
+    "price": 16.4,
+    "ts": 1798348459
+  },
+  "PROD_B0FCS526BM": {
+    "price": 16.4,
+    "ts": 1798348459
+  },
+  "IMG_518qb4ufJgL": {
+    "price": 16.4,
+    "ts": 1798348459
+  },
+  "TITLE_knorr vegetar broast mix": {
+    "price": 16.4,
+    "ts": 1798348459
   }
 }
