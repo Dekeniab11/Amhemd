@@ -1,4 +1,21 @@
 {
- "ts": 1798348317,
- "receipts": []
+ "ts": 1798350123,
+ "receipts": [
+  {
+   "ts": 1798349705,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Italiano Serpentini\n💰 10.8 جنيه بدل 29\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00VHV3HK6",
+   "photo": true,
+   "message_id": 5878
+  },
+  {
+   "ts": 1798349705,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Italiano Serpentini\n💰 10.8 جنيه بدل 29\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00VHV3HK6",
+   "photo": true,
+   "message_id": 31085
+  }
+ ]
 }
