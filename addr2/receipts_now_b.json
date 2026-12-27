@@ -1,21 +1,4 @@
 {
- "ts": 1798389705,
- "receipts": [
-  {
-   "ts": 1798389404,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Juhayna Greek Yoghurt\n💰 22.5 جنيه بدل 45\n🏷 القسم: الألبان والبيض\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCYYYJJ",
-   "photo": true,
-   "message_id": 6004
-  },
-  {
-   "ts": 1798389405,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Juhayna Greek Yoghurt\n💰 22.5 جنيه بدل 45\n🏷 القسم: الألبان والبيض\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCYYYJJ",
-   "photo": true,
-   "message_id": 31288
-  }
- ]
+ "ts": 1798391500,
+ "receipts": []
 }
