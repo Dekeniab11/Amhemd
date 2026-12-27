@@ -1,21 +1,37 @@
 {
- "ts": 1798353770,
+ "ts": 1798355556,
  "receipts": [
   {
-   "ts": 1798353330,
+   "ts": 1798355297,
    "status": 200,
    "chat": "496",
-   "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Italiano Serpentini\n💰 10.8 جنيه بدل 29\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00VHV3HK6",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Ehrmann High Protein Caffe Latte Drink - 330 ml\n💰 75 جنيه بدل 120\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HJ5SN1BZ",
    "photo": true,
-   "message_id": 5908
+   "message_id": 5921
   },
   {
-   "ts": 1798353331,
+   "ts": 1798355297,
    "status": 200,
    "chat": "027",
-   "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Italiano Serpentini\n💰 10.8 جنيه بدل 29\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00VHV3HK6",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Ehrmann High Protein Caffe Latte Drink - 330 ml\n💰 75 جنيه بدل 120\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HJ5SN1BZ",
    "photo": true,
-   "message_id": 31122
+   "message_id": 31138
+  },
+  {
+   "ts": 1798355299,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
+   "photo": true,
+   "message_id": 5922
+  },
+  {
+   "ts": 1798355299,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
+   "photo": true,
+   "message_id": 31139
   }
  ]
 }
