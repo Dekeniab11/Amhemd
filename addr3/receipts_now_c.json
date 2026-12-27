@@ -1,37 +1,21 @@
 {
- "ts": 1798356016,
+ "ts": 1798357825,
  "receipts": [
   {
-   "ts": 1798355654,
+   "ts": 1798357459,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 فلفل احمر حار من اجروفيت 250 جرام، مصر\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5929
+   "message_id": 5938
   },
   {
-   "ts": 1798355655,
+   "ts": 1798357459,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 فلفل احمر حار من اجروفيت 250 جرام، مصر\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 31148
-  },
-  {
-   "ts": 1798355797,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Ehrmann High Protein Caffe Latte Drink - 330 ml\n💰 75 جنيه بدل 120\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HJ5SN1BZ",
-   "photo": true,
-   "message_id": 5932
-  },
-  {
-   "ts": 1798355798,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Ehrmann High Protein Caffe Latte Drink - 330 ml\n💰 75 جنيه بدل 120\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HJ5SN1BZ",
-   "photo": true,
-   "message_id": 31151
+   "message_id": 31160
   }
  ]
 }
