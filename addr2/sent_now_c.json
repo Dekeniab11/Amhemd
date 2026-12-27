@@ -803,5 +803,21 @@
   "TITLE_mafa adalia lemon net 1 kg": {
     "price": 25.2,
     "ts": 1798387629
+  },
+  "ASIN_B0FWCYYYJJ": {
+    "price": 22.5,
+    "ts": 1798389727
+  },
+  "PROD_B0FWCYYYJJ": {
+    "price": 22.5,
+    "ts": 1798389727
+  },
+  "IMG_41TIcSpsIiL": {
+    "price": 22.5,
+    "ts": 1798389727
+  },
+  "TITLE_juhayna greek yoghurt": {
+    "price": 22.5,
+    "ts": 1798389727
   }
 }
