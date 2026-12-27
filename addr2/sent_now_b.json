@@ -28,54 +28,6 @@
     "price": 64,
     "ts": 1798213128
   },
-  "ASIN_B0G1HK3PPN": {
-    "price": 59.84,
-    "ts": 1797791700
-  },
-  "PROD_B0G1HK3PPN": {
-    "price": 59.84,
-    "ts": 1797791700
-  },
-  "IMG_41yB-hae49L": {
-    "price": 59.84,
-    "ts": 1797791700
-  },
-  "TITLE_شوكولاتة بنكهة الكريمة المكس": {
-    "price": 59.84,
-    "ts": 1797791700
-  },
-  "ASIN_B0FTMHYKZ7": {
-    "price": 39.99,
-    "ts": 1797791701
-  },
-  "PROD_B0FTMHYKZ7": {
-    "price": 39.99,
-    "ts": 1797791701
-  },
-  "IMG_413O9O2I9RL": {
-    "price": 39.99,
-    "ts": 1797791701
-  },
-  "TITLE_كادبوري لوح شوكولاتة بالبندق": {
-    "price": 39.99,
-    "ts": 1797791701
-  },
-  "ASIN_B0GDMHXQ5P": {
-    "price": 89.99,
-    "ts": 1797791703
-  },
-  "PROD_B0GDMHXQ5P": {
-    "price": 89.99,
-    "ts": 1797791703
-  },
-  "IMG_41Z51iGqL-L": {
-    "price": 89.99,
-    "ts": 1797791703
-  },
-  "TITLE_علبة هدايا شوكولاتة سيلكشنز ": {
-    "price": 89.99,
-    "ts": 1797791703
-  },
   "ASIN_B0GFNTZCKZ": {
     "price": 14.99,
     "ts": 1797793507
@@ -463,5 +415,21 @@
   "TITLE_juhayna greek yoghurt": {
     "price": 22.5,
     "ts": 1798389405
+  },
+  "ASIN_B0FTMHYKZ7": {
+    "price": 39.99,
+    "ts": 1798398335
+  },
+  "PROD_B0FTMHYKZ7": {
+    "price": 39.99,
+    "ts": 1798398335
+  },
+  "IMG_413O9O2I9RL": {
+    "price": 39.99,
+    "ts": 1798398335
+  },
+  "TITLE_cadbury dairy milk chocolate": {
+    "price": 39.99,
+    "ts": 1798398335
   }
 }
