@@ -28,22 +28,6 @@
     "price": 64,
     "ts": 1798213128
   },
-  "ASIN_B0F4MYXBBW": {
-    "price": 99.99,
-    "ts": 1797775513
-  },
-  "PROD_B0F4MYXBBW": {
-    "price": 99.99,
-    "ts": 1797775513
-  },
-  "IMG_51JWMJ6zZmL": {
-    "price": 99.99,
-    "ts": 1797775513
-  },
-  "TITLE_cadbury minis chocolate bars": {
-    "price": 99.99,
-    "ts": 1797775513
-  },
   "ASIN_B0G1HK3PPN": {
     "price": 59.84,
     "ts": 1797791700
@@ -447,5 +431,21 @@
   "TITLE_ehrmann high protein caffe l": {
     "price": 75,
     "ts": 1798355197
+  },
+  "ASIN_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1798382109
+  },
+  "PROD_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1798382109
+  },
+  "IMG_51JWMJ6zZmL": {
+    "price": 99.99,
+    "ts": 1798382109
+  },
+  "TITLE_cadbury minis chocolate bars": {
+    "price": 99.99,
+    "ts": 1798382109
   }
 }
