@@ -1,21 +1,21 @@
 {
- "ts": 1798351902,
+ "ts": 1798353701,
  "receipts": [
   {
-   "ts": 1798351805,
+   "ts": 1798353604,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Italiano Serpentini\n💰 10.8 جنيه بدل 29\n🏷 القسم: بحث ناو: Indomie\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00VHV3HK6",
    "photo": true,
-   "message_id": 5899
+   "message_id": 5910
   },
   {
-   "ts": 1798351805,
+   "ts": 1798353604,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 63% في أمازون ناو 🔁\n📦 Italiano Serpentini\n💰 10.8 جنيه بدل 29\n🏷 القسم: بحث ناو: Indomie\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00VHV3HK6",
    "photo": true,
-   "message_id": 31109
+   "message_id": 31124
   }
  ]
 }
