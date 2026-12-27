@@ -1,37 +1,53 @@
 {
- "ts": 1798353839,
+ "ts": 1798355626,
  "receipts": [
   {
-   "ts": 1798353475,
+   "ts": 1798355263,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5909
+   "message_id": 5920
   },
   {
-   "ts": 1798353476,
+   "ts": 1798355263,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 31123
+   "message_id": 31137
   },
   {
-   "ts": 1798353797,
+   "ts": 1798355418,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Ehrmann High Protein Caffe Latte Drink - 330 ml\n💰 75 جنيه بدل 120\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HJ5SN1BZ",
+   "photo": false,
+   "message_id": 5925
+  },
+  {
+   "ts": 1798355418,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Ehrmann High Protein Caffe Latte Drink - 330 ml\n💰 75 جنيه بدل 120\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HJ5SN1BZ",
+   "photo": true,
+   "message_id": 31142
+  },
+  {
+   "ts": 1798355584,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Knorr Vegetar Broast Mix\n💰 16.4 جنيه بدل 43\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FCS526BM",
    "photo": true,
-   "message_id": 5911
+   "message_id": 5927
   },
   {
-   "ts": 1798353798,
+   "ts": 1798355585,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Knorr Vegetar Broast Mix\n💰 16.4 جنيه بدل 43\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FCS526BM",
    "photo": true,
-   "message_id": 31125
+   "message_id": 31144
   }
  ]
 }
