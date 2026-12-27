@@ -81,38 +81,6 @@
     "price": 76,
     "ts": 1798180634
   },
-  "ASIN_B0HMNT5Y6S": {
-    "price": 25,
-    "ts": 1797782555
-  },
-  "PROD_B0HMNT5Y6S": {
-    "price": 25,
-    "ts": 1797782555
-  },
-  "IMG_31KD1QyDQSL": {
-    "price": 25,
-    "ts": 1797782555
-  },
-  "TITLE_valley greens mixed bell pep": {
-    "price": 25,
-    "ts": 1797782555
-  },
-  "ASIN_B0FWC9LTVS": {
-    "price": 112,
-    "ts": 1797783028
-  },
-  "PROD_B0FWC9LTVS": {
-    "price": 112,
-    "ts": 1797783028
-  },
-  "IMG_51WZlFrdhhL": {
-    "price": 112,
-    "ts": 1797783028
-  },
-  "TITLE_mafaza chicken gazzard": {
-    "price": 112,
-    "ts": 1797783028
-  },
   "ASIN_B0G3V7YG53": {
     "price": 6,
     "ts": 1797784654
@@ -804,5 +772,21 @@
   "TITLE_فريش بيك ميكس محشو 350 جرام": {
     "price": 29.75,
     "ts": 1798387672
+  },
+  "ASIN_B0FWCYYYJJ": {
+    "price": 22.5,
+    "ts": 1798389065
+  },
+  "PROD_B0FWCYYYJJ": {
+    "price": 22.5,
+    "ts": 1798389065
+  },
+  "IMG_41TIcSpsIiL": {
+    "price": 22.5,
+    "ts": 1798389065
+  },
+  "TITLE_جهينة زبادي يوناني خالي الدس": {
+    "price": 22.5,
+    "ts": 1798389065
   }
 }
