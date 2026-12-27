@@ -496,5 +496,21 @@
   "TITLE_كادبوري لوح شوكولاتة اوريو م": {
     "price": 19.99,
     "ts": 1798333565
+  },
+  "ASIN_B0HJ5SN1BZ": {
+    "price": 75,
+    "ts": 1798355227
+  },
+  "PROD_B0HJ5SN1BZ": {
+    "price": 75,
+    "ts": 1798355227
+  },
+  "IMG_31vnztGUXOL": {
+    "price": 75,
+    "ts": 1798355227
+  },
+  "TITLE_ehrmann high protein caffe l": {
+    "price": 75,
+    "ts": 1798355227
   }
 }
