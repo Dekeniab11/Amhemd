@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2313,
-    "sent": 2,
+    "items": 2316,
+    "sent": 1,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52072150228",
-    "stats_written_at": 1798355603,
+    "run_id": "52074283314",
+    "stats_written_at": 1798356794,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -775,19 +775,19 @@
   },
   "ASIN_B0FCS526BM": {
     "price": 16.4,
-    "ts": 1798355561
+    "ts": 1798356752
   },
   "PROD_B0FCS526BM": {
     "price": 16.4,
-    "ts": 1798355561
+    "ts": 1798356752
   },
   "IMG_518qb4ufJgL": {
     "price": 16.4,
-    "ts": 1798355561
+    "ts": 1798356752
   },
   "TITLE_خلطة فيجيتار بروست حار من كن": {
     "price": 16.4,
-    "ts": 1798355561
+    "ts": 1798356752
   },
   "ASIN_B0HJ5SN1BZ": {
     "price": 75,
