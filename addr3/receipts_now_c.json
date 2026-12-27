@@ -1,37 +1,21 @@
 {
- "ts": 1798345234,
+ "ts": 1798347028,
  "receipts": [
   {
-   "ts": 1798344549,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Valley Greens - Green Bell Pepper 500g\n💰 21.13 جنيه بدل 33\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNQ35QS",
-   "photo": true,
-   "message_id": 5849
-  },
-  {
-   "ts": 1798344549,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Valley Greens - Green Bell Pepper 500g\n💰 21.13 جنيه بدل 33\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNQ35QS",
-   "photo": true,
-   "message_id": 31045
-  },
-  {
-   "ts": 1798344866,
+   "ts": 1798346667,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 فلفل احمر حار من اجروفيت 250 جرام، مصر\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 5850
+   "message_id": 5856
   },
   {
-   "ts": 1798344866,
+   "ts": 1798346667,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 فلفل احمر حار من اجروفيت 250 جرام، مصر\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 31048
+   "message_id": 31057
   }
  ]
 }
