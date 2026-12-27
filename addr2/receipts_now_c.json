@@ -1,37 +1,53 @@
 {
- "ts": 1798411402,
+ "ts": 1798413193,
  "receipts": [
   {
-   "ts": 1798411051,
+   "ts": 1798412845,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Valley Greens - Yellow Bell Pepper 500g\n💰 18.25 جنيه بدل 48\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNR1HNS",
+   "photo": true,
+   "message_id": 6068
+  },
+  {
+   "ts": 1798412845,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Valley Greens - Yellow Bell Pepper 500g\n💰 18.25 جنيه بدل 48\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNR1HNS",
+   "photo": true,
+   "message_id": 31397
+  },
+  {
+   "ts": 1798412846,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 6061
+   "message_id": 6069
   },
   {
-   "ts": 1798411052,
+   "ts": 1798412847,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 31387
+   "message_id": 31398
   },
   {
-   "ts": 1798411053,
+   "ts": 1798412848,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 6062
+   "message_id": 6070
   },
   {
-   "ts": 1798411053,
+   "ts": 1798412848,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 31388
+   "message_id": 31399
   }
  ]
 }
