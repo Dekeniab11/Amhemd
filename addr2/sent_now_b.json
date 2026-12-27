@@ -447,5 +447,21 @@
   "TITLE_cadbury minis chocolate bars": {
     "price": 99.99,
     "ts": 1798382109
+  },
+  "ASIN_B0FWCYYYJJ": {
+    "price": 22.5,
+    "ts": 1798389405
+  },
+  "PROD_B0FWCYYYJJ": {
+    "price": 22.5,
+    "ts": 1798389405
+  },
+  "IMG_41TIcSpsIiL": {
+    "price": 22.5,
+    "ts": 1798389405
+  },
+  "TITLE_juhayna greek yoghurt": {
+    "price": 22.5,
+    "ts": 1798389405
   }
 }
