@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2235,
+    "items": 2236,
     "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52148938346",
-    "stats_written_at": 1798395154,
+    "run_id": "52151460161",
+    "stats_written_at": 1798396420,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -80,22 +80,6 @@
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
     "ts": 1798180634
-  },
-  "ASIN_B0HMNTB4PS": {
-    "price": 42,
-    "ts": 1797790066
-  },
-  "PROD_B0HMNTB4PS": {
-    "price": 42,
-    "ts": 1797790066
-  },
-  "IMG_3194pb6HWNL": {
-    "price": 42,
-    "ts": 1797790066
-  },
-  "TITLE_valley greens cherry tomato ": {
-    "price": 42,
-    "ts": 1797790066
   },
   "ASIN_B0FX2S9ZWG": {
     "price": 166.75,
