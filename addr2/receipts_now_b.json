@@ -1,4 +1,21 @@
 {
- "ts": 1798380690,
- "receipts": []
+ "ts": 1798382489,
+ "receipts": [
+  {
+   "ts": 1798382109,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Minis Chocolate Bars\n💰 99.99 جنيه بدل 200\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0F4MYXBBW",
+   "photo": true,
+   "message_id": 5982
+  },
+  {
+   "ts": 1798382109,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Minis Chocolate Bars\n💰 99.99 جنيه بدل 200\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0F4MYXBBW",
+   "photo": true,
+   "message_id": 31252
+  }
+ ]
 }
