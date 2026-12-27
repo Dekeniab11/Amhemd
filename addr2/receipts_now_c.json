@@ -1,53 +1,37 @@
 {
- "ts": 1798404209,
+ "ts": 1798405958,
  "receipts": [
   {
-   "ts": 1798403552,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 55% في أمازون ناو\n📦 Fresh Farm Beef Pastrami\n💰 92.5 جنيه بدل 203.5\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FY2VVLXD",
-   "photo": true,
-   "message_id": 6042
-  },
-  {
-   "ts": 1798403553,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 55% في أمازون ناو\n📦 Fresh Farm Beef Pastrami\n💰 92.5 جنيه بدل 203.5\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FY2VVLXD",
-   "photo": true,
-   "message_id": 31353
-  },
-  {
-   "ts": 1798403861,
+   "ts": 1798405618,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 6045
+   "message_id": 6052
   },
   {
-   "ts": 1798403862,
+   "ts": 1798405619,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 31357
+   "message_id": 31367
   },
   {
-   "ts": 1798403863,
+   "ts": 1798405620,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 6046
+   "message_id": 6053
   },
   {
-   "ts": 1798403863,
+   "ts": 1798405620,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 31358
+   "message_id": 31368
   }
  ]
 }
