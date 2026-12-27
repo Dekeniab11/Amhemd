@@ -1,21 +1,37 @@
 {
- "ts": 1798382601,
+ "ts": 1798384366,
  "receipts": [
   {
-   "ts": 1798382260,
+   "ts": 1798384025,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
+   "photo": true,
+   "message_id": 5985
+  },
+  {
+   "ts": 1798384025,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
+   "photo": true,
+   "message_id": 31258
+  },
+  {
+   "ts": 1798384028,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
-   "photo": true,
-   "message_id": 5983
+   "photo": false,
+   "message_id": 5986
   },
   {
-   "ts": 1798382261,
+   "ts": 1798384028,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 31253
+   "message_id": 31259
   }
  ]
 }
