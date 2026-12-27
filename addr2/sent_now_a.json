@@ -723,5 +723,21 @@
   "TITLE_illuva skin and eyebrow peel": {
     "price": 46.7,
     "ts": 1798216635
+  },
+  "ASIN_B00VHV3HK6": {
+    "price": 10.8,
+    "ts": 1798349705
+  },
+  "PROD_B00VHV3HK6": {
+    "price": 10.8,
+    "ts": 1798349705
+  },
+  "IMG_315aIgh9R+L": {
+    "price": 10.8,
+    "ts": 1798349705
+  },
+  "TITLE_italiano serpentini": {
+    "price": 10.8,
+    "ts": 1798349705
   }
 }
