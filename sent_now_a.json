@@ -852,5 +852,21 @@
   "TITLE_ehrmann high protein caffe l": {
     "price": 75,
     "ts": 1798355332
+  },
+  "ASIN_B0114E0CJ4": {
+    "price": 49.3,
+    "ts": 1798375653
+  },
+  "PROD_B0114E0CJ4": {
+    "price": 49.3,
+    "ts": 1798375653
+  },
+  "IMG_31bwfI91BXL": {
+    "price": 49.3,
+    "ts": 1798375653
+  },
+  "TITLE_قناع حليب للتبييض مع المنثول": {
+    "price": 49.3,
+    "ts": 1798375653
   }
 }
