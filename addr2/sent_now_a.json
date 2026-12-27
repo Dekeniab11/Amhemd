@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2174,
+    "items": 2172,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52137893768",
-    "stats_written_at": 1798389720,
+    "run_id": "52141565417",
+    "stats_written_at": 1798391543,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -43,70 +43,6 @@
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
     "ts": 1798196758
-  },
-  "ASIN_B0G1HK3PPN": {
-    "price": 59.84,
-    "ts": 1797784428
-  },
-  "PROD_B0G1HK3PPN": {
-    "price": 59.84,
-    "ts": 1797784428
-  },
-  "IMG_41yB-hae49L": {
-    "price": 59.84,
-    "ts": 1797784428
-  },
-  "TITLE_شوكولاتة بنكهة الكريمة المكس": {
-    "price": 59.84,
-    "ts": 1797784428
-  },
-  "ASIN_B0BKL3LND8": {
-    "price": 19.99,
-    "ts": 1797784430
-  },
-  "PROD_B0BKL3LND8": {
-    "price": 19.99,
-    "ts": 1797784430
-  },
-  "IMG_41mSma8Xp0L": {
-    "price": 19.99,
-    "ts": 1797784430
-  },
-  "TITLE_كادبوري لوح شوكولاتة اوريو م": {
-    "price": 19.99,
-    "ts": 1797784430
-  },
-  "ASIN_B0G3V7YG53": {
-    "price": 6,
-    "ts": 1797784513
-  },
-  "PROD_B0G3V7YG53": {
-    "price": 6,
-    "ts": 1797784513
-  },
-  "IMG_31L4Bn8geML": {
-    "price": 6,
-    "ts": 1797784513
-  },
-  "TITLE_زعتر من فريش بيك 50 جم": {
-    "price": 6,
-    "ts": 1797784513
-  },
-  "ASIN_B0HH934FF1": {
-    "price": 23.1,
-    "ts": 1797784610
-  },
-  "PROD_B0HH934FF1": {
-    "price": 23.1,
-    "ts": 1797784610
-  },
-  "IMG_31g3y28vZPL": {
-    "price": 23.1,
-    "ts": 1797784610
-  },
-  "TITLE_ديفا ميني غسول اليدين الرغوي": {
-    "price": 23.1,
-    "ts": 1797784610
   },
   "ASIN_B0CM1DHQMY": {
     "price": 55,
