@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2245,
-    "sent": 1,
+    "items": 2239,
+    "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52136665261",
-    "stats_written_at": 1798389169,
+    "run_id": "52139143897",
+    "stats_written_at": 1798390398,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -80,22 +80,6 @@
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
     "ts": 1798180634
-  },
-  "ASIN_B0G3V7YG53": {
-    "price": 6,
-    "ts": 1797784654
-  },
-  "PROD_B0G3V7YG53": {
-    "price": 6,
-    "ts": 1797784654
-  },
-  "IMG_31L4Bn8geML": {
-    "price": 6,
-    "ts": 1797784654
-  },
-  "TITLE_fresh pick thyme": {
-    "price": 6,
-    "ts": 1797784654
   },
   "ASIN_B0HMNTB4PS": {
     "price": 42,
