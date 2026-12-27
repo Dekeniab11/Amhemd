@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2248,
+    "items": 2244,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52113071054",
-    "stats_written_at": 1798377563,
+    "run_id": "52116668528",
+    "stats_written_at": 1798379497,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -39,22 +39,6 @@
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
     "ts": 1798162900
-  },
-  "ASIN_B09SLF5ZH8": {
-    "price": 705.33,
-    "ts": 1797772435
-  },
-  "PROD_B09SLF5ZH8": {
-    "price": 705.33,
-    "ts": 1797772435
-  },
-  "IMG_31b63Xu2ukL": {
-    "price": 705.33,
-    "ts": 1797772435
-  },
-  "TITLE_anthelios uvmune 400 fluide ": {
-    "price": 705.33,
-    "ts": 1797772435
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
