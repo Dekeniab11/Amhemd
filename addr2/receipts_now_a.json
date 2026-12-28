@@ -1,4 +1,21 @@
 {
- "ts": 1798497721,
- "receipts": []
+ "ts": 1798499536,
+ "receipts": [
+  {
+   "ts": 1798499030,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Cadbury Selections Gifting Box\n💰 89.99 جنيه بدل 150\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GDMHXQ5P",
+   "photo": true,
+   "message_id": 6264
+  },
+  {
+   "ts": 1798499031,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Cadbury Selections Gifting Box\n💰 89.99 جنيه بدل 150\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GDMHXQ5P",
+   "photo": true,
+   "message_id": 31759
+  }
+ ]
 }
