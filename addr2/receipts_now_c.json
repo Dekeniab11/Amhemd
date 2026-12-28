@@ -1,53 +1,37 @@
 {
- "ts": 1798458202,
+ "ts": 1798460025,
  "receipts": [
   {
-   "ts": 1798457845,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
-   "photo": true,
-   "message_id": 6218
-  },
-  {
-   "ts": 1798457846,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
-   "photo": true,
-   "message_id": 31634
-  },
-  {
-   "ts": 1798457848,
+   "ts": 1798459663,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 6219
+   "message_id": 6222
   },
   {
-   "ts": 1798457848,
+   "ts": 1798459663,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 31635
+   "message_id": 31641
   },
   {
-   "ts": 1798457849,
+   "ts": 1798459664,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Agrovate Cherry Tomatoes\n💰 39.5 جنيه بدل 99.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTW563",
    "photo": true,
-   "message_id": 6220
+   "message_id": 6223
   },
   {
-   "ts": 1798457849,
+   "ts": 1798459664,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Agrovate Cherry Tomatoes\n💰 39.5 جنيه بدل 99.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTW563",
    "photo": true,
-   "message_id": 31636
+   "message_id": 31642
   }
  ]
 }
