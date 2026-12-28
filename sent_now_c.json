@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2311,
-    "sent": 1,
+    "items": 2305,
+    "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52331759987",
-    "stats_written_at": 1798474435,
+    "run_id": "52335438063",
+    "stats_written_at": 1798475574,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -80,38 +80,6 @@
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
     "ts": 1798180634
-  },
-  "ASIN_B0G1ZJN3SZ": {
-    "price": 14,
-    "ts": 1797868947
-  },
-  "PROD_B0G1ZJN3SZ": {
-    "price": 14,
-    "ts": 1797868947
-  },
-  "IMG_31FSulR6bUL": {
-    "price": 14,
-    "ts": 1797868947
-  },
-  "TITLE_mafa carrot 500 gm": {
-    "price": 14,
-    "ts": 1797868947
-  },
-  "ASIN_B0FWBZ2KJ4": {
-    "price": 21,
-    "ts": 1797869614
-  },
-  "PROD_B0FWBZ2KJ4": {
-    "price": 21,
-    "ts": 1797869614
-  },
-  "IMG_51swugupBIL": {
-    "price": 21,
-    "ts": 1797869614
-  },
-  "TITLE_almarai plain 5 fat greek yo": {
-    "price": 21,
-    "ts": 1797869614
   },
   "ASIN_B0F8JGNHST": {
     "price": 172.5,
