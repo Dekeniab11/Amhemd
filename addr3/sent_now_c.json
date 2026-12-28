@@ -30,27 +30,27 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798429432
+    "ts": 1798431259
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798429432
+    "ts": 1798431259
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1798429432
+    "ts": 1798431259
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798429433
+    "ts": 1798431260
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798429433
+    "ts": 1798431260
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798429433
+    "ts": 1798431260
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
@@ -67,22 +67,6 @@
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
     "ts": 1798163210
-  },
-  "ASIN_B0FWCVGVCP": {
-    "price": 68,
-    "ts": 1797824667
-  },
-  "PROD_B0FWCVGVCP": {
-    "price": 68,
-    "ts": 1797824667
-  },
-  "IMG_21bRXqxfgdL": {
-    "price": 68,
-    "ts": 1797824667
-  },
-  "TITLE_agrovate red plums": {
-    "price": 68,
-    "ts": 1797824667
   },
   "ASIN_B0G1ZJN3SZ": {
     "price": 14,
@@ -214,7 +198,7 @@
   },
   "TITLE_مافا طماطم تشيري بونيت 500": {
     "price": 76,
-    "ts": 1798429432
+    "ts": 1798431259
   },
   "ASIN_B0G1HK3PPN": {
     "price": 59.84,
@@ -250,7 +234,7 @@
   },
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
-    "ts": 1798429433
+    "ts": 1798431260
   },
   "ASIN_B0G3V8FMSD": {
     "price": 15,
@@ -914,18 +898,18 @@
   },
   "ASIN_B0HMNR1HNS": {
     "price": 18.25,
-    "ts": 1798429431
+    "ts": 1798431258
   },
   "PROD_B0HMNR1HNS": {
     "price": 18.25,
-    "ts": 1798429431
+    "ts": 1798431258
   },
   "IMG_31eJSoiBdcL": {
     "price": 18.25,
-    "ts": 1798429431
+    "ts": 1798431258
   },
   "TITLE_valley greens yellow bell pe": {
     "price": 18.25,
-    "ts": 1798429431
+    "ts": 1798431258
   }
 }
