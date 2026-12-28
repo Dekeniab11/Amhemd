@@ -1,21 +1,53 @@
 {
- "ts": 1798472615,
+ "ts": 1798474422,
  "receipts": [
   {
-   "ts": 1798472263,
+   "ts": 1798474075,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Source Guava\n💰 49 جنيه بدل 75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G64NBBDZ",
+   "photo": true,
+   "message_id": 6238
+  },
+  {
+   "ts": 1798474075,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Source Guava\n💰 49 جنيه بدل 75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G64NBBDZ",
+   "photo": true,
+   "message_id": 31685
+  },
+  {
+   "ts": 1798474077,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Yareen Cantaloupe Chunks 250g\n💰 30.32 جنيه بدل 49.88\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0H879K9ZW",
+   "photo": true,
+   "message_id": 6239
+  },
+  {
+   "ts": 1798474078,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Yareen Cantaloupe Chunks 250g\n💰 30.32 جنيه بدل 49.88\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0H879K9ZW",
+   "photo": true,
+   "message_id": 31686
+  },
+  {
+   "ts": 1798474078,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 6237
+   "message_id": 6240
   },
   {
-   "ts": 1798472263,
+   "ts": 1798474079,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 31680
+   "message_id": 31687
   }
  ]
 }
