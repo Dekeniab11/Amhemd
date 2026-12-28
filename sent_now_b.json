@@ -4,12 +4,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1875,
+    "items": 1878,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52233337183",
-    "stats_written_at": 1798437119,
+    "run_id": "52235846674",
+    "stats_written_at": 1798438298,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -36,10 +36,6 @@
   "IMG_41GTn-KuB5L": {
     "price": 55,
     "ts": 1798004558
-  },
-  "TITLE_classic cookies": {
-    "price": 55,
-    "ts": 1797831765
   },
   "ASIN_B073V2N2JG": {
     "price": 81.9,
