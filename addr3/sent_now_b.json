@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2016,
+    "items": 2025,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52296421365",
-    "stats_written_at": 1798462093,
+    "run_id": "52301290111",
+    "stats_written_at": 1798463906,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -35,22 +35,6 @@
   "IMG_41GTn-KuB5L": {
     "price": 55,
     "ts": 1798004558
-  },
-  "ASIN_B073V2N2JG": {
-    "price": 81.9,
-    "ts": 1797857101
-  },
-  "PROD_B073V2N2JG": {
-    "price": 81.9,
-    "ts": 1797857101
-  },
-  "IMG_41ao8aqYaRL": {
-    "price": 81.9,
-    "ts": 1797857101
-  },
-  "TITLE_molfix baby diaper open size": {
-    "price": 81.9,
-    "ts": 1797857101
   },
   "ASIN_B0FTMHYKZ7": {
     "price": 39.99,
