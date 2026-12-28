@@ -1,21 +1,37 @@
 {
- "ts": 1798494223,
+ "ts": 1798496011,
  "receipts": [
   {
-   "ts": 1798493868,
+   "ts": 1798495657,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Agrovate Fresh Cantaloupes\n💰 36 جنيه بدل 58.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCR27BG",
+   "photo": true,
+   "message_id": 6259
+  },
+  {
+   "ts": 1798495658,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Agrovate Fresh Cantaloupes\n💰 36 جنيه بدل 58.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCR27BG",
+   "photo": true,
+   "message_id": 31747
+  },
+  {
+   "ts": 1798495659,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 6258
+   "message_id": 6260
   },
   {
-   "ts": 1798493869,
+   "ts": 1798495659,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 31743
+   "message_id": 31748
   }
  ]
 }
