@@ -1,37 +1,21 @@
 {
- "ts": 1798499561,
+ "ts": 1798501400,
  "receipts": [
   {
-   "ts": 1798499220,
+   "ts": 1798501050,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 6266
+   "message_id": 6269
   },
   {
-   "ts": 1798499221,
+   "ts": 1798501051,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 31761
-  },
-  {
-   "ts": 1798499380,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Cadbury Selections Gifting Box\n💰 89.99 جنيه بدل 150\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GDMHXQ5P",
-   "photo": true,
-   "message_id": 6268
-  },
-  {
-   "ts": 1798499381,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Cadbury Selections Gifting Box\n💰 89.99 جنيه بدل 150\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GDMHXQ5P",
-   "photo": true,
-   "message_id": 31763
+   "message_id": 31768
   }
  ]
 }
