@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2162,
+    "items": 2163,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52206179357",
-    "stats_written_at": 1798423904,
+    "run_id": "52209917230",
+    "stats_written_at": 1798425730,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -59,22 +59,6 @@
   "TITLE_classic cookies": {
     "price": 55,
     "ts": 1798002190
-  },
-  "ASIN_B0CN5MRZFC": {
-    "price": 129.15,
-    "ts": 1797818816
-  },
-  "PROD_B0CN5MRZFC": {
-    "price": 129.15,
-    "ts": 1797818816
-  },
-  "IMG_31gg6PtRViL": {
-    "price": 129.15,
-    "ts": 1797818816
-  },
-  "TITLE_kolagra hydrensa moisturizin": {
-    "price": 129.15,
-    "ts": 1797818816
   },
   "ASIN_B0FKN4XL1R": {
     "price": 28.2,
