@@ -56,22 +56,6 @@
     "price": 28.2,
     "ts": 1797885736
   },
-  "ASIN_B0B4HDF4RC": {
-    "price": 295,
-    "ts": 1797822750
-  },
-  "PROD_B0B4HDF4RC": {
-    "price": 295,
-    "ts": 1797822750
-  },
-  "IMG_31uMbJI6JmL": {
-    "price": 295,
-    "ts": 1797822750
-  },
-  "TITLE_wadi food extra virgin olive": {
-    "price": 295,
-    "ts": 1797822750
-  },
   "ASIN_B0CM1DHQMY": {
     "price": 55,
     "ts": 1797831631
@@ -803,5 +787,21 @@
   "TITLE_بسطرمة لحم بقري من فريش فارم": {
     "price": 92.5,
     "ts": 1798404136
+  },
+  "ASIN_B004712V5U": {
+    "price": 36,
+    "ts": 1798429508
+  },
+  "PROD_B004712V5U": {
+    "price": 36,
+    "ts": 1798429508
+  },
+  "IMG_31qXQ9Fq83L": {
+    "price": 36,
+    "ts": 1798429508
+  },
+  "TITLE_مشروب الطاقة باور ايد ماونتن": {
+    "price": 36,
+    "ts": 1798429508
   }
 }
