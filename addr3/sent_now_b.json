@@ -7,8 +7,8 @@
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52232948482",
-    "stats_written_at": 1798436899,
+    "run_id": "52236784280",
+    "stats_written_at": 1798438706,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -35,10 +35,6 @@
   "IMG_41GTn-KuB5L": {
     "price": 55,
     "ts": 1798004558
-  },
-  "TITLE_classic cookies": {
-    "price": 55,
-    "ts": 1797831765
   },
   "ASIN_B073V2N2JG": {
     "price": 81.9,
