@@ -1,53 +1,53 @@
 {
- "ts": 1798422615,
+ "ts": 1798424434,
  "receipts": [
   {
-   "ts": 1798422246,
+   "ts": 1798424070,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Valley Greens - Yellow Bell Pepper 500g\n💰 18.25 جنيه بدل 48\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNR1HNS",
    "photo": true,
-   "message_id": 6108
+   "message_id": 6116
   },
   {
-   "ts": 1798422246,
+   "ts": 1798424071,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Valley Greens - Yellow Bell Pepper 500g\n💰 18.25 جنيه بدل 48\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNR1HNS",
    "photo": true,
-   "message_id": 31456
+   "message_id": 31468
   },
   {
-   "ts": 1798422247,
+   "ts": 1798424072,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 6109
+   "message_id": 6117
   },
   {
-   "ts": 1798422247,
+   "ts": 1798424072,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 31457
+   "message_id": 31469
   },
   {
-   "ts": 1798422248,
+   "ts": 1798424073,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 فلفل احمر حار من اجروفيت 250 جرام، مصر\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 6110
+   "message_id": 6118
   },
   {
-   "ts": 1798422248,
+   "ts": 1798424074,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 فلفل احمر حار من اجروفيت 250 جرام، مصر\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 31458
+   "message_id": 31470
   }
  ]
 }
