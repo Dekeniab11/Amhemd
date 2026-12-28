@@ -84,9 +84,13 @@ jobs:
         run: python tg_subs.py export-env --bot carrefour
       - name: Carrefour scan group ${{ matrix.group }}
         run: |
-          # Groups are spread a minute apart so eight sessions never hit
-          # Carrefour's search page inside the same minute.
-          sleep $(( (GROUP - 1) * 7 ))
+          # Group starts are spread 30 seconds apart, so the eight sessions
+          # do not reach Carrefour's search page together. On 2026-12-28 five
+          # area-rounds in ten were lost to the anti-bot wall while the groups
+          # were 7 seconds apart; this widens the gap without touching page
+          # depth, thresholds or anything the scan itself does. The last group
+          # starts 3.5 minutes in, which still leaves the round inside its hour.
+          sleep $(( (GROUP - 1) * 30 ))
           xvfb-run -a python carrefour_radar.py scan
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
