@@ -30,19 +30,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798493869
+    "ts": 1798495659
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798493869
+    "ts": 1798495659
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798493869
+    "ts": 1798495659
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798493869
+    "ts": 1798495659
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
@@ -819,5 +819,21 @@
   "TITLE_yareen cantaloupe chunks 250": {
     "price": 30.32,
     "ts": 1798474078
+  },
+  "ASIN_B0FWCR27BG": {
+    "price": 36,
+    "ts": 1798495658
+  },
+  "PROD_B0FWCR27BG": {
+    "price": 36,
+    "ts": 1798495658
+  },
+  "IMG_21RigLkiHEL": {
+    "price": 36,
+    "ts": 1798495658
+  },
+  "TITLE_agrovate fresh cantaloupes": {
+    "price": 36,
+    "ts": 1798495658
   }
 }
