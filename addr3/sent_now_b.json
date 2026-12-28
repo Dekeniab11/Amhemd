@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1975,
+    "items": 1983,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52189158122",
-    "stats_written_at": 1798415261,
+    "run_id": "52192510129",
+    "stats_written_at": 1798417088,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -23,38 +23,6 @@
   "IMG_41MtvC2qxRL": {
     "price": 64,
     "ts": 1798368322
-  },
-  "ASIN_B0F4MYXBBW": {
-    "price": 99.99,
-    "ts": 1797810968
-  },
-  "PROD_B0F4MYXBBW": {
-    "price": 99.99,
-    "ts": 1797810968
-  },
-  "IMG_51JWMJ6zZmL": {
-    "price": 99.99,
-    "ts": 1797810968
-  },
-  "TITLE_cadbury minis chocolate bars": {
-    "price": 99.99,
-    "ts": 1797810968
-  },
-  "ASIN_B0GDMHXQ5P": {
-    "price": 89.99,
-    "ts": 1797810969
-  },
-  "PROD_B0GDMHXQ5P": {
-    "price": 89.99,
-    "ts": 1797810969
-  },
-  "IMG_41Z51iGqL-L": {
-    "price": 89.99,
-    "ts": 1797810969
-  },
-  "TITLE_cadbury selections gifting b": {
-    "price": 89.99,
-    "ts": 1797810969
   },
   "ASIN_B0CM1DHQMY": {
     "price": 55,
