@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2453,
+    "items": 2452,
     "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52354458307",
-    "stats_written_at": 1798481968,
+    "run_id": "52359762085",
+    "stats_written_at": 1798483816,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -67,22 +67,6 @@
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
     "ts": 1798163210
-  },
-  "ASIN_B07T2CBVZD": {
-    "price": 77.12,
-    "ts": 1797877091
-  },
-  "PROD_B07T2CBVZD": {
-    "price": 77.12,
-    "ts": 1797877091
-  },
-  "IMG_413ChOhn9AL": {
-    "price": 77.12,
-    "ts": 1797877091
-  },
-  "TITLE_johnson s baby conditioner g": {
-    "price": 77.12,
-    "ts": 1797877091
   },
   "ASIN_B09NW4H146": {
     "price": 165.01,
