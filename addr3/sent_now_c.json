@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2458,
-    "sent": 1,
+    "items": 2455,
+    "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52333063706",
-    "stats_written_at": 1798474838,
+    "run_id": "52338528748",
+    "stats_written_at": 1798476604,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -67,54 +67,6 @@
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
     "ts": 1798163210
-  },
-  "ASIN_B0G1ZJN3SZ": {
-    "price": 14,
-    "ts": 1797869350
-  },
-  "PROD_B0G1ZJN3SZ": {
-    "price": 14,
-    "ts": 1797869350
-  },
-  "IMG_31FSulR6bUL": {
-    "price": 14,
-    "ts": 1797869350
-  },
-  "TITLE_mafa carrot 500 gm": {
-    "price": 14,
-    "ts": 1797869350
-  },
-  "ASIN_B0H2WDBS7B": {
-    "price": 34.96,
-    "ts": 1797869676
-  },
-  "PROD_B0H2WDBS7B": {
-    "price": 34.96,
-    "ts": 1797869676
-  },
-  "IMG_41IiIdGDc1L": {
-    "price": 34.96,
-    "ts": 1797869676
-  },
-  "TITLE_mafa zucchini 1 kg": {
-    "price": 34.96,
-    "ts": 1797869676
-  },
-  "ASIN_B0FWBZ2KJ4": {
-    "price": 21,
-    "ts": 1797870015
-  },
-  "PROD_B0FWBZ2KJ4": {
-    "price": 21,
-    "ts": 1797870015
-  },
-  "IMG_51swugupBIL": {
-    "price": 21,
-    "ts": 1797870015
-  },
-  "TITLE_almarai plain 5 fat greek yo": {
-    "price": 21,
-    "ts": 1797870015
   },
   "ASIN_B07T2CBVZD": {
     "price": 77.12,
