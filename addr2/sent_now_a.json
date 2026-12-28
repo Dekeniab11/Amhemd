@@ -675,5 +675,21 @@
   "TITLE_fresh farm beef pastrami": {
     "price": 92.5,
     "ts": 1798403725
+  },
+  "ASIN_B004712V5U": {
+    "price": 36,
+    "ts": 1798439892
+  },
+  "PROD_B004712V5U": {
+    "price": 36,
+    "ts": 1798439892
+  },
+  "IMG_31qXQ9Fq83L": {
+    "price": 36,
+    "ts": 1798439892
+  },
+  "TITLE_powerade mountain blast": {
+    "price": 36,
+    "ts": 1798439892
   }
 }
