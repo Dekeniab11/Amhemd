@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2203,
+    "items": 2200,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52333063706",
-    "stats_written_at": 1798474747,
+    "run_id": "52338528748",
+    "stats_written_at": 1798476493,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -59,22 +59,6 @@
   "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
     "price": 28.2,
     "ts": 1797973963
-  },
-  "ASIN_B0H2WDBS7B": {
-    "price": 34.96,
-    "ts": 1797869573
-  },
-  "PROD_B0H2WDBS7B": {
-    "price": 34.96,
-    "ts": 1797869573
-  },
-  "IMG_41IiIdGDc1L": {
-    "price": 34.96,
-    "ts": 1797869573
-  },
-  "TITLE_mafa zucchini 1 kg": {
-    "price": 34.96,
-    "ts": 1797869573
   },
   "ASIN_B08WJMSZYJ": {
     "price": 55.76,
