@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2053,
+    "items": 2052,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52280868024",
-    "stats_written_at": 1798456286,
+    "run_id": "52285746820",
+    "stats_written_at": 1798458096,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -43,22 +43,6 @@
   "TITLE_classic cookies": {
     "price": 55,
     "ts": 1798002326
-  },
-  "ASIN_B0FX2S9ZWG": {
-    "price": 166.75,
-    "ts": 1797850956
-  },
-  "PROD_B0FX2S9ZWG": {
-    "price": 166.75,
-    "ts": 1797850956
-  },
-  "IMG_51HqzBx7NsL": {
-    "price": 166.75,
-    "ts": 1797850956
-  },
-  "TITLE_temry chicken nuggets": {
-    "price": 166.75,
-    "ts": 1797850956
   },
   "ASIN_B083PGNGWB": {
     "price": 54.99,
