@@ -30,19 +30,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798472263
+    "ts": 1798474079
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1798472263
+    "ts": 1798474079
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1798472263
+    "ts": 1798474079
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1798472263
+    "ts": 1798474079
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
@@ -819,5 +819,37 @@
   "TITLE_valley greens green bell pep": {
     "price": 20.13,
     "ts": 1798448537
+  },
+  "ASIN_B0G64NBBDZ": {
+    "price": 49,
+    "ts": 1798474075
+  },
+  "PROD_B0G64NBBDZ": {
+    "price": 49,
+    "ts": 1798474075
+  },
+  "IMG_31FVdBQnsuL": {
+    "price": 49,
+    "ts": 1798474075
+  },
+  "TITLE_fresh source guava": {
+    "price": 49,
+    "ts": 1798474075
+  },
+  "ASIN_B0H879K9ZW": {
+    "price": 30.32,
+    "ts": 1798474078
+  },
+  "PROD_B0H879K9ZW": {
+    "price": 30.32,
+    "ts": 1798474078
+  },
+  "IMG_31VvLB-01+L": {
+    "price": 30.32,
+    "ts": 1798474078
+  },
+  "TITLE_yareen cantaloupe chunks 250": {
+    "price": 30.32,
+    "ts": 1798474078
   }
 }
