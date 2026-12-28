@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2296,
+    "items": 2292,
     "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52303505316",
-    "stats_written_at": 1798464804,
+    "run_id": "52306885927",
+    "stats_written_at": 1798466009,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -80,22 +80,6 @@
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
     "ts": 1798180634
-  },
-  "ASIN_B0FWCVGVCP": {
-    "price": 68,
-    "ts": 1797860277
-  },
-  "PROD_B0FWCVGVCP": {
-    "price": 68,
-    "ts": 1797860277
-  },
-  "IMG_21bRXqxfgdL": {
-    "price": 68,
-    "ts": 1797860277
-  },
-  "TITLE_agrovate red plums": {
-    "price": 68,
-    "ts": 1797860277
   },
   "ASIN_B0G1ZJN3SZ": {
     "price": 14,
