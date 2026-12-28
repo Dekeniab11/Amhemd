@@ -1,34 +1,34 @@
 {
  "__cursor_g4_القاهرة__": {
-  "idx": 1,
-  "page": 8,
-  "ts": 1798496642.988141
+  "idx": 0,
+  "page": 6,
+  "ts": 1798499885.6531174
  },
  "__last_stats__": {
-  "ts": 1798496642,
-  "run_id": "52394552141",
-  "scanned": 8403,
-  "deals_30plus": 210,
-  "alerts_sent": 2,
+  "ts": 1798499885,
+  "run_id": "52404122922",
+  "scanned": 8657,
+  "deals_30plus": 211,
+  "alerts_sent": 0,
   "prio_alerts": 0,
   "top_discount": 55,
   "groups": 8,
   "bad_groups": [],
   "per_area": {
-   "الإسكندرية": 2687,
+   "الإسكندرية": 2673,
    "سموحة": 2495,
    "برج العرب": 2075,
-   "القاهرة": 2947,
+   "القاهرة": 2951,
    "القاهرة الجديدة": 2638,
-   "المعادي": 3123,
-   "الجيزة": 2935,
-   "الساحل الشمالي": 2603
+   "المعادي": 3126,
+   "الجيزة": 3202,
+   "الساحل الشمالي": 2598
   },
   "per_group": {
    "1": {
-    "pages": 134,
-    "seconds": 840,
-    "scanned": 2687,
+    "pages": 136,
+    "seconds": 843,
+    "scanned": 2673,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -38,8 +38,8 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 152,
-    "targets": 33,
+    "pages_tried": 153,
+    "targets": 32,
     "reloads": 6,
     "reloads_skipped": 1,
     "truncated": false,
@@ -47,8 +47,8 @@
     "targets_total": 29
    },
    "2": {
-    "pages": 120,
-    "seconds": 840,
+    "pages": 129,
+    "seconds": 843,
     "scanned": 2495,
     "sent": 0,
     "blocked": false,
@@ -59,7 +59,7 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 138,
+    "pages_tried": 147,
     "targets": 33,
     "reloads": 6,
     "reloads_skipped": 2,
@@ -69,7 +69,7 @@
    },
    "3": {
     "pages": 95,
-    "seconds": 766,
+    "seconds": 764,
     "scanned": 2075,
     "sent": 0,
     "blocked": false,
@@ -89,10 +89,10 @@
     "targets_total": 29
    },
    "4": {
-    "pages": 129,
-    "seconds": 840,
-    "scanned": 2947,
-    "sent": 2,
+    "pages": 138,
+    "seconds": 843,
+    "scanned": 2951,
+    "sent": 0,
     "blocked": false,
     "blocked_areas": [],
     "recovered_areas": [],
@@ -101,7 +101,7 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 146,
+    "pages_tried": 155,
     "targets": 33,
     "reloads": 6,
     "reloads_skipped": 1,
@@ -111,7 +111,7 @@
    },
    "5": {
     "pages": 124,
-    "seconds": 853,
+    "seconds": 811,
     "scanned": 2638,
     "sent": 0,
     "blocked": false,
@@ -132,8 +132,8 @@
    },
    "6": {
     "pages": 132,
-    "seconds": 852,
-    "scanned": 3123,
+    "seconds": 846,
+    "scanned": 3126,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -152,9 +152,30 @@
     "targets_total": 29
    },
    "7": {
-    "pages": 123,
-    "seconds": 841,
-    "scanned": 2935,
+    "pages": 129,
+    "seconds": 842,
+    "scanned": 3202,
+    "sent": 0,
+    "blocked": false,
+    "blocked_areas": [],
+    "recovered_areas": [],
+    "empty_areas": [],
+    "blank_areas": [],
+    "empty_pages": {},
+    "blocked_retries": 0,
+    "nav_failures": 0,
+    "pages_tried": 146,
+    "targets": 32,
+    "reloads": 6,
+    "reloads_skipped": 1,
+    "truncated": false,
+    "targets_walked": 29,
+    "targets_total": 29
+   },
+   "8": {
+    "pages": 120,
+    "seconds": 810,
+    "scanned": 2598,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -165,27 +186,6 @@
     "blocked_retries": 0,
     "nav_failures": 0,
     "pages_tried": 139,
-    "targets": 31,
-    "reloads": 6,
-    "reloads_skipped": 2,
-    "truncated": false,
-    "targets_walked": 29,
-    "targets_total": 29
-   },
-   "8": {
-    "pages": 121,
-    "seconds": 825,
-    "scanned": 2603,
-    "sent": 0,
-    "blocked": false,
-    "blocked_areas": [],
-    "recovered_areas": [],
-    "empty_areas": [],
-    "blank_areas": [],
-    "empty_pages": {},
-    "blocked_retries": 0,
-    "nav_failures": 0,
-    "pages_tried": 140,
     "targets": 33,
     "reloads": 6,
     "reloads_skipped": 2,
@@ -212,8 +212,8 @@
    "الأكثر طلبًا": 801,
    "ركن العروض": 216,
    "المشروبات": 420,
-   "سناكس": 504,
-   "مستلزمات الغسيل": 707,
+   "سناكس": 498,
+   "مستلزمات الغسيل": 708,
    "المناديل": 289,
    "مستلزمات الأطفال": 301,
    "زيت وسمنة": 304,
@@ -224,21 +224,21 @@
    "تونة ومعلبات": 363,
    "بسكويت وحلويات": 419,
    "منظفات": 439,
-   "السوبر ماركت (كامل)": 389,
    "المشروبات (كامل)": 390,
-   "أطعمة طازجة": 128,
+   "السوبر ماركت (كامل)": 381,
    "المخبوزات": 192,
+   "أطعمة طازجة": 128,
    "أطعمة مجمدة (كامل)": 157,
    "أغذية عضوية وحيوية": 57,
-   "مستلزمات الأطفال (كامل)": 217,
    "الجمال والعناية الشخصية": 562,
+   "مستلزمات الأطفال (كامل)": 220,
    "أدوات التنظيف المنزلية": 451,
    "منتجات ورقية": 49,
-   "أدوات مدرسية ومكتبية": 319,
+   "أدوات مدرسية ومكتبية": 322,
    "منتجات المنزل والحدائق": 588,
-   "موبيلات والكترونيات": 525,
-   "الإلكترونيات والأجهزة المنزلية": 320,
-   "ألعاب أطفال": 493,
+   "الإلكترونيات والأجهزة المنزلية": 524,
+   "موبيلات والكترونيات": 588,
+   "ألعاب أطفال": 488,
    "ملابس وحقائب": 249
   },
   "deals_by_label": {
@@ -260,12 +260,12 @@
    "الجمال والعناية الشخصية": 14,
    "مستلزمات الأطفال (كامل)": 13,
    "أدوات التنظيف المنزلية": 15,
-   "موبيلات والكترونيات": 6,
+   "موبيلات والكترونيات": 7,
    "الإلكترونيات والأجهزة المنزلية": 2
   },
   "discount_bands": {
    "30-39": 139,
-   "40-49": 59,
+   "40-49": 60,
    "50-59": 12,
    "60-69": 0,
    "70+": 0
@@ -275,33 +275,33 @@
    "سموحة": "mafegy-preferred-delivery-area=Alexandria Governorate, Egypt ; posInfo=express=703_Zone01,food=202_Zone01,nonfood=299_Zone02",
    "برج العرب": "mafegy-preferred-delivery-area=Alexandria Governorate, Egypt ; posInfo=food=206_Zone01,nonfood=299_Zone02",
    "القاهرة": "mafegy-preferred-delivery-area=Cairo Governorate, Egypt ; posInfo=express=733_Zone02,food=215_Zone03,nonfood=299_Zone15",
-   "القاهرة الجديدة": "mafegy-preferred-delivery-area=Cairo Governorate, Egypt",
+   "القاهرة الجديدة": "mafegy-preferred-delivery-area=Cairo Governorate, Egypt ; posInfo=express=222_Zone01,food=208_Zone01,nonfood=299_Zone11",
    "المعادي": "mafegy-preferred-delivery-area=Cairo Governorate, Egypt ; posInfo=food=201_Zone02,express=700_Zone02,QCOMM=700_Zone01,nonfood=299_Zone10",
    "الجيزة": "mafegy-preferred-delivery-area=Giza Governorate, Egypt ; posInfo=express=218_Zone01,food=211_Zone01,nonfood=299_Zone18",
    "الساحل الشمالي": "mafegy-preferred-delivery-area=Matrouh Governorate, Egypt ; posInfo=food=206_Zone03,nonfood=299_Zone06"
   }
  },
  "__last_send__": {
-  "ts": 1798496643,
-  "alerts_sent": 2,
+  "ts": 1798499886,
+  "alerts_sent": 0,
   "summary_ok": true,
   "receipts": [
    {
     "chat": "027",
-    "message_id": 5187,
-    "ts": 1798496643
+    "message_id": 5188,
+    "ts": 1798499886
    }
   ]
  },
  "__cursor_g1_الإسكندرية__": {
   "idx": 1,
-  "page": 6,
-  "ts": 1798496642.987753
+  "page": 20,
+  "ts": 1798499885.6526434
  },
  "__cursor_g2_سموحة__": {
-  "idx": 1,
-  "page": 3,
-  "ts": 1798496642.9878244
+  "idx": 0,
+  "page": 10,
+  "ts": 1798499885.6527338
  },
  "__cursor_g6_المعادي__": {
   "idx": 1,
@@ -310,8 +310,8 @@
  },
  "__cursor_g7_الجيزة__": {
   "idx": 0,
-  "page": 13,
-  "ts": 1798496642.9883468
+  "page": 15,
+  "ts": 1798499885.6534207
  },
  "__cursor_g8_الساحل الشمالي__": {
   "idx": 1,
