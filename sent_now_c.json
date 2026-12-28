@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2283,
+    "items": 2289,
     "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52280855479",
-    "stats_written_at": 1798456407,
+    "run_id": "52284144263",
+    "stats_written_at": 1798457616,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -80,22 +80,6 @@
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
     "ts": 1798180634
-  },
-  "ASIN_B0FX2S9ZWG": {
-    "price": 166.75,
-    "ts": 1797851144
-  },
-  "PROD_B0FX2S9ZWG": {
-    "price": 166.75,
-    "ts": 1797851144
-  },
-  "IMG_51HqzBx7NsL": {
-    "price": 166.75,
-    "ts": 1797851144
-  },
-  "TITLE_temry chicken nuggets": {
-    "price": 166.75,
-    "ts": 1797851144
   },
   "ASIN_B0FWCVGVCP": {
     "price": 68,
