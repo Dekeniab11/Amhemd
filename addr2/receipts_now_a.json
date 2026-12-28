@@ -1,21 +1,4 @@
 {
- "ts": 1798440138,
- "receipts": [
-  {
-   "ts": 1798439892,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 49% في أمازون ناو\n📦 Powerade Mountain Blast\n💰 36 جنيه بدل 70\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B004712V5U",
-   "photo": true,
-   "message_id": 6181
-  },
-  {
-   "ts": 1798439892,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 49% في أمازون ناو\n📦 Powerade Mountain Blast\n💰 36 جنيه بدل 70\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B004712V5U",
-   "photo": true,
-   "message_id": 31563
-  }
- ]
+ "ts": 1798441934,
+ "receipts": []
 }
