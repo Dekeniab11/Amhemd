@@ -1,69 +1,53 @@
 {
- "ts": 1798449225,
+ "ts": 1798451038,
  "receipts": [
   {
-   "ts": 1798448537,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Green Bell Pepper 500g\n💰 20.13 جنيه بدل 33\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNQ35QS",
-   "photo": true,
-   "message_id": 6202
-  },
-  {
-   "ts": 1798448537,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Valley Greens - Green Bell Pepper 500g\n💰 20.13 جنيه بدل 33\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNQ35QS",
-   "photo": true,
-   "message_id": 31600
-  },
-  {
-   "ts": 1798448863,
+   "ts": 1798450679,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 6203
+   "message_id": 6206
   },
   {
-   "ts": 1798448865,
+   "ts": 1798450679,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 31601
+   "message_id": 31608
   },
   {
-   "ts": 1798448866,
+   "ts": 1798450680,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 6204
+   "message_id": 6207
   },
   {
-   "ts": 1798448867,
+   "ts": 1798450681,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 31602
+   "message_id": 31609
   },
   {
-   "ts": 1798448868,
+   "ts": 1798450682,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Agrovate Cherry Tomatoes\n💰 39.5 جنيه بدل 99.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTW563",
    "photo": true,
-   "message_id": 6205
+   "message_id": 6208
   },
   {
-   "ts": 1798448869,
+   "ts": 1798450682,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 60% في أمازون ناو 🔁\n📦 Agrovate Cherry Tomatoes\n💰 39.5 جنيه بدل 99.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCTW563",
    "photo": true,
-   "message_id": 31603
+   "message_id": 31610
   }
  ]
 }
