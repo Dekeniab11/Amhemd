@@ -5,9 +5,9 @@
   "ts": 1798514158.9124703
  },
  "__last_stats__": {
-  "ts": 1798514158,
-  "run_id": "52437450621",
-  "scanned": 8632,
+  "ts": 1798517752,
+  "run_id": "52445277161",
+  "scanned": 8644,
   "deals_30plus": 212,
   "alerts_sent": 0,
   "prio_alerts": 0,
@@ -18,16 +18,16 @@
    "الإسكندرية": 2660,
    "سموحة": 2504,
    "برج العرب": 2068,
-   "القاهرة": 2954,
+   "القاهرة": 2946,
    "القاهرة الجديدة": 2659,
-   "المعادي": 3132,
-   "الجيزة": 3203,
-   "الساحل الشمالي": 2580
+   "المعادي": 3135,
+   "الجيزة": 3212,
+   "الساحل الشمالي": 2598
   },
   "per_group": {
    "1": {
-    "pages": 150,
-    "seconds": 844,
+    "pages": 139,
+    "seconds": 843,
     "scanned": 2660,
     "sent": 0,
     "blocked": false,
@@ -38,7 +38,7 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 168,
+    "pages_tried": 157,
     "targets": 33,
     "reloads": 6,
     "reloads_skipped": 1,
@@ -48,7 +48,7 @@
    },
    "2": {
     "pages": 130,
-    "seconds": 828,
+    "seconds": 848,
     "scanned": 2504,
     "sent": 0,
     "blocked": false,
@@ -68,8 +68,8 @@
     "targets_total": 29
    },
    "3": {
-    "pages": 95,
-    "seconds": 737,
+    "pages": 97,
+    "seconds": 750,
     "scanned": 2068,
     "sent": 0,
     "blocked": false,
@@ -80,7 +80,7 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 114,
+    "pages_tried": 116,
     "targets": 33,
     "reloads": 6,
     "reloads_skipped": 3,
@@ -89,9 +89,9 @@
     "targets_total": 29
    },
    "4": {
-    "pages": 138,
-    "seconds": 842,
-    "scanned": 2954,
+    "pages": 131,
+    "seconds": 814,
+    "scanned": 2946,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -101,7 +101,7 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 155,
+    "pages_tried": 149,
     "targets": 33,
     "reloads": 6,
     "reloads_skipped": 1,
@@ -111,7 +111,7 @@
    },
    "5": {
     "pages": 125,
-    "seconds": 791,
+    "seconds": 788,
     "scanned": 2659,
     "sent": 0,
     "blocked": false,
@@ -131,9 +131,9 @@
     "targets_total": 29
    },
    "6": {
-    "pages": 139,
-    "seconds": 842,
-    "scanned": 3132,
+    "pages": 127,
+    "seconds": 843,
+    "scanned": 3135,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -143,7 +143,7 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 157,
+    "pages_tried": 145,
     "targets": 33,
     "reloads": 6,
     "reloads_skipped": 2,
@@ -152,9 +152,9 @@
     "targets_total": 29
    },
    "7": {
-    "pages": 143,
-    "seconds": 841,
-    "scanned": 3203,
+    "pages": 141,
+    "seconds": 842,
+    "scanned": 3212,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -164,7 +164,7 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 161,
+    "pages_tried": 159,
     "targets": 33,
     "reloads": 6,
     "reloads_skipped": 1,
@@ -173,9 +173,9 @@
     "targets_total": 29
    },
    "8": {
-    "pages": 120,
-    "seconds": 796,
-    "scanned": 2580,
+    "pages": 127,
+    "seconds": 840,
+    "scanned": 2598,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -185,7 +185,7 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 139,
+    "pages_tried": 145,
     "targets": 33,
     "reloads": 6,
     "reloads_skipped": 2,
@@ -211,7 +211,7 @@
    "أفضل سعر": 319,
    "الأكثر طلبًا": 798,
    "ركن العروض": 221,
-   "المشروبات": 411,
+   "المشروبات": 422,
    "سناكس": 497,
    "مستلزمات الغسيل": 706,
    "المناديل": 286,
@@ -219,27 +219,27 @@
    "زيت وسمنة": 305,
    "أرز ومكرونة": 413,
    "سكر": 407,
-   "قهوة وشاي": 13,
+   "قهوة وشاي": 12,
    "مياه وعصير": 335,
    "تونة ومعلبات": 364,
    "بسكويت وحلويات": 417,
    "منظفات": 440,
-   "السوبر ماركت (كامل)": 375,
    "المشروبات (كامل)": 392,
+   "السوبر ماركت (كامل)": 375,
    "أطعمة طازجة": 126,
    "المخبوزات": 194,
    "أطعمة مجمدة (كامل)": 155,
    "أغذية عضوية وحيوية": 56,
-   "مستلزمات الأطفال (كامل)": 218,
    "الجمال والعناية الشخصية": 561,
+   "مستلزمات الأطفال (كامل)": 210,
    "أدوات التنظيف المنزلية": 451,
    "منتجات ورقية": 48,
+   "أدوات مدرسية ومكتبية": 320,
    "منتجات المنزل والحدائق": 588,
-   "أدوات مدرسية ومكتبية": 317,
+   "موبيلات والكترونيات": 586,
    "الإلكترونيات والأجهزة المنزلية": 524,
-   "موبيلات والكترونيات": 587,
-   "ألعاب أطفال": 476,
-   "ملابس وحقائب": 247
+   "ألعاب أطفال": 495,
+   "ملابس وحقائب": 246
   },
   "deals_by_label": {
    "جبنة": 4,
@@ -283,21 +283,21 @@
   }
  },
  "__last_send__": {
-  "ts": 1798514159,
+  "ts": 1798517752,
   "alerts_sent": 0,
   "summary_ok": true,
   "receipts": [
    {
     "chat": "027",
-    "message_id": 5193,
-    "ts": 1798514159
+    "message_id": 5194,
+    "ts": 1798517752
    }
   ]
  },
  "__cursor_g1_الإسكندرية__": {
-  "idx": 1,
-  "page": 10,
-  "ts": 1798514158.911975
+  "idx": 0,
+  "page": 6,
+  "ts": 1798517752.1541634
  },
  "__cursor_g2_سموحة__": {
   "idx": 0,
@@ -305,19 +305,19 @@
   "ts": 1798506970.0200148
  },
  "__cursor_g6_المعادي__": {
-  "idx": 1,
-  "page": 8,
-  "ts": 1798514158.9126651
+  "idx": 0,
+  "page": 2,
+  "ts": 1798517752.155005
  },
  "__cursor_g7_الجيزة__": {
-  "idx": 1,
-  "page": 14,
-  "ts": 1798514158.9127624
+  "idx": 0,
+  "page": 4,
+  "ts": 1798517752.1551652
  },
  "__cursor_g8_الساحل الشمالي__": {
-  "idx": 1,
-  "page": 20,
-  "ts": 1798467371.5782344
+  "idx": 0,
+  "page": 5,
+  "ts": 1798517752.1552718
  },
  "687119": {
   "discount": 50,
