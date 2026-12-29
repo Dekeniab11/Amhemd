@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2158,
+    "items": 2156,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52612680414",
-    "stats_written_at": 1798578728,
+    "run_id": "52617891048",
+    "stats_written_at": 1798580561,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -91,22 +91,6 @@
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
     "ts": 1798213315
-  },
-  "ASIN_B0G1ZL42K8": {
-    "price": 30.75,
-    "ts": 1797973302
-  },
-  "PROD_B0G1ZL42K8": {
-    "price": 30.75,
-    "ts": 1797973302
-  },
-  "IMG_41lRgFChKgL": {
-    "price": 30.75,
-    "ts": 1797973302
-  },
-  "TITLE_mafa golden oniona": {
-    "price": 30.75,
-    "ts": 1797973302
   },
   "ASIN_B08WJNHQYV": {
     "price": 17,
