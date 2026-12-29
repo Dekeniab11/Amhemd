@@ -447,5 +447,37 @@
   "TITLE_corona milk hazelnut chocola": {
     "price": 72.45,
     "ts": 1798513496
+  },
+  "ASIN_B0FSKZ78BL": {
+    "price": 89.99,
+    "ts": 1798540492
+  },
+  "PROD_B0FSKZ78BL": {
+    "price": 89.99,
+    "ts": 1798540492
+  },
+  "IMG_41Qi19HENxL": {
+    "price": 89.99,
+    "ts": 1798540492
+  },
+  "TITLE_شوكولاتة باللوز ديري ميلك من": {
+    "price": 89.99,
+    "ts": 1798540492
+  },
+  "ASIN_B0FSKXJ1FM": {
+    "price": 89.99,
+    "ts": 1798540493
+  },
+  "PROD_B0FSKXJ1FM": {
+    "price": 89.99,
+    "ts": 1798540493
+  },
+  "IMG_41P2YKy1IHL": {
+    "price": 89.99,
+    "ts": 1798540493
+  },
+  "TITLE_قالب شوكولاتة بالبندق ديري م": {
+    "price": 89.99,
+    "ts": 1798540493
   }
 }
