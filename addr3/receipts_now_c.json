@@ -1,21 +1,37 @@
 {
- "ts": 1798559421,
+ "ts": 1798561174,
  "receipts": [
   {
-   "ts": 1798559054,
+   "ts": 1798560531,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Valley Greens - Carrot 1kg\n💰 35.7 جنيه بدل 56\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNDYJR1",
+   "photo": true,
+   "message_id": 6324
+  },
+  {
+   "ts": 1798560532,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Valley Greens - Carrot 1kg\n💰 35.7 جنيه بدل 56\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNDYJR1",
+   "photo": true,
+   "message_id": 31938
+  },
+  {
+   "ts": 1798560819,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 6321
+   "message_id": 6326
   },
   {
-   "ts": 1798559055,
+   "ts": 1798560820,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ",
    "photo": true,
-   "message_id": 31933
+   "message_id": 31941
   }
  ]
 }
