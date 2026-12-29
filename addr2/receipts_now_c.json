@@ -1,4 +1,21 @@
 {
- "ts": 1798523224,
- "receipts": []
+ "ts": 1798524820,
+ "receipts": [
+  {
+   "ts": 1798524611,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Delimore Turkey Hotdogs\n💰 175 جنيه بدل 350\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FZTZJDJ1",
+   "photo": true,
+   "message_id": 6287
+  },
+  {
+   "ts": 1798524612,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Delimore Turkey Hotdogs\n💰 175 جنيه بدل 350\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FZTZJDJ1",
+   "photo": true,
+   "message_id": 31831
+  }
+ ]
 }
