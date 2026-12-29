@@ -1,21 +1,4 @@
 {
- "ts": 1798513894,
- "receipts": [
-  {
-   "ts": 1798513419,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 77% في أمازون ناو\n📦 Corona Milk Hazelnut Chocolate Stevia\n💰 72.45 جنيه بدل 311\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0F3WB32D1",
-   "photo": true,
-   "message_id": 6280
-  },
-  {
-   "ts": 1798513420,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 77% في أمازون ناو\n📦 Corona Milk Hazelnut Chocolate Stevia\n💰 72.45 جنيه بدل 311\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0F3WB32D1",
-   "photo": true,
-   "message_id": 31803
-  }
- ]
+ "ts": 1798515736,
+ "receipts": []
 }
