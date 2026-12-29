@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1992,
+    "items": 1962,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52576606356",
-    "stats_written_at": 1798566501,
+    "run_id": "52582010754",
+    "stats_written_at": 1798568271,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -35,38 +35,6 @@
   "IMG_41GTn-KuB5L": {
     "price": 55,
     "ts": 1798004558
-  },
-  "ASIN_B09MKDQKCN": {
-    "price": 329.78,
-    "ts": 1797961525
-  },
-  "PROD_B09MKDQKCN": {
-    "price": 329.78,
-    "ts": 1797961525
-  },
-  "IMG_41pZsQMeA1L": {
-    "price": 329.78,
-    "ts": 1797961525
-  },
-  "TITLE_هيرو بيبي نيوتراسينس 2 400 ج": {
-    "price": 329.78,
-    "ts": 1797961525
-  },
-  "ASIN_B07T2CBVZD": {
-    "price": 77.12,
-    "ts": 1797961526
-  },
-  "PROD_B07T2CBVZD": {
-    "price": 77.12,
-    "ts": 1797961526
-  },
-  "IMG_413ChOhn9AL": {
-    "price": 77.12,
-    "ts": 1797961526
-  },
-  "TITLE_بلسم للاطفال من جونسون 300 م": {
-    "price": 77.12,
-    "ts": 1797961526
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
