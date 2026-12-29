@@ -851,5 +851,21 @@
   "TITLE_fresh source mixed pepper": {
     "price": 35,
     "ts": 1798560425
+  },
+  "ASIN_B0FWK3H1K7": {
+    "price": 73.5,
+    "ts": 1798560570
+  },
+  "PROD_B0FWK3H1K7": {
+    "price": 73.5,
+    "ts": 1798560570
+  },
+  "IMG_41UpKmcm1YL": {
+    "price": 73.5,
+    "ts": 1798560570
+  },
+  "TITLE_shahd meal chicken": {
+    "price": 73.5,
+    "ts": 1798560570
   }
 }
