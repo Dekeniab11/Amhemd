@@ -1316,7 +1316,7 @@ def main():
                                 final_link = it["href"]
                             else:
                                 final_link = f"https://www.amazon.eg/s?k={urllib.parse.quote_plus(title_str)}"
- final_link = with_affiliate_tag(final_link)
+                                final_link = with_affiliate_tag(final_link)
 
                             if not claim_24h_cooldown(asin):
                                 cached_skip_cnt += 1
@@ -1356,7 +1356,7 @@ def main():
                             if send_telegram_deal(caption, img_url=img_url, buttons=buttons):
                                 record_deal_keys(sent_deals, candidate_keys, curr_p)
                                 sent_now_cnt += 1
- print(f"SENT LINK: {final_link}")
+                                print(f"SENT LINK: {final_link}")
                                 time.sleep(0.4)
                         else:
                             cached_skip_cnt += 1
