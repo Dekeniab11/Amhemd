@@ -86,6 +86,11 @@ STATE_FILE = "sent_amazon_electronics.json"
 BASE = "https://www.amazon.eg"
 SEARCH = BASE + "/s?i={alias}&language=ar_AE"
 ENTRY_ALIAS = "electronics"
+# amazon.eg renders its Today's Deals page in full for a plain browser, while the
+# department browse pages (/b?node=) only paint carousels and the search pages
+# answer with an error page. So the deals page is the catalogue this radar walks,
+# with its own department filters as the sections.
+DEALS_URL = BASE + "/gp/goldbox?language=ar_AE"
 
 # Section thresholds he set by name, matched against the label the site shows.
 # Anything not matched takes DEFAULT_MIN_DISCOUNT.
@@ -417,69 +422,76 @@ def section_links(page):
     return out
 
 
-def discover_sections(page):
-    """The electronics departments the site itself lists.
+def dismiss_interstitial(page):
+    """amazon.eg sometimes answers with a "continue shopping" wall first."""
+    try:
+        btn = page.query_selector(
+            'button[name="continue"], input[name="continue"], '
+            'form[action*="continue"] input[type="submit"], '
+            'button:has-text("متابعة التسوق"), button:has-text("Continue shopping")'
+        )
+        if btn:
+            btn.click()
+            page.wait_for_timeout(2000)
+            return True
+    except Exception:
+        pass
+    return False
 
-    The search page carries a left-hand department tree for the category it is
-    showing, so that tree is the section list. When it is missing the top nav
-    is filtered down to the electronics departments, and when even that fails
-    the built-in list is used.
-    """
-    url = SEARCH.format(alias=ENTRY_ALIAS)
+
+def open_deals(page, url):
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=45000)
     except Exception as exc:
-        log("DISCOVER: could not open %s (%s)" % (url, type(exc).__name__))
-        return []
+        log("OPEN: %s failed (%s)" % (url, type(exc).__name__))
+        return False
+    if dismiss_interstitial(page):
+        log("OPEN: cleared the continue-shopping wall")
     if "/ap/signin" in (page.url or ""):
-        log("DISCOVER: bounced to sign-in, cookies need renewing")
-        return []
+        log("OPEN: bounced to sign-in, cookies need renewing")
+        return False
+    return True
 
-    tree = []
+
+def discover_sections(page):
+    """The deals page's own department filters are the section list."""
+    if not open_deals(page, DEALS_URL):
+        return []
     try:
-        tree = page.evaluate(
+        page.wait_for_selector('div[data-asin]', timeout=12000)
+    except Exception:
+        pass
+    try:
+        links = page.evaluate(
             """
-            () => Array.from(document.querySelectorAll(
-                '#departments a, #departments-refinement a, [data-testid="departments"] a'))
+            () => Array.from(document.querySelectorAll('a[href]'))
               .map(a => ({href: a.getAttribute('href') || '',
                           label: (a.innerText || '').trim().replace(/\\s+/g, ' ')}))
-              .filter(x => x.label && x.label.length <= 60)
+              .filter(x => x.label && x.label.length <= 40 &&
+                           (x.href.indexOf('goldbox') >= 0 || x.href.indexOf('deals') >= 0 ||
+                            x.href.indexOf('node=') >= 0))
             """
-        ) or []
-    except Exception:
-        tree = []
-    log("DISCOVER: %d links in the department tree" % len(tree))
-
+        )
+    except Exception as exc:
+        log("DISCOVER: filter read failed (%s)" % type(exc).__name__)
+        return []
     found = []
     seen = set()
-    if len(tree) >= 3:
-        for item in tree:
-            href = item.get("href") or ""
-            label = item.get("label") or ""
-            if not href.startswith("/"):
-                continue
-            if "/s?i=" in href:
-                alias = urllib.parse.parse_qs(urllib.parse.urlsplit(href).query).get("i", [""])[0]
-                key = "i:" + alias
-                target = SEARCH.format(alias=alias) if alias else ""
-            elif "node=" in href:
-                node = urllib.parse.parse_qs(urllib.parse.urlsplit(href).query).get("node", [""])[0]
-                key = "node:" + node
-                target = BASE + "/s?rh=n%%3A%s&language=ar_AE" % node if node else ""
-            else:
-                continue
-            if not target or key in seen:
-                continue
-            seen.add(key)
-            found.append((label, target))
-    if not found:
-        log("DISCOVER: no department tree, falling back to the electronics top nav")
-        for label, key, target in section_links(page):
-            if key in seen or not looks_electronics(label):
-                continue
-            seen.add(key)
-            found.append((label, target))
-    log("DISCOVER: %d sections selected" % len(found))
+    for item in links or []:
+        href = item.get("href") or ""
+        label = item.get("label") or ""
+        if not href:
+            continue
+        url = href if href.startswith("http") else BASE + href
+        key = url.split("&ref_")[0].split("?ref_")[0]
+        if key in seen:
+            continue
+        seen.add(key)
+        found.append((label, url))
+    log("DISCOVER: %d department filters on the deals page" % len(found))
+    if len(found) < 3:
+        log("DISCOVER: too few filters, scanning the deals page itself")
+        found = [("كل العروض", DEALS_URL)]
     return found
 
 
@@ -568,13 +580,7 @@ def run():
                 if time.time() - started > MAX_RUN_SECONDS:
                     break
                 page_url = url + ("&page=%d" % page_no if page_no > 1 else "")
-                try:
-                    page.goto(page_url, wait_until="domcontentloaded", timeout=45000)
-                except Exception as exc:
-                    log("SECTION %s page %d: load failed (%s)" % (label, page_no, type(exc).__name__))
-                    break
-                if "/ap/signin" in (page.url or ""):
-                    log("SECTION %s: bounced to sign-in, cookies need renewing" % label)
+                if not open_deals(page, page_url):
                     break
                 try:
                     page.wait_for_selector(
