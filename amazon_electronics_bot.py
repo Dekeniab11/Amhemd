@@ -351,18 +351,24 @@ def read_cards(page):
         return []
 
 
-def discover_sections(page):
-    """The site's own department tree, so every electronics section is covered."""
-    url = SEARCH.format(alias=ENTRY_ALIAS)
-    found = []
-    try:
-        page.goto(url, wait_until="domcontentloaded", timeout=45000)
-    except Exception as exc:
-        log("DISCOVER: could not open %s (%s)" % (url, type(exc).__name__))
-        return found
-    if "/ap/signin" in (page.url or ""):
-        log("DISCOVER: bounced to sign-in, cookies need renewing")
-        return found
+ELECTRONICS_HINTS = (
+    "mobile", "phone", "electronic", "computer", "laptop", "tablet", "appliance",
+    "headphone", "camera", "video game", "videogame", "wearable", "smart", "tv",
+    "television", "pc", "monitor", "printer", "network", "audio", "speaker",
+    "power", "kitchen", "console", "gaming", "storage", "accessor",
+    "موبايل", "هاتف", "إلكترون", "الكترون", "كمبيوتر", "لاب توب", "تابلت",
+    "أجهزة", "اجهزة", "سماع", "كاميرا", "ألعاب", "العاب", "ساعة", "تلفزي",
+    "شاش", "طابع", "شبك", "صوت", "مطبخ", "منزل",
+)
+
+
+def looks_electronics(label):
+    low = (label or "").lower()
+    return any(h in low for h in ELECTRONICS_HINTS)
+
+
+def section_links(page):
+    """Every /s?i= or ?node= link on the page, as (label, url)."""
     try:
         links = page.evaluate(
             """
@@ -374,8 +380,8 @@ def discover_sections(page):
         )
     except Exception as exc:
         log("DISCOVER: nav read failed (%s)" % type(exc).__name__)
-        return found
-    seen = set()
+        return []
+    out = []
     for item in links or []:
         href = item.get("href") or ""
         label = item.get("label") or ""
@@ -383,20 +389,98 @@ def discover_sections(page):
             continue
         if "/s?i=" in href:
             alias = urllib.parse.parse_qs(urllib.parse.urlsplit(href).query).get("i", [""])[0]
-            key = "i:" + alias
-            target = SEARCH.format(alias=alias) if alias else ""
+            if not alias:
+                continue
+            out.append((label, "i:" + alias, SEARCH.format(alias=alias)))
         elif "node=" in href:
             node = urllib.parse.parse_qs(urllib.parse.urlsplit(href).query).get("node", [""])[0]
-            key = "node:" + node
-            target = BASE + "/s?node=%s&language=ar_AE" % node if node else ""
-        else:
-            continue
-        if not target or key in seen:
-            continue
-        seen.add(key)
-        found.append((label, target))
-    log("DISCOVER: %d sections read from the site" % len(found))
+            if not node:
+                continue
+            out.append((label, "node:" + node, BASE + "/s?node=%s&language=ar_AE" % node))
+    return out
+
+
+def discover_sections(page):
+    """The electronics departments the site itself lists.
+
+    The search page carries a left-hand department tree for the category it is
+    showing, so that tree is the section list. When it is missing the top nav
+    is filtered down to the electronics departments, and when even that fails
+    the built-in list is used.
+    """
+    url = SEARCH.format(alias=ENTRY_ALIAS)
+    try:
+        page.goto(url, wait_until="domcontentloaded", timeout=45000)
+    except Exception as exc:
+        log("DISCOVER: could not open %s (%s)" % (url, type(exc).__name__))
+        return []
+    if "/ap/signin" in (page.url or ""):
+        log("DISCOVER: bounced to sign-in, cookies need renewing")
+        return []
+
+    tree = []
+    try:
+        tree = page.evaluate(
+            """
+            () => Array.from(document.querySelectorAll(
+                '#departments a, #departments-refinement a, [data-testid="departments"] a'))
+              .map(a => ({href: a.getAttribute('href') || '',
+                          label: (a.innerText || '').trim().replace(/\\s+/g, ' ')}))
+              .filter(x => x.label && x.label.length <= 60)
+            """
+        ) or []
+    except Exception:
+        tree = []
+    log("DISCOVER: %d links in the department tree" % len(tree))
+
+    found = []
+    seen = set()
+    if len(tree) >= 3:
+        for item in tree:
+            href = item.get("href") or ""
+            label = item.get("label") or ""
+            if not href.startswith("/"):
+                continue
+            if "/s?i=" in href:
+                alias = urllib.parse.parse_qs(urllib.parse.urlsplit(href).query).get("i", [""])[0]
+                key = "i:" + alias
+                target = SEARCH.format(alias=alias) if alias else ""
+            elif "node=" in href:
+                node = urllib.parse.parse_qs(urllib.parse.urlsplit(href).query).get("node", [""])[0]
+                key = "node:" + node
+                target = BASE + "/s?node=%s&language=ar_AE" % node if node else ""
+            else:
+                continue
+            if not target or key in seen:
+                continue
+            seen.add(key)
+            found.append((label, target))
+    if not found:
+        log("DISCOVER: no department tree, falling back to the electronics top nav")
+        for label, key, target in section_links(page):
+            if key in seen or not looks_electronics(label):
+                continue
+            seen.add(key)
+            found.append((label, target))
+    log("DISCOVER: %d sections selected" % len(found))
     return found
+
+
+def page_facts(page):
+    try:
+        return page.evaluate(
+            """
+            () => ({
+              title: document.title || '',
+              url: location.href || '',
+              asins: document.querySelectorAll('div[data-asin]').length,
+              results: document.querySelectorAll('div[data-asin][data-component-type="s-search-result"]').length,
+              body: (document.body ? (document.body.innerText || '').slice(0, 180).replace(/\\s+/g, ' ') : '')
+            })
+            """
+        )
+    except Exception as exc:
+        return {"error": type(exc).__name__}
 
 
 # -------------------------------------------------------------------- main
@@ -417,6 +501,16 @@ def run():
     cookies = parse_cookies(COOKIES_RAW)
     log("COOKIES: %d amazon.eg cookies loaded" % len(cookies))
     log("TARGETS: offers -> %d, summary -> %d" % (len(offer_targets()), len(summary_targets())))
+    if TELEGRAM_TOKEN:
+        try:
+            me = requests.get(
+                "https://api.telegram.org/bot%s/getMe" % TELEGRAM_TOKEN, timeout=20
+            ).json()
+            log("BOT: @%s" % ((me.get("result") or {}).get("username") or "unknown"))
+        except Exception as exc:
+            log("BOT: getMe failed (%s)" % type(exc).__name__)
+    else:
+        log("BOT: no token in AMAZON_TELEGRAM_TOKEN")
 
     with sync_playwright() as pw:
         browser = pw.chromium.launch(
@@ -465,10 +559,17 @@ def run():
                 if "/ap/signin" in (page.url or ""):
                     log("SECTION %s: bounced to sign-in, cookies need renewing" % label)
                     break
+                try:
+                    page.wait_for_selector('div[data-asin]', timeout=8000)
+                except Exception:
+                    pass
                 cards = read_cards(page)
                 if not cards:
                     if page_no == 1:
-                        log("SECTION %s: no product cards on the page" % label)
+                        facts = page_facts(page)
+                        log("SECTION %s: no cards | title=%r | url=%s | asin_divs=%s | result_cards=%s | text=%r"
+                            % (label, facts.get("title", ""), facts.get("url", ""),
+                               facts.get("asins"), facts.get("results"), facts.get("body", "")))
                     break
                 for card in cards:
                     asin = (card.get("asin") or "").strip()
@@ -546,9 +647,10 @@ def run():
         top_discount,
         int((time.time() - started) / 60),
     )
-    if not section_report:
-        summary += "\n⚠️ الجولة ما قرتش أي قسم"
-    send_text(summary, summary_targets())
+    if checked == 0:
+        log("WARNING: nothing was read this round, no message sent")
+    else:
+        send_text(summary, summary_targets())
     log(summary)
     if sample_link:
         log("SAMPLE TAGGED LINK: %s" % sample_link)
