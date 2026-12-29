@@ -90,7 +90,7 @@ jobs:
           # were 7 seconds apart; this widens the gap without touching page
           # depth, thresholds or anything the scan itself does. The last group
           # starts 3.5 minutes in, which still leaves the round inside its hour.
-          sleep $(( (GROUP - 1) * 30 ))
+          sleep $(( (GROUP - 1) * 7 ))
           xvfb-run -a python carrefour_radar.py scan
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
