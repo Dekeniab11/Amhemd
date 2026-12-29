@@ -4,12 +4,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2124,
+    "items": 2123,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52562324689",
-    "stats_written_at": 1798561989,
+    "run_id": "52566057152",
+    "stats_written_at": 1798563172,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -76,10 +76,6 @@
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
     "ts": 1798179095
-  },
-  "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
-    "price": 28.2,
-    "ts": 1797957560
   },
   "ASIN_B0BH8DJ8J4": {
     "price": 161.88,
