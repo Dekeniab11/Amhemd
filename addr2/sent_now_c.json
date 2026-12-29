@@ -80,38 +80,6 @@
     "price": 76,
     "ts": 1798549670
   },
-  "ASIN_B0F8JGNHST": {
-    "price": 172.5,
-    "ts": 1797954075
-  },
-  "PROD_B0F8JGNHST": {
-    "price": 172.5,
-    "ts": 1797954075
-  },
-  "IMG_41gu4xPGS7L": {
-    "price": 172.5,
-    "ts": 1797954075
-  },
-  "TITLE_velveta automatic laundry ge": {
-    "price": 172.5,
-    "ts": 1797954075
-  },
-  "ASIN_B0FXH2PZ4Q": {
-    "price": 25.2,
-    "ts": 1797954099
-  },
-  "PROD_B0FXH2PZ4Q": {
-    "price": 25.2,
-    "ts": 1797954099
-  },
-  "IMG_216OADOxwEL": {
-    "price": 25.2,
-    "ts": 1797954099
-  },
-  "TITLE_waterkind electrolyte sparkl": {
-    "price": 25.2,
-    "ts": 1797954099
-  },
   "ASIN_B0FY2TYKZT": {
     "price": 89.07,
     "ts": 1797955505
@@ -867,5 +835,21 @@
   "TITLE_delimore turkey hotdogs": {
     "price": 175,
     "ts": 1798524612
+  },
+  "ASIN_B0G648P62J": {
+    "price": 35,
+    "ts": 1798560425
+  },
+  "PROD_B0G648P62J": {
+    "price": 35,
+    "ts": 1798560425
+  },
+  "IMG_31NRexrcepL": {
+    "price": 35,
+    "ts": 1798560425
+  },
+  "TITLE_fresh source mixed pepper": {
+    "price": 35,
+    "ts": 1798560425
   }
 }
