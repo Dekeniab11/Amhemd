@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2223,
+    "items": 2173,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52537546472",
-    "stats_written_at": 1798553926,
+    "run_id": "52543036072",
+    "stats_written_at": 1798555714,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -39,22 +39,6 @@
   "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
     "price": 28.2,
     "ts": 1797973963
-  },
-  "ASIN_B09SLDJS9H": {
-    "price": 697.24,
-    "ts": 1797948878
-  },
-  "PROD_B09SLDJS9H": {
-    "price": 697.24,
-    "ts": 1797948878
-  },
-  "IMG_31cLsrXTYmL": {
-    "price": 697.24,
-    "ts": 1797948878
-  },
-  "TITLE_لاروش بوزيه أنثيليوس يو في م": {
-    "price": 697.24,
-    "ts": 1797948878
   },
   "ASIN_B09MKDQKCN": {
     "price": 329.78,
