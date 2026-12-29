@@ -3,30 +3,14 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2227,
+    "items": 2226,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52461686195",
-    "stats_written_at": 1798525102,
+    "run_id": "52465802876",
+    "stats_written_at": 1798526941,
     "stats_source": "bot",
     "area": "الجيزة"
-  },
-  "ASIN_B0FWCY234L": {
-    "price": 13.5,
-    "ts": 1797919814
-  },
-  "PROD_B0FWCY234L": {
-    "price": 13.5,
-    "ts": 1797919814
-  },
-  "IMG_21v4OhS2glL": {
-    "price": 13.5,
-    "ts": 1797919814
-  },
-  "TITLE_agrovate fresh lemons": {
-    "price": 13.5,
-    "ts": 1797919814
   },
   "ASIN_B0FWCD6MVF": {
     "price": 108.5,
@@ -55,22 +39,6 @@
   "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
     "price": 28.2,
     "ts": 1797973963
-  },
-  "ASIN_B08WJMSZYJ": {
-    "price": 55.76,
-    "ts": 1797919728
-  },
-  "PROD_B08WJMSZYJ": {
-    "price": 55.76,
-    "ts": 1797919728
-  },
-  "IMG_3190gFAuqML": {
-    "price": 55.76,
-    "ts": 1797919728
-  },
-  "TITLE_bobana natural mud mask 400 ": {
-    "price": 55.76,
-    "ts": 1797919728
   },
   "ASIN_B0G1HK3PPN": {
     "price": 59.84,
