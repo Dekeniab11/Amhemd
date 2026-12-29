@@ -44,54 +44,6 @@
     "price": 55,
     "ts": 1798002326
   },
-  "ASIN_B08WJMNDNB": {
-    "price": 212.86,
-    "ts": 1797961119
-  },
-  "PROD_B08WJMNDNB": {
-    "price": 212.86,
-    "ts": 1797961119
-  },
-  "IMG_41-I+GcnzNL": {
-    "price": 212.86,
-    "ts": 1797961119
-  },
-  "TITLE_hero baby follow on formula ": {
-    "price": 212.86,
-    "ts": 1797961119
-  },
-  "ASIN_B08WJJNGWH": {
-    "price": 92.57,
-    "ts": 1797961121
-  },
-  "PROD_B08WJJNGWH": {
-    "price": 92.57,
-    "ts": 1797961121
-  },
-  "IMG_31crP8RQYrL": {
-    "price": 92.57,
-    "ts": 1797961121
-  },
-  "TITLE_johnson s baby bath sleep ti": {
-    "price": 92.57,
-    "ts": 1797961121
-  },
-  "ASIN_B09MKDQKCN": {
-    "price": 329.78,
-    "ts": 1797961122
-  },
-  "PROD_B09MKDQKCN": {
-    "price": 329.78,
-    "ts": 1797961122
-  },
-  "IMG_41pZsQMeA1L": {
-    "price": 329.78,
-    "ts": 1797961122
-  },
-  "TITLE_hero baby nutrasense 2 milk ": {
-    "price": 329.78,
-    "ts": 1797961122
-  },
   "ASIN_B0DG2MB7DR": {
     "price": 32.2,
     "ts": 1797979030
@@ -463,5 +415,37 @@
   "TITLE_shahd meal chicken": {
     "price": 73.5,
     "ts": 1798560155
+  },
+  "ASIN_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1798567738
+  },
+  "PROD_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1798567738
+  },
+  "IMG_31crP8RQYrL": {
+    "price": 92.57,
+    "ts": 1798567738
+  },
+  "TITLE_johnson s baby bath sleep ti": {
+    "price": 92.57,
+    "ts": 1798567738
+  },
+  "ASIN_B09MKDQKCN": {
+    "price": 329.78,
+    "ts": 1798567739
+  },
+  "PROD_B09MKDQKCN": {
+    "price": 329.78,
+    "ts": 1798567739
+  },
+  "IMG_41pZsQMeA1L": {
+    "price": 329.78,
+    "ts": 1798567739
+  },
+  "TITLE_hero baby nutrasense 2 milk ": {
+    "price": 329.78,
+    "ts": 1798567739
   }
 }
