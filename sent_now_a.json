@@ -77,22 +77,6 @@
     "price": 64,
     "ts": 1798179095
   },
-  "ASIN_B0FXH2PZ4Q": {
-    "price": 25.2,
-    "ts": 1797961157
-  },
-  "PROD_B0FXH2PZ4Q": {
-    "price": 25.2,
-    "ts": 1797961157
-  },
-  "IMG_216OADOxwEL": {
-    "price": 25.2,
-    "ts": 1797961157
-  },
-  "TITLE_waterkind electrolyte sparkl": {
-    "price": 25.2,
-    "ts": 1797961157
-  },
   "ASIN_B0G1ZL42K8": {
     "price": 30.75,
     "ts": 1797973302
@@ -768,5 +752,21 @@
   "TITLE_شوكولاتة ستيفيا بالحليب والب": {
     "price": 72.45,
     "ts": 1798513457
+  },
+  "ASIN_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1798566606
+  },
+  "PROD_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1798566606
+  },
+  "IMG_216OADOxwEL": {
+    "price": 25.2,
+    "ts": 1798566606
+  },
+  "TITLE_مشروب فوار الكترولايت اصلي م": {
+    "price": 25.2,
+    "ts": 1798566606
   }
 }
