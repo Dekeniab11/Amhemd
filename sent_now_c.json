@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2289,
+    "items": 0,
     "sent": 0,
-    "max_disc": 50,
+    "max_disc": 0,
     "session_healthy": true,
-    "run_id": "52569709702",
-    "stats_written_at": 1798564370,
+    "run_id": "52573463005",
+    "stats_written_at": 1798565021,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -80,22 +80,6 @@
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
     "ts": 1798180634
-  },
-  "ASIN_B0HLFJGQM6": {
-    "price": 47.5,
-    "ts": 1797959271
-  },
-  "PROD_B0HLFJGQM6": {
-    "price": 47.5,
-    "ts": 1797959271
-  },
-  "IMG_31qWRSgwS7L": {
-    "price": 47.5,
-    "ts": 1797959271
-  },
-  "TITLE_yareen local bananas": {
-    "price": 47.5,
-    "ts": 1797959271
   },
   "ASIN_B0G1ZL42K8": {
     "price": 30.75,
