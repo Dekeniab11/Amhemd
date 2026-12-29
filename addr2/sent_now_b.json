@@ -44,22 +44,6 @@
     "price": 55,
     "ts": 1798002326
   },
-  "ASIN_B0DG2MB7DR": {
-    "price": 32.2,
-    "ts": 1797979030
-  },
-  "PROD_B0DG2MB7DR": {
-    "price": 32.2,
-    "ts": 1797979030
-  },
-  "IMG_319H1HdR0kL": {
-    "price": 32.2,
-    "ts": 1797979030
-  },
-  "TITLE_luna lip moist men care with": {
-    "price": 32.2,
-    "ts": 1797979030
-  },
   "ASIN_B0DW13GWHT": {
     "price": 18,
     "ts": 1798038877
@@ -447,5 +431,21 @@
   "TITLE_hero baby nutrasense 2 milk ": {
     "price": 329.78,
     "ts": 1798567739
+  },
+  "ASIN_B0DG2MB7DR": {
+    "price": 32.2,
+    "ts": 1798585621
+  },
+  "PROD_B0DG2MB7DR": {
+    "price": 32.2,
+    "ts": 1798585621
+  },
+  "IMG_319H1HdR0kL": {
+    "price": 32.2,
+    "ts": 1798585621
+  },
+  "TITLE_luna lip moist men care with": {
+    "price": 32.2,
+    "ts": 1798585621
   }
 }
