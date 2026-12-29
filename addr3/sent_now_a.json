@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2203,
+    "items": 2221,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52554221693",
-    "stats_written_at": 1798559343,
+    "run_id": "52559859499",
+    "stats_written_at": 1798561103,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -39,38 +39,6 @@
   "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
     "price": 28.2,
     "ts": 1797973963
-  },
-  "ASIN_B09MKDQKCN": {
-    "price": 329.78,
-    "ts": 1797954414
-  },
-  "PROD_B09MKDQKCN": {
-    "price": 329.78,
-    "ts": 1797954414
-  },
-  "IMG_41pZsQMeA1L": {
-    "price": 329.78,
-    "ts": 1797954414
-  },
-  "TITLE_هيرو بيبي نيوتراسينس 2 400 ج": {
-    "price": 329.78,
-    "ts": 1797954414
-  },
-  "ASIN_B07T2CBVZD": {
-    "price": 77.12,
-    "ts": 1797954417
-  },
-  "PROD_B07T2CBVZD": {
-    "price": 77.12,
-    "ts": 1797954417
-  },
-  "IMG_413ChOhn9AL": {
-    "price": 77.12,
-    "ts": 1797954417
-  },
-  "TITLE_بلسم للاطفال من جونسون 300 م": {
-    "price": 77.12,
-    "ts": 1797954417
   },
   "ASIN_B0FXH2PZ4Q": {
     "price": 25.2,
