@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2131,
+    "items": 2155,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52622877102",
-    "stats_written_at": 1798582306,
+    "run_id": "52627814330",
+    "stats_written_at": 1798584132,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -75,22 +75,6 @@
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
     "ts": 1798213315
-  },
-  "ASIN_B08WJNHQYV": {
-    "price": 17,
-    "ts": 1797977118
-  },
-  "PROD_B08WJNHQYV": {
-    "price": 17,
-    "ts": 1797977118
-  },
-  "IMG_41B0IzPoKbL": {
-    "price": 17,
-    "ts": 1797977118
-  },
-  "TITLE_el maleka elbow pasta": {
-    "price": 17,
-    "ts": 1797977118
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
