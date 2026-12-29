@@ -1316,7 +1316,7 @@ def main():
                                 final_link = it["href"]
                             else:
                                 final_link = f"https://www.amazon.eg/s?k={urllib.parse.quote_plus(title_str)}"
-                                final_link = with_affiliate_tag(final_link)
+                            final_link = with_affiliate_tag(final_link)
 
                             if not claim_24h_cooldown(asin):
                                 cached_skip_cnt += 1
