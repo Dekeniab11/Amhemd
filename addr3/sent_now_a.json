@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2199,
+    "items": 2143,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52613929159",
-    "stats_written_at": 1798579276,
+    "run_id": "52619089280",
+    "stats_written_at": 1798580912,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -23,22 +23,6 @@
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
     "ts": 1798162900
-  },
-  "ASIN_B0FKN4XL1R": {
-    "price": 28.2,
-    "ts": 1797973963
-  },
-  "PROD_B0FKN4XL1R": {
-    "price": 28.2,
-    "ts": 1797973963
-  },
-  "IMG_21cKQeRB24L": {
-    "price": 28.2,
-    "ts": 1797973963
-  },
-  "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
-    "price": 28.2,
-    "ts": 1797973963
   },
   "ASIN_B0FSKXJ1FM": {
     "price": 89.99,
