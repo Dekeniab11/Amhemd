@@ -92,22 +92,6 @@
     "price": 64,
     "ts": 1798213315
   },
-  "ASIN_B0FXH2PZ4Q": {
-    "price": 25.2,
-    "ts": 1797961157
-  },
-  "PROD_B0FXH2PZ4Q": {
-    "price": 25.2,
-    "ts": 1797961157
-  },
-  "IMG_216OADOxwEL": {
-    "price": 25.2,
-    "ts": 1797961157
-  },
-  "TITLE_waterkind electrolyte sparkl": {
-    "price": 25.2,
-    "ts": 1797961157
-  },
   "ASIN_B0G1ZL42K8": {
     "price": 30.75,
     "ts": 1797973302
@@ -639,5 +623,21 @@
   "TITLE_corona milk hazelnut chocola": {
     "price": 72.45,
     "ts": 1798513420
+  },
+  "ASIN_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1798567783
+  },
+  "PROD_B0FXH2PZ4Q": {
+    "price": 25.2,
+    "ts": 1798567783
+  },
+  "IMG_216OADOxwEL": {
+    "price": 25.2,
+    "ts": 1798567783
+  },
+  "TITLE_waterkind electrolyte sparkl": {
+    "price": 25.2,
+    "ts": 1798567783
   }
 }
