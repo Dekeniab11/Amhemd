@@ -56,38 +56,6 @@
     "price": 17.75,
     "ts": 1798445618
   },
-  "ASIN_B0F8JGNHST": {
-    "price": 172.5,
-    "ts": 1797954431
-  },
-  "PROD_B0F8JGNHST": {
-    "price": 172.5,
-    "ts": 1797954431
-  },
-  "IMG_41gu4xPGS7L": {
-    "price": 172.5,
-    "ts": 1797954431
-  },
-  "TITLE_مسحوق غسيل من فيلفيتا، جل بر": {
-    "price": 172.5,
-    "ts": 1797954431
-  },
-  "ASIN_B0FXH2PZ4Q": {
-    "price": 25.2,
-    "ts": 1797954456
-  },
-  "PROD_B0FXH2PZ4Q": {
-    "price": 25.2,
-    "ts": 1797954456
-  },
-  "IMG_216OADOxwEL": {
-    "price": 25.2,
-    "ts": 1797954456
-  },
-  "TITLE_مشروب فوار الكترولايت اصلي م": {
-    "price": 25.2,
-    "ts": 1797954456
-  },
   "ASIN_B0FY2TYKZT": {
     "price": 89.07,
     "ts": 1797955894
@@ -795,5 +763,21 @@
   "TITLE_كادبوري لوح شوكولاتة اوريو م": {
     "price": 19.99,
     "ts": 1798537630
+  },
+  "ASIN_B0HMNDYJR1": {
+    "price": 35.7,
+    "ts": 1798560532
+  },
+  "PROD_B0HMNDYJR1": {
+    "price": 35.7,
+    "ts": 1798560532
+  },
+  "IMG_31RGBj8dm-L": {
+    "price": 35.7,
+    "ts": 1798560532
+  },
+  "TITLE_valley greens carrot 1kg": {
+    "price": 35.7,
+    "ts": 1798560532
   }
 }
