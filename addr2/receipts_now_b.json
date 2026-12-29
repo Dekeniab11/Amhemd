@@ -1,4 +1,21 @@
 {
- "ts": 1798584069,
- "receipts": []
+ "ts": 1798585879,
+ "receipts": [
+  {
+   "ts": 1798585621,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 41% في أمازون ناو\n📦 Luna Lip Moist (Men Care) With Vit. B5 & Panthenol\n💰 32.2 جنيه بدل 55\n🏷 القسم: الصحة والعافية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DG2MB7DR?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6346
+  },
+  {
+   "ts": 1798585621,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 41% في أمازون ناو\n📦 Luna Lip Moist (Men Care) With Vit. B5 & Panthenol\n💰 32.2 جنيه بدل 55\n🏷 القسم: الصحة والعافية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0DG2MB7DR?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32009
+  }
+ ]
 }
