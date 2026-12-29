@@ -320,19 +320,25 @@ def parse_cookies(raw):
 
 # ----------------------------------------------------------------- parsing
 CARD_JS = """
-() => Array.from(document.querySelectorAll('div[data-asin][data-component-type="s-search-result"]'))
+() => Array.from(document.querySelectorAll('div[data-asin]'))
   .map(card => {
     const asin = (card.getAttribute('data-asin') || '').trim();
-    const h2 = card.querySelector('h2');
-    const priceEl = card.querySelector('.a-price:not(.a-text-price) .a-offscreen');
+    if (!asin) return null;
+    // Search results and browse grids share data-asin; a product tile always
+    // carries a price, which is what tells it apart from the cart or nav widgets.
+    const priceEl = card.querySelector('.a-price:not(.a-text-price) .a-offscreen')
+                 || card.querySelector('.a-price .a-offscreen');
+    if (!priceEl) return null;
+    const h2 = card.querySelector('h2, h3');
+    const imgEl = card.querySelector('img.s-image, img[src*="images-amazon"], img[data-image-index]');
     const listEl = card.querySelector('span.a-price.a-text-price .a-offscreen')
                 || card.querySelector('.a-text-price .a-offscreen');
-    const imgEl = card.querySelector('img.s-image');
     const text = (card.innerText || '');
     const badge = text.match(/-\\s?(\\d{1,2})\\s?%/);
+    const alt = imgEl ? (imgEl.getAttribute('alt') || '') : '';
     return {
       asin: asin,
-      title: h2 ? (h2.innerText || '').trim().replace(/\\s+/g, ' ') : '',
+      title: h2 ? (h2.innerText || '').trim().replace(/\\s+/g, ' ') : alt.trim().replace(/\\s+/g, ' '),
       price: priceEl ? priceEl.textContent : '',
       list: listEl ? listEl.textContent : '',
       img: imgEl ? imgEl.src : '',
@@ -340,6 +346,7 @@ CARD_JS = """
       sponsored: /Sponsored|مُموّل|مدعوم/.test(text)
     };
   })
+  .filter(x => x && x.asin && (x.title || x.img))
 """
 
 
@@ -396,7 +403,8 @@ def section_links(page):
             node = urllib.parse.parse_qs(urllib.parse.urlsplit(href).query).get("node", [""])[0]
             if not node:
                 continue
-            out.append((label, "node:" + node, BASE + "/s?node=%s&language=ar_AE" % node))
+            out.append((label, "node:" + node,
+                        BASE + "/s?rh=n%%3A%s&language=ar_AE" % node))
     return out
 
 
@@ -448,7 +456,7 @@ def discover_sections(page):
             elif "node=" in href:
                 node = urllib.parse.parse_qs(urllib.parse.urlsplit(href).query).get("node", [""])[0]
                 key = "node:" + node
-                target = BASE + "/s?node=%s&language=ar_AE" % node if node else ""
+                target = BASE + "/s?rh=n%%3A%s&language=ar_AE" % node if node else ""
             else:
                 continue
             if not target or key in seen:
@@ -560,7 +568,19 @@ def run():
                     log("SECTION %s: bounced to sign-in, cookies need renewing" % label)
                     break
                 try:
-                    page.wait_for_selector('div[data-asin]', timeout=8000)
+                    page.wait_for_selector(
+                        'div[data-component-type="s-search-result"], div[data-asin]',
+                        timeout=12000,
+                    )
+                except Exception:
+                    pass
+                # Browse grids fill in as they scroll, so nudge the page once
+                # before giving up on it.
+                try:
+                    page.evaluate("() => window.scrollTo(0, document.body.scrollHeight * 0.6)")
+                    page.wait_for_timeout(1200)
+                    page.evaluate("() => window.scrollTo(0, 0)")
+                    page.wait_for_timeout(400)
                 except Exception:
                     pass
                 cards = read_cards(page)
