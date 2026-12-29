@@ -185,12 +185,21 @@ def _split_ids(raw, owners_only=False):
 
 
 def offer_targets():
-    """Channel + owner chats when the electronics channel is configured, owner
-    chats only otherwise: an unset channel must never fall back to another
-    bot's channel."""
-    if (os.environ.get("AMAZON_CHAT_ID") or "").strip():
-        return _split_ids(CHAT_RAW)
-    return _split_ids(CHAT_RAW, owners_only=True)
+    """The electronics channel plus the owner's own chats.
+
+    AMAZON_CHAT_ID holds the electronics channel; the owner chats come from the
+    shared chat secret, with anything starting with -100 (a channel) dropped so
+    an offer can never land in another bot's channel. An unset channel leaves
+    the owner chats alone rather than guessing one.
+    """
+    ids = []
+    for cid in _split_ids(os.environ.get("AMAZON_CHAT_ID") or ""):
+        if cid not in ids:
+            ids.append(cid)
+    for cid in _split_ids(CHAT_RAW, owners_only=True):
+        if cid not in ids:
+            ids.append(cid)
+    return ids
 
 
 def summary_targets():
