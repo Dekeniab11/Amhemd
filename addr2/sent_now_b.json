@@ -44,22 +44,6 @@
     "price": 55,
     "ts": 1798002326
   },
-  "ASIN_B083PGNGWB": {
-    "price": 54.99,
-    "ts": 1797954191
-  },
-  "PROD_B083PGNGWB": {
-    "price": 54.99,
-    "ts": 1797954191
-  },
-  "IMG_416I6VFEoQL": {
-    "price": 54.99,
-    "ts": 1797954191
-  },
-  "TITLE_cadbury chocolate bar": {
-    "price": 54.99,
-    "ts": 1797954191
-  },
   "ASIN_B0FY2TYKZT": {
     "price": 89.07,
     "ts": 1797955360
@@ -479,5 +463,21 @@
   "TITLE_قالب شوكولاتة بالبندق ديري م": {
     "price": 89.99,
     "ts": 1798540493
+  },
+  "ASIN_B0FWK3H1K7": {
+    "price": 73.5,
+    "ts": 1798560155
+  },
+  "PROD_B0FWK3H1K7": {
+    "price": 73.5,
+    "ts": 1798560155
+  },
+  "IMG_41UpKmcm1YL": {
+    "price": 73.5,
+    "ts": 1798560155
+  },
+  "TITLE_shahd meal chicken": {
+    "price": 73.5,
+    "ts": 1798560155
   }
 }
