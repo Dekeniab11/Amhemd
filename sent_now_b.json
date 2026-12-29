@@ -4,12 +4,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1837,
+    "items": 1838,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52460739903",
-    "stats_written_at": 1798524656,
+    "run_id": "52463453264",
+    "stats_written_at": 1798525837,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -36,22 +36,6 @@
   "IMG_41GTn-KuB5L": {
     "price": 55,
     "ts": 1798004558
-  },
-  "ASIN_B0GFNTZCKZ": {
-    "price": 14.99,
-    "ts": 1797919637
-  },
-  "PROD_B0GFNTZCKZ": {
-    "price": 14.99,
-    "ts": 1797919637
-  },
-  "IMG_41ou-xwKvWL": {
-    "price": 14.99,
-    "ts": 1797919637
-  },
-  "TITLE_cadbury dairy milk bubbly st": {
-    "price": 14.99,
-    "ts": 1797919637
   },
   "ASIN_B08WJJJCCG": {
     "price": 20.7,
