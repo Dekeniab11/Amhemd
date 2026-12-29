@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2221,
+    "items": 2218,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52497589107",
-    "stats_written_at": 1798539535,
+    "run_id": "52502503630",
+    "stats_written_at": 1798541344,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -39,22 +39,6 @@
   "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
     "price": 28.2,
     "ts": 1797973963
-  },
-  "ASIN_B088MQTLGX": {
-    "price": 186.99,
-    "ts": 1797934401
-  },
-  "PROD_B088MQTLGX": {
-    "price": 186.99,
-    "ts": 1797934401
-  },
-  "IMG_314hYSi+T4L": {
-    "price": 186.99,
-    "ts": 1797934401
-  },
-  "TITLE_بلسم تريسمي بوتانيكس لترطيب ": {
-    "price": 186.99,
-    "ts": 1797934401
   },
   "ASIN_B09SLDJS9H": {
     "price": 697.24,
