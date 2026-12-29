@@ -1,21 +1,4 @@
 {
- "ts": 1798560711,
- "receipts": [
-  {
-   "ts": 1798560154,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Shahd Meal Chicken\n💰 73.5 جنيه بدل 115.1\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWK3H1K7",
-   "photo": true,
-   "message_id": 6322
-  },
-  {
-   "ts": 1798560155,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Shahd Meal Chicken\n💰 73.5 جنيه بدل 115.1\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWK3H1K7",
-   "photo": true,
-   "message_id": 31936
-  }
- ]
+ "ts": 1798562482,
+ "receipts": []
 }
