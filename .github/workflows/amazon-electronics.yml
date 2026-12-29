@@ -57,6 +57,18 @@ jobs:
             fi
           done
           [ "$ok" = 1 ] || exit 1
+      - name: Which bot is wired
+        # Prints the bot's @username (never the token) so a run says plainly
+        # which Telegram bot the offers will come from.
+        run: |
+          python - <<'PYEOF'
+          import os, requests
+          t = os.environ.get("AMAZON_TELEGRAM_TOKEN") or ""
+          print("token present:", bool(t))
+          if t:
+              j = requests.get("https://api.telegram.org/bot%s/getMe" % t, timeout=20).json()
+              print("bot username:", (j.get("result") or {}).get("username"), "ok:", j.get("ok"))
+          PYEOF
       - name: Amazon electronics round
         run: python amazon_electronics_bot.py
       - name: Save state
