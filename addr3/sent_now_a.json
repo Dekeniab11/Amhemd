@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2184,
+    "items": 2209,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52633619988",
-    "stats_written_at": 1798586301,
+    "run_id": "52638269974",
+    "stats_written_at": 1798588097,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -23,22 +23,6 @@
   "IMG_41YCpVjmXwL": {
     "price": 108.5,
     "ts": 1798162900
-  },
-  "ASIN_B0FSKXJ1FM": {
-    "price": 89.99,
-    "ts": 1797981061
-  },
-  "PROD_B0FSKXJ1FM": {
-    "price": 89.99,
-    "ts": 1797981061
-  },
-  "IMG_41P2YKy1IHL": {
-    "price": 89.99,
-    "ts": 1797981061
-  },
-  "TITLE_قالب شوكولاتة بالبندق ديري م": {
-    "price": 89.99,
-    "ts": 1797981061
   },
   "ASIN_B0FSKZ78BL": {
     "price": 89.99,
