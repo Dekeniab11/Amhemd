@@ -4,12 +4,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1865,
+    "items": 1866,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52558502794",
-    "stats_written_at": 1798560683,
+    "run_id": "52562324689",
+    "stats_written_at": 1798561919,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -36,22 +36,6 @@
   "IMG_41GTn-KuB5L": {
     "price": 55,
     "ts": 1798004558
-  },
-  "ASIN_B0FY2TYKZT": {
-    "price": 89.07,
-    "ts": 1797955752
-  },
-  "PROD_B0FY2TYKZT": {
-    "price": 89.07,
-    "ts": 1797955752
-  },
-  "IMG_41n2qUmogcL": {
-    "price": 89.07,
-    "ts": 1797955752
-  },
-  "TITLE_وجبة دجاج مشوية من فريش فارم": {
-    "price": 89.07,
-    "ts": 1797955752
   },
   "ASIN_B09MKDQKCN": {
     "price": 329.78,

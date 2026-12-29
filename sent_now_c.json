@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2309,
+    "items": 2307,
     "sent": 0,
     "max_disc": 50,
     "session_healthy": true,
-    "run_id": "52558502794",
-    "stats_written_at": 1798560812,
+    "run_id": "52562324689",
+    "stats_written_at": 1798562037,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -80,38 +80,6 @@
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
     "ts": 1798180634
-  },
-  "ASIN_B0FY2TYKZT": {
-    "price": 89.07,
-    "ts": 1797955505
-  },
-  "PROD_B0FY2TYKZT": {
-    "price": 89.07,
-    "ts": 1797955505
-  },
-  "IMG_41n2qUmogcL": {
-    "price": 89.07,
-    "ts": 1797955505
-  },
-  "TITLE_fresh farm chicken grilled m": {
-    "price": 89.07,
-    "ts": 1797955505
-  },
-  "ASIN_B0G1ZFXCXR": {
-    "price": 52.5,
-    "ts": 1797955667
-  },
-  "PROD_B0G1ZFXCXR": {
-    "price": 52.5,
-    "ts": 1797955667
-  },
-  "IMG_41isfoVxOGL": {
-    "price": 52.5,
-    "ts": 1797955667
-  },
-  "TITLE_mafa mixed capsicum 1 kg": {
-    "price": 52.5,
-    "ts": 1797955667
   },
   "ASIN_B0HLFJGQM6": {
     "price": 47.5,
