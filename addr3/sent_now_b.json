@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2021,
+    "items": 2020,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52457800654",
-    "stats_written_at": 1798523286,
+    "run_id": "52461686195",
+    "stats_written_at": 1798525095,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -35,22 +35,6 @@
   "IMG_41GTn-KuB5L": {
     "price": 55,
     "ts": 1798004558
-  },
-  "ASIN_B0GFNTZCKZ": {
-    "price": 14.99,
-    "ts": 1797919637
-  },
-  "PROD_B0GFNTZCKZ": {
-    "price": 14.99,
-    "ts": 1797919637
-  },
-  "IMG_41ou-xwKvWL": {
-    "price": 14.99,
-    "ts": 1797919637
-  },
-  "TITLE_cadbury dairy milk bubbly st": {
-    "price": 14.99,
-    "ts": 1797919637
   },
   "ASIN_B08WJJJCCG": {
     "price": 20.7,
