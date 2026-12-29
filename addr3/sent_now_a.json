@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2168,
+    "items": 2199,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52608737714",
-    "stats_written_at": 1798577316,
+    "run_id": "52613929159",
+    "stats_written_at": 1798579276,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -39,22 +39,6 @@
   "TITLE_ثوم بودرة طبيعي 100 من نوريك": {
     "price": 28.2,
     "ts": 1797973963
-  },
-  "ASIN_B0G1ZL42K8": {
-    "price": 30.75,
-    "ts": 1797973752
-  },
-  "PROD_B0G1ZL42K8": {
-    "price": 30.75,
-    "ts": 1797973752
-  },
-  "IMG_41lRgFChKgL": {
-    "price": 30.75,
-    "ts": 1797973752
-  },
-  "TITLE_مافا كيس بصل ذهبي، 1 كجم": {
-    "price": 30.75,
-    "ts": 1797973752
   },
   "ASIN_B0FSKXJ1FM": {
     "price": 89.99,
