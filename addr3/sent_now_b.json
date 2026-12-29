@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1979,
+    "items": 2004,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52537546472",
-    "stats_written_at": 1798553895,
+    "run_id": "52543036072",
+    "stats_written_at": 1798555649,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -35,22 +35,6 @@
   "IMG_41GTn-KuB5L": {
     "price": 55,
     "ts": 1798004558
-  },
-  "ASIN_B08WJJJCCG": {
-    "price": 20.7,
-    "ts": 1797948687
-  },
-  "PROD_B08WJJJCCG": {
-    "price": 20.7,
-    "ts": 1797948687
-  },
-  "IMG_31-1feco3QL": {
-    "price": 20.7,
-    "ts": 1797948687
-  },
-  "TITLE_معجون أسنان تبييض الأسنان في": {
-    "price": 20.7,
-    "ts": 1797948687
   },
   "ASIN_B09QJ7PTJG": {
     "price": 28.08,
