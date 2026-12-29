@@ -64,54 +64,6 @@
     "price": 108.5,
     "ts": 1798163210
   },
-  "ASIN_B09NW4H146": {
-    "price": 165.01,
-    "ts": 1797919454
-  },
-  "PROD_B09NW4H146": {
-    "price": 165.01,
-    "ts": 1797919454
-  },
-  "IMG_41Aod6jWXSL": {
-    "price": 165.01,
-    "ts": 1797919454
-  },
-  "TITLE_entemah french press coffee ": {
-    "price": 165.01,
-    "ts": 1797919454
-  },
-  "ASIN_B09H6LZR7Y": {
-    "price": 20.85,
-    "ts": 1797919455
-  },
-  "PROD_B09H6LZR7Y": {
-    "price": 20.85,
-    "ts": 1797919455
-  },
-  "IMG_41RudQSuHFL": {
-    "price": 20.85,
-    "ts": 1797919455
-  },
-  "TITLE_other fresh keeping bags foo": {
-    "price": 20.85,
-    "ts": 1797919455
-  },
-  "ASIN_B0G1ZGGVNW": {
-    "price": 82.5,
-    "ts": 1797919537
-  },
-  "PROD_B0G1ZGGVNW": {
-    "price": 82.5,
-    "ts": 1797919537
-  },
-  "IMG_31euPQrgKcL": {
-    "price": 82.5,
-    "ts": 1797919537
-  },
-  "TITLE_pico black seed honey": {
-    "price": 82.5,
-    "ts": 1797919537
-  },
   "ASIN_B08WJJNGWH": {
     "price": 92.57,
     "ts": 1797919994
@@ -891,5 +843,21 @@
   "TITLE_شرائط شمع لازالة شعر البيكين": {
     "price": 113.16,
     "ts": 1798499377
+  },
+  "ASIN_B0FZTZJDJ1": {
+    "price": 175,
+    "ts": 1798525008
+  },
+  "PROD_B0FZTZJDJ1": {
+    "price": 175,
+    "ts": 1798525008
+  },
+  "IMG_31Tbmxv9SCL": {
+    "price": 175,
+    "ts": 1798525008
+  },
+  "TITLE_هوت دوغ ديك رومي مدخن من ديل": {
+    "price": 175,
+    "ts": 1798525008
   }
 }
