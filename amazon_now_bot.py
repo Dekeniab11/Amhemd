@@ -45,6 +45,21 @@ MAX_SCROLL_STEPS = 60
 STATE_FILE = f"sent_now_{SCAN_GROUP}.json" if SCAN_GROUP in ("a", "b", "c") else "sent_now.json"
 QC_BRAND = "sAuWWBROaG"
 
+AFFILIATE_TAG = "shoppingof14-21"
+
+def with_affiliate_tag(url):
+ # Associates tag on every amazon.eg link this bot emits. Its own params
+ # (qcbrand, ref, nodeId, ASIN.1) are left exactly as they are.
+ if not url or not AFFILIATE_TAG:
+  return url
+ u = str(url).strip()
+ if "amazon.eg" not in u:
+  return url
+ if re.search(r"[?&]tag=", u):
+  return url
+ sep = "&" if "?" in u else "?"
+ return f"{u}{sep}tag={AFFILIATE_TAG}"
+
 SHORT_LINK_HOSTS = ("link.amazon", "amzn.to", "a.co", "amzn.eu", "amzn.in")
 
 NOW_HUB_URLS = [
@@ -1301,6 +1316,7 @@ def main():
                                 final_link = it["href"]
                             else:
                                 final_link = f"https://www.amazon.eg/s?k={urllib.parse.quote_plus(title_str)}"
+ final_link = with_affiliate_tag(final_link)
 
                             if not claim_24h_cooldown(asin):
                                 cached_skip_cnt += 1
@@ -1331,15 +1347,16 @@ def main():
                             buttons = []
                             first_row = []
                             if asin:
-                                add_cart_url = f"https://www.amazon.eg/gp/aws/cart/add.html?ASIN.1={asin}&Quantity.1=1"
+                                add_cart_url = with_affiliate_tag(f"https://www.amazon.eg/gp/aws/cart/add.html?ASIN.1={asin}&Quantity.1=1")
                                 first_row.append({"text": "🛒 أضف للسلة فوراً", "url": add_cart_url})
                             first_row.append({"text": "📦 صفحة المنتج", "url": final_link})
                             buttons.append(first_row)
-                            buttons.append([{"text": f"⚡ قسم {cat_name}", "url": resolved_url}])
+                            buttons.append([{"text": f"⚡ قسم {cat_name}", "url": with_affiliate_tag(resolved_url)}])
 
                             if send_telegram_deal(caption, img_url=img_url, buttons=buttons):
                                 record_deal_keys(sent_deals, candidate_keys, curr_p)
                                 sent_now_cnt += 1
+ print(f"SENT LINK: {final_link}")
                                 time.sleep(0.4)
                         else:
                             cached_skip_cnt += 1
