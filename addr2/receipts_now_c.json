@@ -1,37 +1,4 @@
 {
- "ts": 1798560779,
- "receipts": [
-  {
-   "ts": 1798560424,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 47% في أمازون ناو\n📦 Fresh Source Mixed Pepper\n💰 35 جنيه بدل 66\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G648P62J",
-   "photo": true,
-   "message_id": 6323
-  },
-  {
-   "ts": 1798560425,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 47% في أمازون ناو\n📦 Fresh Source Mixed Pepper\n💰 35 جنيه بدل 66\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G648P62J",
-   "photo": true,
-   "message_id": 31937
-  },
-  {
-   "ts": 1798560569,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Shahd Meal Chicken\n💰 73.5 جنيه بدل 115.1\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWK3H1K7",
-   "photo": true,
-   "message_id": 6325
-  },
-  {
-   "ts": 1798560570,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Shahd Meal Chicken\n💰 73.5 جنيه بدل 115.1\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWK3H1K7",
-   "photo": true,
-   "message_id": 31939
-  }
- ]
+ "ts": 1798562618,
+ "receipts": []
 }
