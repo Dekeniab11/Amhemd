@@ -20,6 +20,8 @@ env:
   # Sections without a threshold of their own take this (Mohamed, Dec 30 2026).
   DEFAULT_MIN_DISCOUNT_PERCENT: "50"
   MAX_PAGES_PER_SECTION: "2"
+  # Test run: only the first two departments.
+  MAX_SECTIONS: "2"
   MAX_RUN_SECONDS: "1500"
   PYTHONPATH: ${{ github.workspace }}
 jobs:
