@@ -1,37 +1,21 @@
 {
- "ts": 1798589980,
+ "ts": 1798591796,
  "receipts": [
   {
-   "ts": 1798589625,
+   "ts": 1798591438,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 6354
+   "message_id": 6356
   },
   {
-   "ts": 1798589625,
+   "ts": 1798591439,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 32024
-  },
-  {
-   "ts": 1798589793,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 49% في أمازون ناو\n📦 شوكولاتة باللوز ديري ميلك من كادبوري، (160 جم)\n💰 89.99 جنيه بدل 175\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FSKZ78BL?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6355
-  },
-  {
-   "ts": 1798589794,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 49% في أمازون ناو\n📦 شوكولاتة باللوز ديري ميلك من كادبوري، (160 جم)\n💰 89.99 جنيه بدل 175\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FSKZ78BL?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32026
+   "message_id": 32029
   }
  ]
 }
