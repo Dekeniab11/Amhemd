@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1964,
+    "items": 1978,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52787879506",
-    "stats_written_at": 1798647476,
+    "run_id": "52793367027",
+    "stats_written_at": 1798649273,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -43,22 +43,6 @@
   "TITLE_chupa chups melody pops cola": {
     "price": 18,
     "ts": 1798123326
-  },
-  "ASIN_B0FPFRV3WQ": {
-    "price": 73.68,
-    "ts": 1798042405
-  },
-  "PROD_B0FPFRV3WQ": {
-    "price": 73.68,
-    "ts": 1798042405
-  },
-  "IMG_41vPr+ojnmL": {
-    "price": 73.68,
-    "ts": 1798042405
-  },
-  "TITLE_ehrmann high protein pistach": {
-    "price": 73.68,
-    "ts": 1798042405
   },
   "ASIN_B0DYZ4PKWC": {
     "price": 18.4,
