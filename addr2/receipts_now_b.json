@@ -1,4 +1,21 @@
 {
- "ts": 1798665113,
- "receipts": []
+ "ts": 1798666895,
+ "receipts": [
+  {
+   "ts": 1798666350,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Pico Black Seed Honey\n💰 82.5 جنيه بدل 127\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZGGVNW?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6415
+  },
+  {
+   "ts": 1798666351,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Pico Black Seed Honey\n💰 82.5 جنيه بدل 127\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZGGVNW?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32227
+  }
+ ]
 }
