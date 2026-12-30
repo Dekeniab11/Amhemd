@@ -1,37 +1,21 @@
 {
- "ts": 1798617001,
+ "ts": 1798618816,
  "receipts": [
   {
-   "ts": 1798616632,
+   "ts": 1798618448,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 6376
+   "message_id": 6378
   },
   {
-   "ts": 1798616632,
+   "ts": 1798618449,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 32092
-  },
-  {
-   "ts": 1798616634,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 ليمون اجروفيت 250 جرام، مصر\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6377
-  },
-  {
-   "ts": 1798616634,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 ليمون اجروفيت 250 جرام، مصر\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32093
+   "message_id": 32097
   }
  ]
 }
