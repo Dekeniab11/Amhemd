@@ -4,12 +4,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2009,
+    "items": 2008,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52688479949",
-    "stats_written_at": 1798609890,
+    "run_id": "52691026152",
+    "stats_written_at": 1798611125,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -25,25 +25,9 @@
     "price": 64,
     "ts": 1798205375
   },
-  "ASIN_B0CM1DHQMY": {
-    "price": 55,
-    "ts": 1798004558
-  },
-  "PROD_B0CM1DHQMY": {
-    "price": 55,
-    "ts": 1798004558
-  },
-  "IMG_41GTn-KuB5L": {
-    "price": 55,
-    "ts": 1798004558
-  },
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
     "ts": 1798205375
-  },
-  "TITLE_بسكويت كلاسيك كوكيز برقائق ا": {
-    "price": 55,
-    "ts": 1798004558
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
