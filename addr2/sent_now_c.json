@@ -819,5 +819,21 @@
   "TITLE_fresh pick mix salad cabbage": {
     "price": 24.85,
     "ts": 1798646885
+  },
+  "ASIN_B0FWCBPXVL": {
+    "price": 60.16,
+    "ts": 1798647034
+  },
+  "PROD_B0FWCBPXVL": {
+    "price": 60.16,
+    "ts": 1798647034
+  },
+  "IMG_41WX4qa7NvL": {
+    "price": 60.16,
+    "ts": 1798647034
+  },
+  "TITLE_mafaza chicken live gazzard": {
+    "price": 60.16,
+    "ts": 1798647034
   }
 }
