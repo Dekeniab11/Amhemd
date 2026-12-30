@@ -32,15 +32,15 @@ env:
   WAREHOUSE_MIN_DISCOUNT: "50"
   WAREHOUSE_BIG_MIN_DISCOUNT: "25"
   WAREHOUSE_SELLER: "A2N2MP47XAP1MK"
-  WAREHOUSE_CONCURRENCY: "4"
-  WAREHOUSE_POOL_PAGES: "60"
-  WAREHOUSE_SCAN_BUDGET: "1200"
-  MAX_RUN_SECONDS: "1140"
+  WAREHOUSE_CONCURRENCY: "6"
+  WAREHOUSE_POOL_PAGES: "100"
+  WAREHOUSE_SCAN_BUDGET: "2400"
+  MAX_RUN_SECONDS: "1800"
 
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
