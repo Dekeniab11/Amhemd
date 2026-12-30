@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1991,
+    "items": 1976,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52683198128",
-    "stats_written_at": 1798607456,
+    "run_id": "52687176294",
+    "stats_written_at": 1798609375,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -27,22 +27,6 @@
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
     "ts": 1798213128
-  },
-  "ASIN_B0CM1DHQMY": {
-    "price": 55,
-    "ts": 1798002326
-  },
-  "PROD_B0CM1DHQMY": {
-    "price": 55,
-    "ts": 1798002326
-  },
-  "IMG_41GTn-KuB5L": {
-    "price": 55,
-    "ts": 1798002326
-  },
-  "TITLE_classic cookies": {
-    "price": 55,
-    "ts": 1798002326
   },
   "ASIN_B0DW13GWHT": {
     "price": 18,
