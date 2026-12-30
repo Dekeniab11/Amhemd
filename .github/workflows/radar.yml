@@ -43,9 +43,9 @@ jobs:
         uses: actions/cache@v4
         with:
           path: /home/runner/now-profile-alex
-          key: nowprofile-alex-${{ github.run_id }}
+          key: nowprofile-alex2-${{ github.run_id }}
           restore-keys: |
-            nowprofile-alex-
+            nowprofile-alex2-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
