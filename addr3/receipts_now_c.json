@@ -1,37 +1,21 @@
 {
- "ts": 1798602584,
+ "ts": 1798604410,
  "receipts": [
   {
-   "ts": 1798602163,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 قهوة خضراء، 20 قطعة، من ابو عوف\n💰 97.75 جنيه بدل 149.99\n🏷 القسم: القهوة والشاي\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0D2PFQ28Z?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6367
-  },
-  {
-   "ts": 1798602163,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 قهوة خضراء، 20 قطعة، من ابو عوف\n💰 97.75 جنيه بدل 149.99\n🏷 القسم: القهوة والشاي\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0D2PFQ28Z?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32054
-  },
-  {
-   "ts": 1798602228,
+   "ts": 1798604051,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 6368
+   "message_id": 6369
   },
   {
-   "ts": 1798602229,
+   "ts": 1798604051,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 32056
+   "message_id": 32059
   }
  ]
 }
