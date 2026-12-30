@@ -137,7 +137,21 @@ def try_mobile_city(page, cfg):
         for hint in cfg["hints"]:
             for t, el in entries:
                 if hint.lower() in t.lower():
-                    el.click(timeout=5000)
+                    clicked = False
+                    try:
+                        el.click(timeout=5000)
+                        clicked = True
+                    except Exception:
+                        clicked = False
+                    if not clicked:
+                        # The list re-renders and the text we matched is often a
+                        # span inside the row, so click the row itself from inside
+                        # the page: actionability checks cannot time us out there.
+                        try:
+                            el.evaluate("e => { let n = e; while (n && ['A','BUTTON','LI'].indexOf(n.tagName) < 0) n = n.parentElement; (n || e).click(); }")
+                            clicked = True
+                        except Exception:
+                            continue
                     time.sleep(2.5)
                     print("AREA SET: mobile city list -> clicked %r" % t[:40])
                     return True
