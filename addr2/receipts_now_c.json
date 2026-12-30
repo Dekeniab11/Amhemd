@@ -1,21 +1,4 @@
 {
- "ts": 1798649007,
- "receipts": [
-  {
-   "ts": 1798648344,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Fresh Pick Tomato\n💰 30.45 جنيه بدل 49.5\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6KC4?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6410
-  },
-  {
-   "ts": 1798648346,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Fresh Pick Tomato\n💰 30.45 جنيه بدل 49.5\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6KC4?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32187
-  }
- ]
+ "ts": 1798650824,
+ "receipts": []
 }
