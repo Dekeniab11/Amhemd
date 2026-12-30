@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1999,
+    "items": 2015,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52786583981",
-    "stats_written_at": 1798647088,
+    "run_id": "52792103959",
+    "stats_written_at": 1798648854,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -27,22 +27,6 @@
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
     "ts": 1798213128
-  },
-  "ASIN_B0FPFRV3WQ": {
-    "price": 73.68,
-    "ts": 1798042002
-  },
-  "PROD_B0FPFRV3WQ": {
-    "price": 73.68,
-    "ts": 1798042002
-  },
-  "IMG_41vPr+ojnmL": {
-    "price": 73.68,
-    "ts": 1798042002
-  },
-  "TITLE_ehrmann high protein pistach": {
-    "price": 73.68,
-    "ts": 1798042002
   },
   "ASIN_B0DYZ4PKWC": {
     "price": 18.4,
