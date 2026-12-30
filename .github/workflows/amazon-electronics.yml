@@ -13,6 +13,8 @@ env:
   # Channel + owner chats. While the electronics channel is not set here the
   # script sends offers to the owner chats only, never to another bot's channel.
   AMAZON_CHAT_ID: ${{ secrets.AMAZON_CHAT_ID }}
+  # The round summary goes to Mohamed's own chat, never to a channel.
+  AMAZON_OWNER_CHAT_ID: ${{ secrets.AMAZON_OWNER_CHAT_ID }}
   # Fallback so the owner chats are reachable before AMAZON_CHAT_ID is filled.
   NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
   AMAZON_COOKIES: ${{ secrets.AMAZON_COOKIES }}
@@ -20,8 +22,7 @@ env:
   # Sections without a threshold of their own take this (Mohamed, Dec 30 2026).
   DEFAULT_MIN_DISCOUNT_PERCENT: "50"
   MAX_PAGES_PER_SECTION: "2"
-  # Test run: only the first two departments.
-  MAX_SECTIONS: "2"
+  MAX_SECTIONS: "40"
   MAX_RUN_SECONDS: "1500"
   PYTHONPATH: ${{ github.workspace }}
 jobs:
