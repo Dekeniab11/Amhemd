@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2392,
-    "sent": 2,
+    "items": 2445,
+    "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52787879506",
-    "stats_written_at": 1798647589,
+    "run_id": "52793367027",
+    "stats_written_at": 1798649422,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -55,38 +55,6 @@
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
     "ts": 1798445618
-  },
-  "ASIN_B0FPFRV3WQ": {
-    "price": 73.68,
-    "ts": 1798042152
-  },
-  "PROD_B0FPFRV3WQ": {
-    "price": 73.68,
-    "ts": 1798042152
-  },
-  "IMG_41vPr+ojnmL": {
-    "price": 73.68,
-    "ts": 1798042152
-  },
-  "TITLE_ehrmann high protein pistach": {
-    "price": 73.68,
-    "ts": 1798042152
-  },
-  "ASIN_B0G64JQLM9": {
-    "price": 31.5,
-    "ts": 1798042450
-  },
-  "PROD_B0G64JQLM9": {
-    "price": 31.5,
-    "ts": 1798042450
-  },
-  "IMG_41PhTFYv-WL": {
-    "price": 31.5,
-    "ts": 1798042450
-  },
-  "TITLE_ليمون من فريش سورس، 500 جرام": {
-    "price": 31.5,
-    "ts": 1798042450
   },
   "ASIN_B0119FIUNS": {
     "price": 70,

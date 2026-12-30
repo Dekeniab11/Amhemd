@@ -1,37 +1,4 @@
 {
- "ts": 1798647589,
- "receipts": [
-  {
-   "ts": 1798646948,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 طماطم 1 كجم من فريش بيك\n💰 30.45 جنيه بدل 49.5\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6KC4?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6403
-  },
-  {
-   "ts": 1798646949,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 طماطم 1 كجم من فريش بيك\n💰 30.45 جنيه بدل 49.5\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6KC4?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32177
-  },
-  {
-   "ts": 1798647245,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6406
-  },
-  {
-   "ts": 1798647246,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32180
-  }
- ]
+ "ts": 1798649422,
+ "receipts": []
 }
