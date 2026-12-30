@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2267,
+    "items": 2467,
     "sent": 0,
-    "max_disc": 45,
+    "max_disc": 62,
     "session_healthy": true,
-    "run_id": "52638701054",
-    "stats_written_at": 1798588406,
+    "run_id": "52664660164",
+    "stats_written_at": 1798599252,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -80,22 +80,6 @@
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
     "ts": 1798180634
-  },
-  "ASIN_B0GY97MPT2": {
-    "price": 109.24,
-    "ts": 1797993386
-  },
-  "PROD_B0GY97MPT2": {
-    "price": 109.24,
-    "ts": 1797993386
-  },
-  "IMG_51Clj2zspWL": {
-    "price": 109.24,
-    "ts": 1797993386
-  },
-  "TITLE_el abd plain coffee": {
-    "price": 109.24,
-    "ts": 1797993386
   },
   "ASIN_B0G3VD6KC4": {
     "price": 21.75,
