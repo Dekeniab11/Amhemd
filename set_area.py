@@ -322,7 +322,11 @@ def try_endpoint(page, cfg):
             [payload, token],
         )
         status = res[0] if isinstance(res, list) else "?"
-        print("AREA SET: endpoint status = %s" % mask(str(status)))
+        try:
+            status_class = "%dxx" % (int(status) // 100)
+        except Exception:
+            status_class = "unknown"
+        print("AREA SET: endpoint status class = %s" % status_class)
         return status == 200
     except Exception as e:
         print("AREA SET: endpoint failed with %s" % type(e).__name__)
