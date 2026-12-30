@@ -101,7 +101,20 @@ def try_mobile_city(page, cfg):
     try:
         link = page.query_selector("#GLUXMobileCityLink")
         print("AREA SET: mobile route city link visible before opening = %s" % bool(link and link.is_visible()))
-        if not (link and link.is_visible()):
+        for attempt in (1, 2, 3):
+            if link and link.is_visible():
+                break
+            if attempt > 1:
+                # The sheet only comes up on some loads, so start the page clean
+                # and let the network settle before clicking the header again.
+                try:
+                    page.goto(page.url or "https://www.amazon.eg/?language=ar_AE",
+                              wait_until="domcontentloaded", timeout=45000)
+                    page.wait_for_load_state("networkidle", timeout=20000)
+                    print("AREA SET: mobile route reload attempt %d" % attempt)
+                except Exception as e:
+                    print("AREA SET: reload attempt %d failed %s" % (attempt, type(e).__name__))
+                time.sleep(2.0)
             for opener in ("#nav-global-location-popover-link", "#glow-ingress-block",
                            "#nav-global-location-slot a", "#nav-global-location-slot"):
                 try:
@@ -114,8 +127,11 @@ def try_mobile_city(page, cfg):
                     except Exception:
                         el.evaluate("e => e.click()")
                     print("AREA SET: mobile route clicked opener %s" % opener)
-                    time.sleep(4.0)
-                    link = page.query_selector("#GLUXMobileCityLink")
+                    for _ in range(20):
+                        time.sleep(0.5)
+                        link = page.query_selector("#GLUXMobileCityLink")
+                        if link and link.is_visible():
+                            break
                     if link and link.is_visible():
                         break
                 except Exception as e:
