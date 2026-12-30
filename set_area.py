@@ -28,6 +28,7 @@ UA = ("Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 "
 AREAS = {
     "alexandria": {
         "query": "Alexandria",
+        "query_ar": "الإسكندرية",
         "hints": ["alexandria", "الإسكندرية", "الاسكندرية", "اسكندرية", "إسكندرية", "alex"],
     },
     "giza": {
@@ -108,9 +109,12 @@ def try_mobile_city(page, cfg):
                     if not (el and el.is_visible()):
                         print("AREA SET: opener %s not visible" % opener)
                         continue
-                    el.click(timeout=5000)
+                    try:
+                        el.click(timeout=3000)
+                    except Exception:
+                        el.evaluate("e => e.click()")
                     print("AREA SET: mobile route clicked opener %s" % opener)
-                    time.sleep(2.5)
+                    time.sleep(4.0)
                     link = page.query_selector("#GLUXMobileCityLink")
                     if link and link.is_visible():
                         break
@@ -220,8 +224,36 @@ def try_panel(page, context, cfg):
         except Exception:
             continue
     else:
-        print("AREA SET: suggestion = not found")
-        return target, False
+        # The sheet lists governorates in Arabic, so an English query can come
+        # back with no suggestion at all. Retype once in Arabic.
+        ar = cfg.get("query_ar") or ""
+        if ar:
+            try:
+                box.fill("")
+                box.type(ar, delay=90)
+                time.sleep(3.0)
+            except Exception:
+                ar = ""
+        if ar:
+            for hint in cfg["hints"]:
+                try:
+                    cand = target.locator(
+                        "li:has-text('%s'), [role='option']:has-text('%s'), a:has-text('%s'),"
+                        " div[role='button']:has-text('%s'), button:has-text('%s')"
+                        % (hint, hint, hint, hint, hint)
+                    ).first
+                    if cand.count() and cand.is_visible():
+                        cand.click(timeout=6000)
+                        print("AREA SET: suggestion = %s" % hint)
+                        break
+                except Exception:
+                    continue
+            else:
+                print("AREA SET: suggestion = not found")
+                return target, False
+        else:
+            print("AREA SET: suggestion = not found")
+            return target, False
 
     time.sleep(2.0)
     for sel in ("#GLUXPostalUpdateButton", "input[name='glowDoneButton']",
