@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1982,
+    "items": 2016,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52775699712",
-    "stats_written_at": 1798643471,
+    "run_id": "52781196984",
+    "stats_written_at": 1798645295,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -27,22 +27,6 @@
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
     "ts": 1798213128
-  },
-  "ASIN_B0DW13GWHT": {
-    "price": 18,
-    "ts": 1798038877
-  },
-  "PROD_B0DW13GWHT": {
-    "price": 18,
-    "ts": 1798038877
-  },
-  "IMG_31RIQ2qB2jL": {
-    "price": 18,
-    "ts": 1798038877
-  },
-  "TITLE_chupa chups melody pops": {
-    "price": 18,
-    "ts": 1798038877
   },
   "ASIN_B0FPFRV3WQ": {
     "price": 73.68,
