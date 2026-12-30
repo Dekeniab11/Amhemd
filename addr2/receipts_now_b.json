@@ -1,21 +1,4 @@
 {
- "ts": 1798625482,
- "receipts": [
-  {
-   "ts": 1798625185,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Almarai Greek Yogurt Strawberry Matcha 170gm\n💰 30 جنيه بدل 52\n🏷 القسم: الألبان والبيض\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HM3H5WDF?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6383
-  },
-  {
-   "ts": 1798625185,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Almarai Greek Yogurt Strawberry Matcha 170gm\n💰 30 جنيه بدل 52\n🏷 القسم: الألبان والبيض\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HM3H5WDF?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32115
-  }
- ]
+ "ts": 1798627304,
+ "receipts": []
 }
