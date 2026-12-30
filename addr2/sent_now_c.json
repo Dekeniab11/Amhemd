@@ -787,5 +787,21 @@
   "TITLE_shahd meal chicken": {
     "price": 73.5,
     "ts": 1798560570
+  },
+  "ASIN_B0FWCWNVKB": {
+    "price": 24.75,
+    "ts": 1798641801
+  },
+  "PROD_B0FWCWNVKB": {
+    "price": 24.75,
+    "ts": 1798641801
+  },
+  "IMG_21H7TACV5UL": {
+    "price": 24.75,
+    "ts": 1798641801
+  },
+  "TITLE_agrovate fresh zucchini": {
+    "price": 24.75,
+    "ts": 1798641801
   }
 }
