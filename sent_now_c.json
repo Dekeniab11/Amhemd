@@ -47,15 +47,15 @@
   },
   "ASIN_B0FWCD6MVF": {
     "price": 93,
-    "ts": 1798673439
+    "ts": 1798674642
   },
   "PROD_B0FWCD6MVF": {
     "price": 93,
-    "ts": 1798673439
+    "ts": 1798674642
   },
   "IMG_41YCpVjmXwL": {
     "price": 93,
-    "ts": 1798673439
+    "ts": 1798674642
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
@@ -80,22 +80,6 @@
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
     "ts": 1798180634
-  },
-  "ASIN_B0119FIUNS": {
-    "price": 70,
-    "ts": 1798069277
-  },
-  "PROD_B0119FIUNS": {
-    "price": 70,
-    "ts": 1798069277
-  },
-  "IMG_41OoQHJmsEL": {
-    "price": 70,
-    "ts": 1798069277
-  },
-  "TITLE_juhayna pure fruit juice": {
-    "price": 70,
-    "ts": 1798069277
   },
   "ASIN_B07RRD77HB": {
     "price": 12,
@@ -775,6 +759,6 @@
   },
   "TITLE_فرانكفورترز لحم بقري من مفاز": {
     "price": 93,
-    "ts": 1798673439
+    "ts": 1798674642
   }
 }
