@@ -81,38 +81,6 @@
     "price": 76,
     "ts": 1798180634
   },
-  "ASIN_B0G3VD6KC4": {
-    "price": 21.75,
-    "ts": 1798041738
-  },
-  "PROD_B0G3VD6KC4": {
-    "price": 21.75,
-    "ts": 1798041738
-  },
-  "IMG_31gcxr7N82L": {
-    "price": 21.75,
-    "ts": 1798041738
-  },
-  "TITLE_fresh pick tomato": {
-    "price": 21.75,
-    "ts": 1798041738
-  },
-  "ASIN_B0FPFRV3WQ": {
-    "price": 73.68,
-    "ts": 1798041747
-  },
-  "PROD_B0FPFRV3WQ": {
-    "price": 73.68,
-    "ts": 1798041747
-  },
-  "IMG_41vPr+ojnmL": {
-    "price": 73.68,
-    "ts": 1798041747
-  },
-  "TITLE_ehrmann high protein pistach": {
-    "price": 73.68,
-    "ts": 1798041747
-  },
   "ASIN_B0FWCTW563": {
     "price": 49.95,
     "ts": 1798049430
@@ -788,5 +756,21 @@
   "TITLE_كبد دجاج وجزارد طازج من مفاز": {
     "price": 60.16,
     "ts": 1798647046
+  },
+  "ASIN_B0G3VD6KC4": {
+    "price": 30.45,
+    "ts": 1798647777
+  },
+  "PROD_B0G3VD6KC4": {
+    "price": 30.45,
+    "ts": 1798647777
+  },
+  "IMG_31gcxr7N82L": {
+    "price": 30.45,
+    "ts": 1798647777
+  },
+  "TITLE_طماطم 1 كجم من فريش بيك": {
+    "price": 30.45,
+    "ts": 1798647777
   }
 }
