@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1984,
-    "sent": 0,
+    "items": 1991,
+    "sent": 1,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52825068374",
-    "stats_written_at": 1798660105,
+    "run_id": "52830108643",
+    "stats_written_at": 1798661889,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -427,5 +427,21 @@
   "TITLE_شوكولاتة باللوز ديري ميلك من": {
     "price": 89.99,
     "ts": 1798589494
+  },
+  "ASIN_B0HM3H5WDF": {
+    "price": 30,
+    "ts": 1798661852
+  },
+  "PROD_B0HM3H5WDF": {
+    "price": 30,
+    "ts": 1798661852
+  },
+  "IMG_51bqzfPtJ-L": {
+    "price": 30,
+    "ts": 1798661852
+  },
+  "TITLE_المراعي زبادي يوناني وفراولة": {
+    "price": 30,
+    "ts": 1798661852
   }
 }
