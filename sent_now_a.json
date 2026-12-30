@@ -14,16 +14,16 @@
     "area": "ALEXANDRIA"
   },
   "ASIN_B0FWCD6MVF": {
-    "price": 108.5,
-    "ts": 1798180505
+    "price": 93,
+    "ts": 1798671956
   },
   "PROD_B0FWCD6MVF": {
-    "price": 108.5,
-    "ts": 1798180505
+    "price": 93,
+    "ts": 1798671956
   },
   "IMG_41YCpVjmXwL": {
-    "price": 108.5,
-    "ts": 1798180505
+    "price": 93,
+    "ts": 1798671956
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
@@ -672,5 +672,9 @@
   "TITLE_طماطم 1 كجم من فريش بيك": {
     "price": 30.45,
     "ts": 1798647749
+  },
+  "TITLE_فرانكفورترز لحم بقري من مفاز": {
+    "price": 93,
+    "ts": 1798671956
   }
 }
