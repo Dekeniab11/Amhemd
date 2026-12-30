@@ -197,6 +197,17 @@ def try_panel(page, context, cfg):
                 if field:
                     break
     print("AREA SET: field = %s" % (field or "not found"))
+    # Say what the panel actually is when the query brings back nothing: the
+    # ids only, never the text, because this log is public.
+    try:
+        shape = target.evaluate(
+            "() => { const d = document.querySelector('[role=dialog]') || document.body; "
+            "const list = [...d.querySelectorAll('input,ul,ol,li,[role=option],[role=listbox]')].slice(0, 10); "
+            "return list.map(e => e.tagName + '#' + (e.id || '-') + '.' + String(e.className || '').slice(0, 30)).join(' ; '); }"
+        )
+        print("AREA SET: panel shape = %s" % (shape or "empty")[:400])
+    except Exception as e:
+        print("AREA SET: panel shape failed %s" % type(e).__name__)
     if not field:
         return target, False
 
