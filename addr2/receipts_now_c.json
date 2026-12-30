@@ -1,4 +1,37 @@
 {
- "ts": 1798645427,
- "receipts": []
+ "ts": 1798647236,
+ "receipts": [
+  {
+   "ts": 1798646882,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Pick Mix Salad Cabbage\n💰 24.85 جنيه بدل 38.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6K1V?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6401
+  },
+  {
+   "ts": 1798646885,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Pick Mix Salad Cabbage\n💰 24.85 جنيه بدل 38.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6K1V?tag=shoppingof14-21",
+   "photo": false,
+   "message_id": 32175
+  },
+  {
+   "ts": 1798647033,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Mafaza Chicken Live & Gazzard\n💰 60.16 جنيه بدل 94\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCBPXVL?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6404
+  },
+  {
+   "ts": 1798647034,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Mafaza Chicken Live & Gazzard\n💰 60.16 جنيه بدل 94\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCBPXVL?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32178
+  }
+ ]
 }
