@@ -1,21 +1,37 @@
 {
- "ts": 1798635022,
+ "ts": 1798636830,
  "receipts": [
   {
-   "ts": 1798634649,
+   "ts": 1798636461,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 6389
+   "message_id": 6390
   },
   {
-   "ts": 1798634649,
+   "ts": 1798636461,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 32140
+   "message_id": 32144
+  },
+  {
+   "ts": 1798636463,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 كوسة من اجروفيت 500 جرام، مصر\n💰 24.75 جنيه بدل 42.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCWNVKB?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6391
+  },
+  {
+   "ts": 1798636463,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 كوسة من اجروفيت 500 جرام، مصر\n💰 24.75 جنيه بدل 42.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCWNVKB?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32145
   }
  ]
 }
