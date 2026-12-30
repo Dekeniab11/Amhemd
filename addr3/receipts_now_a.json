@@ -1,4 +1,21 @@
 {
- "ts": 1798645744,
- "receipts": []
+ "ts": 1798647507,
+ "receipts": [
+  {
+   "ts": 1798646914,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 طماطم 1 كجم من فريش بيك\n💰 30.45 جنيه بدل 49.5\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6KC4?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6402
+  },
+  {
+   "ts": 1798646915,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 طماطم 1 كجم من فريش بيك\n💰 30.45 جنيه بدل 49.5\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3VD6KC4?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32176
+  }
+ ]
 }
