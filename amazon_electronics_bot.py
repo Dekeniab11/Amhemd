@@ -334,33 +334,45 @@ def parse_cookies(raw):
 
 # ----------------------------------------------------------------- parsing
 CARD_JS = """
-() => Array.from(document.querySelectorAll('div[data-asin]'))
-  .map(card => {
-    const asin = (card.getAttribute('data-asin') || '').trim();
-    if (!asin) return null;
-    // Search results and browse grids share data-asin; a product tile always
-    // carries a price, which is what tells it apart from the cart or nav widgets.
+() => {
+  const out = [];
+  const seen = new Set();
+  const links = document.querySelectorAll('a[href*="/dp/"]');
+  for (const a of links) {
+    const m = (a.getAttribute('href') || '').match(/\\/dp\\/([A-Z0-9]{10})/);
+    if (!m) continue;
+    const asin = m[1];
+    if (seen.has(asin)) continue;
+    let node = a, card = null;
+    for (let i = 0; i < 7 && node; i++) {
+      node = node.parentElement;
+      if (!node) break;
+      if (node.querySelector('.a-price')) { card = node; break; }
+    }
+    if (!card) continue;
     const priceEl = card.querySelector('.a-price:not(.a-text-price) .a-offscreen')
                  || card.querySelector('.a-price .a-offscreen');
-    if (!priceEl) return null;
-    const h2 = card.querySelector('h2, h3');
-    const imgEl = card.querySelector('img.s-image, img[src*="images-amazon"], img[data-image-index]');
-    const listEl = card.querySelector('span.a-price.a-text-price .a-offscreen')
-                || card.querySelector('.a-text-price .a-offscreen');
+    if (!priceEl) continue;
+    const listEl = card.querySelector('.a-text-price .a-offscreen');
+    const imgEl = card.querySelector('img.s-image, img[src*="images-amazon"]');
+    const h = card.querySelector('h2, h3');
     const text = (card.innerText || '');
     const badge = text.match(/-\\s?(\\d{1,2})\\s?%/);
-    const alt = imgEl ? (imgEl.getAttribute('alt') || '') : '';
-    return {
+    const title = h ? (h.innerText || '').trim().replace(/\\s+/g, ' ')
+                    : (imgEl ? (imgEl.getAttribute('alt') || '').trim().replace(/\\s+/g, ' ') : '');
+    seen.add(asin);
+    out.push({
       asin: asin,
-      title: h2 ? (h2.innerText || '').trim().replace(/\\s+/g, ' ') : alt.trim().replace(/\\s+/g, ' '),
-      price: priceEl ? priceEl.textContent : '',
+      title: title,
+      price: priceEl.textContent,
       list: listEl ? listEl.textContent : '',
       img: imgEl ? imgEl.src : '',
       badge: badge ? badge[1] : '',
       sponsored: /Sponsored|مُموّل|مدعوم/.test(text)
-    };
-  })
-  .filter(x => x && x.asin && (x.title || x.img))
+    });
+  }
+  return out;
+}
 """
 
 
@@ -453,46 +465,42 @@ def open_deals(page, url):
     return True
 
 
+NAV_NOISE = ("sign in", "account", "cart", "orders", "help", "hello", "prime",
+             "sell", "gift card", "registry", "subscribe", "customer service",
+             "تسجيل", "الحساب", "السلة", "طلبات", "مساعدة", "بيع")
+
+
 def discover_sections(page):
-    """The deals page's own department filters are the section list."""
-    if not open_deals(page, DEALS_URL):
-        return []
-    try:
-        page.wait_for_selector('div[data-asin]', timeout=12000)
-    except Exception:
-        pass
-    try:
-        links = page.evaluate(
-            """
-            () => Array.from(document.querySelectorAll('a[href]'))
-              .map(a => ({href: a.getAttribute('href') || '',
-                          label: (a.innerText || '').trim().replace(/\\s+/g, ' ')}))
-              .filter(x => x.label && x.label.length <= 40 &&
-                           (x.href.indexOf('goldbox') >= 0 || x.href.indexOf('deals') >= 0 ||
-                            x.href.indexOf('node=') >= 0))
-            """
-        )
-    except Exception as exc:
-        log("DISCOVER: filter read failed (%s)" % type(exc).__name__)
-        return []
-    found = []
+    """Every electronics department on the site, plus the deals page.
+
+    The department links come from the store's own navigation; the deals page is
+    added as one more section because it carries offers the department grids do
+    not show.
+    """
+    sections = []
+    if open_deals(page, SEARCH.format(alias=ENTRY_ALIAS)):
+        try:
+            page.wait_for_selector('a[href*="/s?i="], a[href*="node="]', timeout=12000)
+        except Exception:
+            pass
+        for label, key, target in section_links(page):
+            low = (label or "").lower()
+            if not looks_electronics(label) or any(n in low for n in NAV_NOISE):
+                continue
+            sections.append((label, target))
     seen = set()
-    for item in links or []:
-        href = item.get("href") or ""
-        label = item.get("label") or ""
-        if not href:
+    unique = []
+    for label, target in sections:
+        if target in seen:
             continue
-        url = href if href.startswith("http") else BASE + href
-        key = url.split("&ref_")[0].split("?ref_")[0]
-        if key in seen:
-            continue
-        seen.add(key)
-        found.append((label, url))
-    log("DISCOVER: %d department filters on the deals page" % len(found))
-    if len(found) < 3:
-        log("DISCOVER: too few filters, scanning the deals page itself")
-        found = [("كل العروض", DEALS_URL)]
-    return found
+        seen.add(target)
+        unique.append((label, target))
+    log("DISCOVER: %d electronics departments" % len(unique))
+    if len(unique) < 3:
+        log("DISCOVER: navigation gave too little, using the built-in list")
+        unique = [(label, SEARCH.format(alias=alias)) for label, alias in FALLBACK_SECTIONS]
+    unique.append(("عروض اليوم (Today's Deals)", DEALS_URL))
+    return unique
 
 
 def page_facts(page):
@@ -683,9 +691,9 @@ def run():
         int((time.time() - started) / 60),
     )
     if checked == 0:
-        log("WARNING: nothing was read this round, no message sent")
-    else:
-        send_text(summary, summary_targets())
+        summary += "\n⚠️ الجولة ما قرأت ولا منتج — في مشكلة في القراءة"
+        log("WARNING: nothing was read this round")
+    send_text(summary, summary_targets())
     log(summary)
     if sample_link:
         log("SAMPLE TAGGED LINK: %s" % sample_link)
