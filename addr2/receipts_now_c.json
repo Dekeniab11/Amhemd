@@ -1,4 +1,37 @@
 {
- "ts": 1798731811,
- "receipts": []
+ "ts": 1798733644,
+ "receipts": [
+  {
+   "ts": 1798733286,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Pick Mix Stuffed\n💰 29.75 جنيه بدل 46\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3TRX9KQ?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6542
+  },
+  {
+   "ts": 1798733287,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Pick Mix Stuffed\n💰 29.75 جنيه بدل 46\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3TRX9KQ?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32484
+  },
+  {
+   "ts": 1798733288,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Fresh Source Tomatoes\n💰 35 جنيه بدل 55\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G64GD43P?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6543
+  },
+  {
+   "ts": 1798733289,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Fresh Source Tomatoes\n💰 35 جنيه بدل 55\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G64GD43P?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32485
+  }
+ ]
 }
