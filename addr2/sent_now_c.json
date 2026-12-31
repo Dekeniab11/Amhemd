@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2481,
+    "items": 2465,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52986422754",
-    "stats_written_at": 1798729979,
+    "run_id": "52990938443",
+    "stats_written_at": 1798731811,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -60,10 +60,6 @@
     "price": 93,
     "ts": 1798693774
   },
-  "TITLE_فلفل احمر حار من اجروفيت 250": {
-    "price": 17.75,
-    "ts": 1798124816
-  },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
     "ts": 1798720662
@@ -95,10 +91,6 @@
   "TITLE_agrovate cherry tomatoes": {
     "price": 39.5,
     "ts": 1798463262
-  },
-  "TITLE_مافا طماطم تشيري بونيت 500": {
-    "price": 76,
-    "ts": 1798124815
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
