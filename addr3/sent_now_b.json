@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1967,
+    "items": 1966,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52983096331",
-    "stats_written_at": 1798728496,
+    "run_id": "52987496680",
+    "stats_written_at": 1798730296,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -27,22 +27,6 @@
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
     "ts": 1798368322
-  },
-  "ASIN_B0DW13GWHT": {
-    "price": 18,
-    "ts": 1798123326
-  },
-  "PROD_B0DW13GWHT": {
-    "price": 18,
-    "ts": 1798123326
-  },
-  "IMG_31RIQ2qB2jL": {
-    "price": 18,
-    "ts": 1798123326
-  },
-  "TITLE_chupa chups melody pops cola": {
-    "price": 18,
-    "ts": 1798123326
   },
   "ASIN_B07T1BVB7H": {
     "price": 107.95,
