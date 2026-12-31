@@ -395,5 +395,21 @@
   "TITLE_pico black seed honey": {
     "price": 82.5,
     "ts": 1798666351
+  },
+  "ASIN_B08WJN3RXQ": {
+    "price": 57.86,
+    "ts": 1798722556
+  },
+  "PROD_B08WJN3RXQ": {
+    "price": 57.86,
+    "ts": 1798722556
+  },
+  "IMG_31-w4zyn6IL": {
+    "price": 57.86,
+    "ts": 1798722556
+  },
+  "TITLE_johnson s kids conditioner n": {
+    "price": 57.86,
+    "ts": 1798722556
   }
 }
