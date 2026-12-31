@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1943,
+    "items": 1941,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "53042272859",
-    "stats_written_at": 1798753661,
+    "run_id": "53045920316",
+    "stats_written_at": 1798755448,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -27,22 +27,6 @@
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
     "ts": 1798368322
-  },
-  "ASIN_B0FY3DF78H": {
-    "price": 25,
-    "ts": 1798148518
-  },
-  "PROD_B0FY3DF78H": {
-    "price": 25,
-    "ts": 1798148518
-  },
-  "IMG_31vBpN0ObBL": {
-    "price": 25,
-    "ts": 1798148518
-  },
-  "TITLE_كريسينا دايت من الاصدقة، 200": {
-    "price": 25,
-    "ts": 1798148518
   },
   "ASIN_B0G1YS4VXV": {
     "price": 35,
