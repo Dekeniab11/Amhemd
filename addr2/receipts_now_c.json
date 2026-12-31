@@ -1,21 +1,4 @@
 {
- "ts": 1798740823,
- "receipts": [
-  {
-   "ts": 1798740138,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 54% في أمازون ناو\n📦 Valley Greens - Mushroom 200g\n💰 37.95 جنيه بدل 83\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNM9MRV?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6562
-  },
-  {
-   "ts": 1798740139,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 54% في أمازون ناو\n📦 Valley Greens - Mushroom 200g\n💰 37.95 جنيه بدل 83\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNM9MRV?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32517
-  }
- ]
+ "ts": 1798742601,
+ "receipts": []
 }
