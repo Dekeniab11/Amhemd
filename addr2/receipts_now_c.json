@@ -1,21 +1,4 @@
 {
- "ts": 1798746192,
- "receipts": [
-  {
-   "ts": 1798745990,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Delimore Beef Sausages\n💰 170 جنيه بدل 340\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FZTXG56Z?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6592
-  },
-  {
-   "ts": 1798745990,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Delimore Beef Sausages\n💰 170 جنيه بدل 340\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FZTXG56Z?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32558
-  }
- ]
+ "ts": 1798747993,
+ "receipts": []
 }
