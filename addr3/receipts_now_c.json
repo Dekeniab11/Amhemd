@@ -1,21 +1,53 @@
 {
- "ts": 1798751964,
+ "ts": 1798753931,
  "receipts": [
   {
-   "ts": 1798751619,
+   "ts": 1798753567,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 6597
+   "message_id": 6598
   },
   {
-   "ts": 1798751619,
+   "ts": 1798753567,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 32574
+   "message_id": 32579
+  },
+  {
+   "ts": 1798753568,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Valley Greens - Beetroot 500g\n💰 18.5 جنيه بدل 29\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNCKFR2?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6599
+  },
+  {
+   "ts": 1798753569,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Valley Greens - Beetroot 500g\n💰 18.5 جنيه بدل 29\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNCKFR2?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32580
+  },
+  {
+   "ts": 1798753570,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 شمام من اجروفيت 800 جرام، مصر\n💰 35.95 جنيه بدل 58.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCR27BG?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6600
+  },
+  {
+   "ts": 1798753570,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 39% في أمازون ناو\n📦 شمام من اجروفيت 800 جرام، مصر\n💰 35.95 جنيه بدل 58.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCR27BG?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32581
   }
  ]
 }
