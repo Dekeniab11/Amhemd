@@ -2,9 +2,18 @@ name: carrefour-egypt-radar
 
 on:
   workflow_dispatch: {}
+  schedule:
+    # Fallback for the hourly dispatch: when the :00 round never starts (the
+    # scheduler dropped it, as it did for 09:00Z on 2026-12-31), this one takes
+    # the hour instead. The guard job below exits without scanning whenever a
+    # round already started in the last 45 minutes, so a normal hour never runs
+    # twice. Dedupe on the offers is untouched: nothing is sent twice even if
+    # both triggers land.
+    - cron: "30 * * * *"
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: carrefour-radar
@@ -23,7 +32,49 @@ env:
   NUM_GROUPS: "8"
 
 jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - name: Fallback guard (a round that already started this hour wins)
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          # Judge on the real start time of the last other run, never on a
+          # flag: a stale flag would either double-run an hour or wedge the
+          # fallback shut for good.
+          minutes=$(curl -fsS -H "Authorization: Bearer $GH_TOKEN" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/carrefour.yml/runs?per_page=10" \
+            | python3 -c '
+          import json, sys, datetime
+          d = json.load(sys.stdin)
+          me = sys.argv[1]
+          runs = [r for r in d.get("workflow_runs", []) if str(r.get("id")) != me]
+          if not runs:
+              print("")
+          else:
+              t = datetime.datetime.strptime(runs[0]["created_at"], "%Y-%m-%dT%H:%M:%SZ")
+              print(int((datetime.datetime.utcnow() - t).total_seconds() // 60))
+          ' "${GITHUB_RUN_ID}")
+          echo "minutes since the last other run: ${minutes:-none}"
+          if [ "${GITHUB_EVENT_NAME}" != "schedule" ]; then
+            echo "not the scheduled fallback, running normally"
+            echo "skip=0" >> "$GITHUB_OUTPUT"
+          elif [ -n "$minutes" ] && [ "$minutes" -lt 45 ]; then
+            echo "a round already started ${minutes} minutes ago, the fallback exits without scanning"
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "no round in the last 45 minutes, the fallback takes this hour"
+            echo "skip=0" >> "$GITHUB_OUTPUT"
+          fi
+
   scan:
+    needs: guard
+    if: ${{ always() && needs.guard.outputs.skip != '1' }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
@@ -105,8 +156,8 @@ jobs:
           retention-days: 1
 
   report:
-    needs: scan
-    if: ${{ always() }}
+    needs: [guard, scan]
+    if: ${{ always() && needs.guard.outputs.skip != '1' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
