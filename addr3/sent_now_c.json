@@ -56,54 +56,6 @@
     "price": 17.75,
     "ts": 1798445618
   },
-  "ASIN_B0HMNTG79D": {
-    "price": 13.5,
-    "ts": 1798135729
-  },
-  "PROD_B0HMNTG79D": {
-    "price": 13.5,
-    "ts": 1798135729
-  },
-  "IMG_31tSdjfHbuL": {
-    "price": 13.5,
-    "ts": 1798135729
-  },
-  "TITLE_valley greens balady lemon 2": {
-    "price": 13.5,
-    "ts": 1798135729
-  },
-  "ASIN_B0HMNMDJ9S": {
-    "price": 25,
-    "ts": 1798135730
-  },
-  "PROD_B0HMNMDJ9S": {
-    "price": 25,
-    "ts": 1798135730
-  },
-  "IMG_41s3f5qR2cL": {
-    "price": 25,
-    "ts": 1798135730
-  },
-  "TITLE_valley greens iceberg lettuc": {
-    "price": 25,
-    "ts": 1798135730
-  },
-  "ASIN_B0FWCVN1R9": {
-    "price": 59.75,
-    "ts": 1798136019
-  },
-  "PROD_B0FWCVN1R9": {
-    "price": 59.75,
-    "ts": 1798136019
-  },
-  "IMG_312DMLrwjgL": {
-    "price": 59.75,
-    "ts": 1798136019
-  },
-  "TITLE_موز محلي من اجروفيت عبوة من ": {
-    "price": 59.75,
-    "ts": 1798136019
-  },
   "ASIN_B0FWCTW563": {
     "price": 39.5,
     "ts": 1798461864
@@ -119,54 +71,6 @@
   "TITLE_طماطم كرزية من اجروفيت 250 ج": {
     "price": 39.5,
     "ts": 1798461864
-  },
-  "ASIN_B0FWCSLLKX": {
-    "price": 54.75,
-    "ts": 1798136023
-  },
-  "PROD_B0FWCSLLKX": {
-    "price": 54.75,
-    "ts": 1798136023
-  },
-  "IMG_21fIG+jjRZL": {
-    "price": 54.75,
-    "ts": 1798136023
-  },
-  "TITLE_فلفل ريد بيل من اجروفيت، عبو": {
-    "price": 54.75,
-    "ts": 1798136023
-  },
-  "ASIN_B0FM8C7GXW": {
-    "price": 92.63,
-    "ts": 1798136087
-  },
-  "PROD_B0FM8C7GXW": {
-    "price": 92.63,
-    "ts": 1798136087
-  },
-  "IMG_31fjQuSETXL": {
-    "price": 92.63,
-    "ts": 1798136087
-  },
-  "TITLE_معطر اكوا سينسيشن روز جولد م": {
-    "price": 92.63,
-    "ts": 1798136087
-  },
-  "ASIN_B0FTMHYKZ7": {
-    "price": 39.99,
-    "ts": 1798136188
-  },
-  "PROD_B0FTMHYKZ7": {
-    "price": 39.99,
-    "ts": 1798136188
-  },
-  "IMG_413O9O2I9RL": {
-    "price": 39.99,
-    "ts": 1798136188
-  },
-  "TITLE_كادبوري لوح شوكولاتة بالبندق": {
-    "price": 39.99,
-    "ts": 1798136188
   },
   "TITLE_فرانكفورترز لحم بقري من مفاز": {
     "price": 93,
@@ -731,5 +635,37 @@
   "TITLE_valley greens mushroom 200g": {
     "price": 37.95,
     "ts": 1798740536
+  },
+  "ASIN_B0HMNMDJ9S": {
+    "price": 25,
+    "ts": 1798742328
+  },
+  "PROD_B0HMNMDJ9S": {
+    "price": 25,
+    "ts": 1798742328
+  },
+  "IMG_41s3f5qR2cL": {
+    "price": 25,
+    "ts": 1798742328
+  },
+  "TITLE_valley greens iceberg lettuc": {
+    "price": 25,
+    "ts": 1798742328
+  },
+  "ASIN_B0HMNTG79D": {
+    "price": 13.5,
+    "ts": 1798742330
+  },
+  "PROD_B0HMNTG79D": {
+    "price": 13.5,
+    "ts": 1798742330
+  },
+  "IMG_31tSdjfHbuL": {
+    "price": 13.5,
+    "ts": 1798742330
+  },
+  "TITLE_valley greens balady lemon 2": {
+    "price": 13.5,
+    "ts": 1798742330
   }
 }
