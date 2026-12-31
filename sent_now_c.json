@@ -4,30 +4,14 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2474,
+    "items": 2475,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52919941625",
-    "stats_written_at": 1798701255,
+    "run_id": "52922564961",
+    "stats_written_at": 1798702456,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
-  },
-  "ASIN_B0FWCY234L": {
-    "price": 13.5,
-    "ts": 1798096057
-  },
-  "PROD_B0FWCY234L": {
-    "price": 13.5,
-    "ts": 1798096057
-  },
-  "IMG_21v4OhS2glL": {
-    "price": 13.5,
-    "ts": 1798096057
-  },
-  "TITLE_agrovate fresh lemons": {
-    "price": 13.5,
-    "ts": 1798096057
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,

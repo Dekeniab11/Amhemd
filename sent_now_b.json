@@ -4,12 +4,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1989,
+    "items": 1988,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52919941625",
-    "stats_written_at": 1798701134,
+    "run_id": "52922564961",
+    "stats_written_at": 1798702319,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -44,22 +44,6 @@
   "TITLE_chupa chups melody pops cola": {
     "price": 18,
     "ts": 1798123326
-  },
-  "ASIN_B0DYZ4PKWC": {
-    "price": 18.4,
-    "ts": 1798096239
-  },
-  "PROD_B0DYZ4PKWC": {
-    "price": 18.4,
-    "ts": 1798096239
-  },
-  "IMG_41DrVcbfBnL": {
-    "price": 18.4,
-    "ts": 1798096239
-  },
-  "TITLE_مجموعة خيط تنظيف الأسنان وعو": {
-    "price": 18.4,
-    "ts": 1798096239
   },
   "ASIN_B07T1BVB7H": {
     "price": 107.95,
