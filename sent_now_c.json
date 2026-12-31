@@ -47,15 +47,15 @@
   },
   "ASIN_B0FWCD6MVF": {
     "price": 93,
-    "ts": 1798691394
+    "ts": 1798692631
   },
   "PROD_B0FWCD6MVF": {
     "price": 93,
-    "ts": 1798691394
+    "ts": 1798692631
   },
   "IMG_41YCpVjmXwL": {
     "price": 93,
-    "ts": 1798691394
+    "ts": 1798692631
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
@@ -80,22 +80,6 @@
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
     "ts": 1798180634
-  },
-  "ASIN_B07RRD77HB": {
-    "price": 12,
-    "ts": 1798087072
-  },
-  "PROD_B07RRD77HB": {
-    "price": 12,
-    "ts": 1798087072
-  },
-  "IMG_31fk28gobLL": {
-    "price": 12,
-    "ts": 1798087072
-  },
-  "TITLE_mafa dill 100 gm": {
-    "price": 12,
-    "ts": 1798087072
   },
   "ASIN_B0BVBVV1SW": {
     "price": 15.25,
@@ -759,6 +743,6 @@
   },
   "TITLE_فرانكفورترز لحم بقري من مفاز": {
     "price": 93,
-    "ts": 1798691394
+    "ts": 1798692631
   }
 }
