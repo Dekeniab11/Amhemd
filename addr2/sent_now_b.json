@@ -7,8 +7,8 @@
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52944117091",
-    "stats_written_at": 1798711857,
+    "run_id": "52948343202",
+    "stats_written_at": 1798713689,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -27,26 +27,6 @@
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
     "ts": 1798213128
-  },
-  "ASIN_B0BKL3LND8": {
-    "price": 19.99,
-    "ts": 1798106714
-  },
-  "PROD_B0BKL3LND8": {
-    "price": 19.99,
-    "ts": 1798106714
-  },
-  "IMG_41mSma8Xp0L": {
-    "price": 19.99,
-    "ts": 1798106714
-  },
-  "TITLE_كادبوري لوح شوكولاتة اوريو م": {
-    "price": 19.99,
-    "ts": 1798106714
-  },
-  "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
-    "price": 64,
-    "ts": 1798106936
   },
   "ASIN_B085D3QHQX": {
     "price": 28.5,
