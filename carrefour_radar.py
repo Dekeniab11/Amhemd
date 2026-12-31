@@ -194,6 +194,12 @@ PRIORITY_PAGES = int((os.environ.get("PRIORITY_PAGES") or "8").strip())
 # than rescuing every blank page, so a group may spend at most this many
 # reloads in a round; past it the blank page is written off and counted.
 RELOAD_CAP = int((os.environ.get("RELOAD_CAP") or "6").strip())
+# An empty product grid is a failure, not an empty category: since 31 Dec the
+# site serves the page shell with no products to the runners while a normal
+# browser still gets the grid. Retries are spaced out (seconds), and every
+# attempt counts against RELOAD_CAP, so a group cannot hammer the site.
+EMPTY_BACKOFF = tuple(
+    int(x) for x in (os.environ.get("EMPTY_BACKOFF") or "6,14,26").split(",") if x.strip())
 MAX_CATALOG_PAGES = 400
 EXTRA_PAGES = int((os.environ.get("EXTRA_PAGES") or "2").strip())
 CURSOR_KEY = "__cursor__"
@@ -655,27 +661,40 @@ def scan_main():
                 stats["reloads_skipped"] += 1
                 print(f"reload cap {RELOAD_CAP} spent, blank written off:", url)
             elif not items and url not in stats["reloaded_urls"]:
-                # A page that comes back with nothing gets one reload in the
-                # same context before the area is written off. It replaces the
-                # old nine-minute wait in a fresh context, which never brought
-                # an area back in forty rounds and cost the round ten minutes.
-                # The reload belongs to this URL alone: every empty page gets
-                # its own single reload, up to the group's cap.
+                # An empty product grid is a failure, not an empty category.
+                # Since 31 Dec the site serves the shell with no products to
+                # the runners while a normal browser still gets the grid, so a
+                # single reload gave up too early. Each retry waits longer
+                # (EMPTY_BACKOFF), stops the moment products appear, and every
+                # attempt counts against the group's RELOAD_CAP so a group can
+                # never hammer the site. A category that is genuinely empty
+                # still ends as empty once the retries are spent.
                 stats["reloaded_urls"].append(url)
-                stats["reloads"] += 1
-                print("empty page, reloading once:", url)
-                try:
-                    page.reload(wait_until="domcontentloaded", timeout=45000)
+                recovered = False
+                for attempt, pause in enumerate(EMPTY_BACKOFF, start=1):
+                    if stats["reloads"] >= RELOAD_CAP or time_up():
+                        stats["reloads_skipped"] += 1
+                        print(f"retry budget spent after {attempt - 1} tries:", url)
+                        break
+                    stats["reloads"] += 1
+                    print(f"empty page, retry {attempt}/{len(EMPTY_BACKOFF)} in {pause}s:", url)
                     try:
-                        page.wait_for_selector('a[href*="/p/"]', timeout=10000)
-                    except Exception:
-                        pass
-                    page.wait_for_timeout(1500)
-                    items = page.evaluate(CARD_JS)
-                    if items:
-                        print("reload recovered products at", url)
-                except Exception as e:
-                    print("reload failed:", type(e).__name__)
+                        page.wait_for_timeout(pause * 1000)
+                        page.reload(wait_until="domcontentloaded", timeout=45000)
+                        try:
+                            page.wait_for_selector('a[href*="/p/"]', timeout=10000)
+                        except Exception:
+                            pass
+                        page.wait_for_timeout(1500)
+                        items = page.evaluate(CARD_JS)
+                        if items:
+                            print(f"retry {attempt} recovered products at", url)
+                            recovered = True
+                            break
+                    except Exception as e:
+                        print("retry failed:", type(e).__name__)
+                if not recovered:
+                    print("empty page after retries, written off:", url)
             if not items:
                 return pnum, True
             if seen_first and items[0]["id"] == seen_first:
@@ -767,9 +786,10 @@ def scan_main():
         # Carrefour answers in three shapes and each is recorded separately: the
         # anti-bot wall (written off at once), a blank document with no title and
         # no body (a page that never rendered), and a real page that simply
-        # carried no products. An empty page gets one reload in the same context
-        # before the area is written off; the old nine-minute wait in a fresh
-        # context never brought an area back in forty rounds.
+        # carried no products. An empty page gets spaced-out retries in the same
+        # context before the area is written off, all of them inside the group's
+        # RELOAD_CAP; the old nine-minute wait in a fresh context never brought
+        # an area back in forty rounds.
         for area in GROUP_AREAS:
             if not ok():
                 break
