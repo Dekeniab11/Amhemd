@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1994,
+    "items": 2015,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "52923845631",
-    "stats_written_at": 1798702873,
+    "run_id": "52927649112",
+    "stats_written_at": 1798704703,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -27,22 +27,6 @@
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
     "ts": 1798213128
-  },
-  "ASIN_B0DYZ4PKWC": {
-    "price": 18.4,
-    "ts": 1798097661
-  },
-  "PROD_B0DYZ4PKWC": {
-    "price": 18.4,
-    "ts": 1798097661
-  },
-  "IMG_41DrVcbfBnL": {
-    "price": 18.4,
-    "ts": 1798097661
-  },
-  "TITLE_elite flamelite dental floss": {
-    "price": 18.4,
-    "ts": 1798097661
   },
   "ASIN_B0BKL3LND8": {
     "price": 19.99,
