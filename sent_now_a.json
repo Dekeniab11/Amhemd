@@ -49,166 +49,6 @@
     "price": 64,
     "ts": 1798205526
   },
-  "ASIN_B0FWCVN1R9": {
-    "price": 59.75,
-    "ts": 1798126312
-  },
-  "PROD_B0FWCVN1R9": {
-    "price": 59.75,
-    "ts": 1798126312
-  },
-  "IMG_312DMLrwjgL": {
-    "price": 59.75,
-    "ts": 1798126312
-  },
-  "TITLE_agrovate fresh bananas": {
-    "price": 59.75,
-    "ts": 1798126312
-  },
-  "ASIN_B08X49S1Z6": {
-    "price": 28,
-    "ts": 1798126391
-  },
-  "PROD_B08X49S1Z6": {
-    "price": 28,
-    "ts": 1798126391
-  },
-  "IMG_4135CE8KF1S": {
-    "price": 28,
-    "ts": 1798126391
-  },
-  "TITLE_loacker crispy wafers": {
-    "price": 28,
-    "ts": 1798126391
-  },
-  "ASIN_B0FTMHYKZ7": {
-    "price": 39.99,
-    "ts": 1798126449
-  },
-  "PROD_B0FTMHYKZ7": {
-    "price": 39.99,
-    "ts": 1798126449
-  },
-  "IMG_413O9O2I9RL": {
-    "price": 39.99,
-    "ts": 1798126449
-  },
-  "TITLE_cadbury dairy milk chocolate": {
-    "price": 39.99,
-    "ts": 1798126449
-  },
-  "ASIN_B07QZNNQZ2": {
-    "price": 20.13,
-    "ts": 1798126536
-  },
-  "PROD_B07QZNNQZ2": {
-    "price": 20.13,
-    "ts": 1798126536
-  },
-  "IMG_41Ki9JyzHPL": {
-    "price": 20.13,
-    "ts": 1798126536
-  },
-  "TITLE_cooks salt 700g": {
-    "price": 20.13,
-    "ts": 1798126536
-  },
-  "ASIN_B0114E6PQI": {
-    "price": 29.7,
-    "ts": 1798126630
-  },
-  "PROD_B0114E6PQI": {
-    "price": 29.7,
-    "ts": 1798126630
-  },
-  "IMG_41l5ELSIDNL": {
-    "price": 29.7,
-    "ts": 1798126630
-  },
-  "TITLE_bobana vitamin c sheet mask ": {
-    "price": 29.7,
-    "ts": 1798126630
-  },
-  "ASIN_B00H56KCUU": {
-    "price": 345.58,
-    "ts": 1798126635
-  },
-  "PROD_B00H56KCUU": {
-    "price": 345.58,
-    "ts": 1798126635
-  },
-  "IMG_21D8553DTLL": {
-    "price": 345.58,
-    "ts": 1798126635
-  },
-  "TITLE_maybelline new york baby ski": {
-    "price": 345.58,
-    "ts": 1798126635
-  },
-  "ASIN_B0114C7JQU": {
-    "price": 136.85,
-    "ts": 1798126637
-  },
-  "PROD_B0114C7JQU": {
-    "price": 136.85,
-    "ts": 1798126637
-  },
-  "IMG_31jk3Bykr0L": {
-    "price": 136.85,
-    "ts": 1798126637
-  },
-  "TITLE_bobana hair serum jojoba oil": {
-    "price": 136.85,
-    "ts": 1798126637
-  },
-  "ASIN_B08WJMSZYJ": {
-    "price": 55.76,
-    "ts": 1798126639
-  },
-  "PROD_B08WJMSZYJ": {
-    "price": 55.76,
-    "ts": 1798126639
-  },
-  "IMG_3190gFAuqML": {
-    "price": 55.76,
-    "ts": 1798126639
-  },
-  "TITLE_bobana natural mud mask 400 ": {
-    "price": 55.76,
-    "ts": 1798126639
-  },
-  "ASIN_B0114C3GDA": {
-    "price": 49.3,
-    "ts": 1798126640
-  },
-  "PROD_B0114C3GDA": {
-    "price": 49.3,
-    "ts": 1798126640
-  },
-  "IMG_31PR0CxGe0L": {
-    "price": 49.3,
-    "ts": 1798126640
-  },
-  "TITLE_bobana bobana shea butter mu": {
-    "price": 49.3,
-    "ts": 1798126640
-  },
-  "ASIN_B093G5FLP8": {
-    "price": 25,
-    "ts": 1798126727
-  },
-  "PROD_B093G5FLP8": {
-    "price": 25,
-    "ts": 1798126727
-  },
-  "IMG_41NmtS2Sl7L": {
-    "price": 25,
-    "ts": 1798126727
-  },
-  "TITLE_dobella basil seed drink": {
-    "price": 25,
-    "ts": 1798126727
-  },
   "ASIN_B08WJMVXXG": {
     "price": 132.19,
     "ts": 1798160732
@@ -644,5 +484,21 @@
   "TITLE_فرانكفورترز لحم بقري من مفاز": {
     "price": 93,
     "ts": 1798693554
+  },
+  "ASIN_B0FWCVN1R9": {
+    "price": 59.75,
+    "ts": 1798731741
+  },
+  "PROD_B0FWCVN1R9": {
+    "price": 59.75,
+    "ts": 1798731741
+  },
+  "IMG_312DMLrwjgL": {
+    "price": 59.75,
+    "ts": 1798731741
+  },
+  "TITLE_موز محلي من اجروفيت عبوة من ": {
+    "price": 59.75,
+    "ts": 1798731741
   }
 }
