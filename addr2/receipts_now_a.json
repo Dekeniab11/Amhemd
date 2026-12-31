@@ -1,4 +1,117 @@
 {
- "ts": 1798731736,
- "receipts": []
+ "ts": 1798733523,
+ "receipts": [
+  {
+   "ts": 1798732916,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Agrovate Fresh Bananas\n💰 59.75 جنيه بدل 94.75\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVN1R9?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6532
+  },
+  {
+   "ts": 1798732916,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Agrovate Fresh Bananas\n💰 59.75 جنيه بدل 94.75\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVN1R9?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32474
+  },
+  {
+   "ts": 1798732980,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Loacker Crispy Wafers\n💰 28 جنيه بدل 48.8\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08X49S1Z6?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6533
+  },
+  {
+   "ts": 1798732980,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Loacker Crispy Wafers\n💰 28 جنيه بدل 48.8\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08X49S1Z6?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32475
+  },
+  {
+   "ts": 1798733034,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Cadbury Dairy Milk Chocolate\n💰 39.99 جنيه بدل 70\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FTMHYKZ7?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6535
+  },
+  {
+   "ts": 1798733035,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Cadbury Dairy Milk Chocolate\n💰 39.99 جنيه بدل 70\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FTMHYKZ7?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32477
+  },
+  {
+   "ts": 1798733118,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Cooks Salt 700g\n💰 20.13 جنيه بدل 37\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07QZNNQZ2?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6538
+  },
+  {
+   "ts": 1798733118,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Cooks Salt 700g\n💰 20.13 جنيه بدل 37\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07QZNNQZ2?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32480
+  },
+  {
+   "ts": 1798733206,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Bobana hair serum jojoba oil 100 ml 00\n💰 136.84 جنيه بدل 234.65\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0114C7JQU?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6539
+  },
+  {
+   "ts": 1798733206,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Bobana hair serum jojoba oil 100 ml 00\n💰 136.84 جنيه بدل 234.65\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0114C7JQU?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32481
+  },
+  {
+   "ts": 1798733207,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Bobana Natural Mud Mask 400 Gm | Bobana Natural Mud Mask\n💰 55.74 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJMSZYJ?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6540
+  },
+  {
+   "ts": 1798733208,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Bobana Natural Mud Mask 400 Gm | Bobana Natural Mud Mask\n💰 55.74 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJMSZYJ?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32482
+  },
+  {
+   "ts": 1798733209,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 47% في أمازون ناو\n📦 Bobana Bobana- shea butter mud mask, 400 gm | Shea Butter Mud Mask\n💰 49.21 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0114C3GDA?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6541
+  },
+  {
+   "ts": 1798733209,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 47% في أمازون ناو\n📦 Bobana Bobana- shea butter mud mask, 400 gm | Shea Butter Mud Mask\n💰 49.21 جنيه بدل 92.62\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0114C3GDA?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32483
+  }
+ ]
 }
