@@ -771,5 +771,21 @@
   "TITLE_fresh pick tomato": {
     "price": 30.45,
     "ts": 1798648346
+  },
+  "ASIN_B0HLFJGQM6": {
+    "price": 47.5,
+    "ts": 1798704438
+  },
+  "PROD_B0HLFJGQM6": {
+    "price": 47.5,
+    "ts": 1798704438
+  },
+  "IMG_31qWRSgwS7L": {
+    "price": 47.5,
+    "ts": 1798704438
+  },
+  "TITLE_yareen local bananas": {
+    "price": 47.5,
+    "ts": 1798704438
   }
 }
