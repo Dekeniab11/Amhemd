@@ -1,37 +1,21 @@
 {
- "ts": 1798717438,
+ "ts": 1798719201,
  "receipts": [
   {
-   "ts": 1798717094,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 40% في أمازون ناو\n📦 MAFA Dill 100 Gm\n💰 12 جنيه بدل 20\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07RRD77HB?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6505
-  },
-  {
-   "ts": 1798717094,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 40% في أمازون ناو\n📦 MAFA Dill 100 Gm\n💰 12 جنيه بدل 20\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07RRD77HB?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32416
-  },
-  {
-   "ts": 1798717095,
+   "ts": 1798718856,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 6506
+   "message_id": 6509
   },
   {
-   "ts": 1798717096,
+   "ts": 1798718856,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 MAFA Cherry Tomato Punnet 500 Gm\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 32417
+   "message_id": 32423
   }
  ]
 }
