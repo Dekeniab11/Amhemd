@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1964,
+    "items": 1967,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "53005340613",
-    "stats_written_at": 1798737471,
+    "run_id": "53009752117",
+    "stats_written_at": 1798739270,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -27,22 +27,6 @@
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
     "ts": 1798368322
-  },
-  "ASIN_B07T1BVB7H": {
-    "price": 107.95,
-    "ts": 1798132542
-  },
-  "PROD_B07T1BVB7H": {
-    "price": 107.95,
-    "ts": 1798132542
-  },
-  "IMG_31Es1FI65uL": {
-    "price": 107.95,
-    "ts": 1798132542
-  },
-  "TITLE_بلسم للاطفال من جونسون 500 م": {
-    "price": 107.95,
-    "ts": 1798132542
   },
   "ASIN_B08X5YTBFW": {
     "price": 28.5,
