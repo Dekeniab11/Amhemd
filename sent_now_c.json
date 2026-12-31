@@ -69,86 +69,6 @@
     "price": 76,
     "ts": 1798721321
   },
-  "ASIN_B0HMNTG79D": {
-    "price": 13.5,
-    "ts": 1798128143
-  },
-  "PROD_B0HMNTG79D": {
-    "price": 13.5,
-    "ts": 1798128143
-  },
-  "IMG_31tSdjfHbuL": {
-    "price": 13.5,
-    "ts": 1798128143
-  },
-  "TITLE_valley greens balady lemon 2": {
-    "price": 13.5,
-    "ts": 1798128143
-  },
-  "ASIN_B0G1ZGGVNW": {
-    "price": 82.5,
-    "ts": 1798128221
-  },
-  "PROD_B0G1ZGGVNW": {
-    "price": 82.5,
-    "ts": 1798128221
-  },
-  "IMG_31euPQrgKcL": {
-    "price": 82.5,
-    "ts": 1798128221
-  },
-  "TITLE_pico black seed honey": {
-    "price": 82.5,
-    "ts": 1798128221
-  },
-  "ASIN_B0FWCVN1R9": {
-    "price": 59.75,
-    "ts": 1798128444
-  },
-  "PROD_B0FWCVN1R9": {
-    "price": 59.75,
-    "ts": 1798128444
-  },
-  "IMG_312DMLrwjgL": {
-    "price": 59.75,
-    "ts": 1798128444
-  },
-  "TITLE_agrovate fresh bananas": {
-    "price": 59.75,
-    "ts": 1798128444
-  },
-  "ASIN_B0FWCSLLKX": {
-    "price": 54.75,
-    "ts": 1798128446
-  },
-  "PROD_B0FWCSLLKX": {
-    "price": 54.75,
-    "ts": 1798128446
-  },
-  "IMG_21fIG+jjRZL": {
-    "price": 54.75,
-    "ts": 1798128446
-  },
-  "TITLE_agrovate red bell peppers": {
-    "price": 54.75,
-    "ts": 1798128446
-  },
-  "ASIN_B0FM8C7GXW": {
-    "price": 92.63,
-    "ts": 1798128518
-  },
-  "PROD_B0FM8C7GXW": {
-    "price": 92.63,
-    "ts": 1798128518
-  },
-  "IMG_31fjQuSETXL": {
-    "price": 92.63,
-    "ts": 1798128518
-  },
-  "TITLE_frida air freshner rose gold": {
-    "price": 92.63,
-    "ts": 1798128518
-  },
   "ASIN_B0HMNMDJ9S": {
     "price": 28,
     "ts": 1798180977
@@ -744,5 +664,21 @@
   "TITLE_فلفل حلو مختلط من فريش سورس،": {
     "price": 35,
     "ts": 1798733323
+  },
+  "ASIN_B0HMNTG79D": {
+    "price": 13.5,
+    "ts": 1798734194
+  },
+  "PROD_B0HMNTG79D": {
+    "price": 13.5,
+    "ts": 1798734194
+  },
+  "IMG_31tSdjfHbuL": {
+    "price": 13.5,
+    "ts": 1798734194
+  },
+  "TITLE_valley greens balady lemon 2": {
+    "price": 13.5,
+    "ts": 1798734194
   }
 }
