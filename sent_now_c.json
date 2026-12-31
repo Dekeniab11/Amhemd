@@ -47,15 +47,15 @@
   },
   "ASIN_B0FWCD6MVF": {
     "price": 93,
-    "ts": 1798692631
+    "ts": 1798693829
   },
   "PROD_B0FWCD6MVF": {
     "price": 93,
-    "ts": 1798692631
+    "ts": 1798693829
   },
   "IMG_41YCpVjmXwL": {
     "price": 93,
-    "ts": 1798692631
+    "ts": 1798693829
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 108.5,
@@ -80,22 +80,6 @@
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
     "ts": 1798180634
-  },
-  "ASIN_B0BVBVV1SW": {
-    "price": 15.25,
-    "ts": 1798087402
-  },
-  "PROD_B0BVBVV1SW": {
-    "price": 15.25,
-    "ts": 1798087402
-  },
-  "IMG_51j2bGuw5OL": {
-    "price": 15.25,
-    "ts": 1798087402
-  },
-  "TITLE_knorr shish tawook mix pack ": {
-    "price": 15.25,
-    "ts": 1798087402
   },
   "ASIN_B08WJPPYRH": {
     "price": 27.6,
@@ -743,6 +727,6 @@
   },
   "TITLE_فرانكفورترز لحم بقري من مفاز": {
     "price": 93,
-    "ts": 1798692631
+    "ts": 1798693829
   }
 }
