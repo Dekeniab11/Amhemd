@@ -66,19 +66,19 @@
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798715264
+    "ts": 1798717096
   },
   "PROD_B07JLTDXHJ": {
     "price": 76,
-    "ts": 1798715264
+    "ts": 1798717096
   },
   "IMG_41IP63DffbL": {
     "price": 76,
-    "ts": 1798715264
+    "ts": 1798717096
   },
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
-    "ts": 1798715264
+    "ts": 1798717096
   },
   "ASIN_B0FWCTW563": {
     "price": 39.5,
@@ -755,5 +755,21 @@
   "TITLE_yareen local bananas": {
     "price": 47.5,
     "ts": 1798704438
+  },
+  "ASIN_B07RRD77HB": {
+    "price": 12,
+    "ts": 1798717094
+  },
+  "PROD_B07RRD77HB": {
+    "price": 12,
+    "ts": 1798717094
+  },
+  "IMG_31fk28gobLL": {
+    "price": 12,
+    "ts": 1798717094
+  },
+  "TITLE_mafa dill 100 gm": {
+    "price": 12,
+    "ts": 1798717094
   }
 }
