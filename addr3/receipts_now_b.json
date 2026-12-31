@@ -1,4 +1,21 @@
 {
- "ts": 1798732043,
- "receipts": []
+ "ts": 1798733844,
+ "receipts": [
+  {
+   "ts": 1798733352,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 شهد كبد دجاج طازج 500 جرام\n💰 46.2 جنيه بدل 74.5\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWK1BKBV?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6546
+  },
+  {
+   "ts": 1798733352,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 شهد كبد دجاج طازج 500 جرام\n💰 46.2 جنيه بدل 74.5\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWK1BKBV?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32488
+  }
+ ]
 }
