@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2007,
+    "items": 2008,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "53033616841",
-    "stats_written_at": 1798749685,
+    "run_id": "53037471043",
+    "stats_written_at": 1798751485,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -27,22 +27,6 @@
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
     "ts": 1798213128
-  },
-  "ASIN_B0DDY896Z5": {
-    "price": 63.25,
-    "ts": 1798144709
-  },
-  "PROD_B0DDY896Z5": {
-    "price": 63.25,
-    "ts": 1798144709
-  },
-  "IMG_31xU-fau6aL": {
-    "price": 63.25,
-    "ts": 1798144709
-  },
-  "TITLE_eva man look expert masculin": {
-    "price": 63.25,
-    "ts": 1798144709
   },
   "ASIN_B00EOLEXD6": {
     "price": 120.75,
