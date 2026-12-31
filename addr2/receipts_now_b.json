@@ -1,4 +1,53 @@
 {
- "ts": 1798731674,
- "receipts": []
+ "ts": 1798733454,
+ "receipts": [
+  {
+   "ts": 1798733012,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Fuchs Tooth Brushes Bi Level Soft Multicolor\n💰 28.5 جنيه بدل 61.24\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B085D3QHQX?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6534
+  },
+  {
+   "ts": 1798733012,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Fuchs Tooth Brushes Bi Level Soft Multicolor\n💰 28.5 جنيه بدل 61.24\n🏷 القسم: الصحة (Health)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B085D3QHQX?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32476
+  },
+  {
+   "ts": 1798733092,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Norica White Sesame Seeds\n💰 37.6 جنيه بدل 60\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN2KNLS?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6536
+  },
+  {
+   "ts": 1798733093,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Norica White Sesame Seeds\n💰 37.6 جنيه بدل 60\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN2KNLS?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32478
+  },
+  {
+   "ts": 1798733094,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Loacker Crispy Wafers\n💰 28 جنيه بدل 48.8\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08X49S1Z6?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6537
+  },
+  {
+   "ts": 1798733094,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Loacker Crispy Wafers\n💰 28 جنيه بدل 48.8\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08X49S1Z6?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32479
+  }
+ ]
 }
