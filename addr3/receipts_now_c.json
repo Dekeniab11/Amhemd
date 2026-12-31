@@ -1,37 +1,21 @@
 {
- "ts": 1798716006,
+ "ts": 1798717780,
  "receipts": [
   {
-   "ts": 1798715643,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 47% في أمازون ناو\n📦 خس ايسبيرغ من فريش بيك\n💰 15 جنيه بدل 28.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6501
-  },
-  {
-   "ts": 1798715643,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 47% في أمازون ناو\n📦 خس ايسبيرغ من فريش بيك\n💰 15 جنيه بدل 28.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32409
-  },
-  {
-   "ts": 1798715644,
+   "ts": 1798717427,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 6502
+   "message_id": 6507
   },
   {
-   "ts": 1798715644,
+   "ts": 1798717427,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 32410
+   "message_id": 32418
   }
  ]
 }
