@@ -1,4 +1,21 @@
 {
- "ts": 1798742486,
- "receipts": []
+ "ts": 1798744297,
+ "receipts": [
+  {
+   "ts": 1798744293,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Private Miss Teen Natural Cotton Feel Normal 10 Pads with Wings\n💰 45 جنيه بدل 93\n🏷 القسم: بحث ناو: Always\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJJHJQH?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6586
+  },
+  {
+   "ts": 1798744295,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Private Miss Teen Natural Cotton Feel Normal 10 Pads with Wings\n💰 45 جنيه بدل 93\n🏷 القسم: بحث ناو: Always\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJJHJQH?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32548
+  }
+ ]
 }
