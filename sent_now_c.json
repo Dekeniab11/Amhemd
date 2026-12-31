@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2475,
+    "items": 2476,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52938560567",
-    "stats_written_at": 1798709608,
+    "run_id": "52941366393",
+    "stats_written_at": 1798710861,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -64,22 +64,6 @@
   "TITLE_mafa cherry tomato punnet 50": {
     "price": 76,
     "ts": 1798180634
-  },
-  "ASIN_B00CI4494E": {
-    "price": 73.5,
-    "ts": 1798105256
-  },
-  "PROD_B00CI4494E": {
-    "price": 73.5,
-    "ts": 1798105256
-  },
-  "IMG_41FJspwD+jL": {
-    "price": 73.5,
-    "ts": 1798105256
-  },
-  "TITLE_عصير برتقال 1 لتر من جهينة": {
-    "price": 73.5,
-    "ts": 1798105256
   },
   "TITLE_مافا طماطم تشيري بونيت 500": {
     "price": 76,

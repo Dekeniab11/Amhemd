@@ -4,12 +4,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2156,
+    "items": 2175,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52938560567",
-    "stats_written_at": 1798709532,
+    "run_id": "52941366393",
+    "stats_written_at": 1798710780,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -44,22 +44,6 @@
   "TITLE_cerelac 3 fruits with milk": {
     "price": 64,
     "ts": 1798179095
-  },
-  "ASIN_B0119FIUNS": {
-    "price": 70,
-    "ts": 1798105091
-  },
-  "PROD_B0119FIUNS": {
-    "price": 70,
-    "ts": 1798105091
-  },
-  "IMG_41OoQHJmsEL": {
-    "price": 70,
-    "ts": 1798105091
-  },
-  "TITLE_عصير برتقال وجزر بيور من جهي": {
-    "price": 70,
-    "ts": 1798105091
   },
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
