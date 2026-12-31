@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2422,
+    "items": 2417,
     "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "52875974867",
-    "stats_written_at": 1798679987,
+    "run_id": "52879943209",
+    "stats_written_at": 1798681784,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -55,38 +55,6 @@
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
     "ts": 1798445618
-  },
-  "ASIN_B0119FIUNS": {
-    "price": 70,
-    "ts": 1798075109
-  },
-  "PROD_B0119FIUNS": {
-    "price": 70,
-    "ts": 1798075109
-  },
-  "IMG_41OoQHJmsEL": {
-    "price": 70,
-    "ts": 1798075109
-  },
-  "TITLE_عصير برتقال وجزر بيور من جهي": {
-    "price": 70,
-    "ts": 1798075109
-  },
-  "ASIN_B00CI4494E": {
-    "price": 73.5,
-    "ts": 1798075110
-  },
-  "PROD_B00CI4494E": {
-    "price": 73.5,
-    "ts": 1798075110
-  },
-  "IMG_41FJspwD+jL": {
-    "price": 73.5,
-    "ts": 1798075110
-  },
-  "TITLE_عصير برتقال 1 لتر من جهينة": {
-    "price": 73.5,
-    "ts": 1798075110
   },
   "ASIN_B07RRD77HB": {
     "price": 12,
