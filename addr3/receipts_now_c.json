@@ -1,21 +1,21 @@
 {
- "ts": 1798710623,
+ "ts": 1798712411,
  "receipts": [
   {
-   "ts": 1798710255,
+   "ts": 1798712051,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 6496
+   "message_id": 6497
   },
   {
-   "ts": 1798710256,
+   "ts": 1798712051,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 32394
+   "message_id": 32398
   }
  ]
 }
