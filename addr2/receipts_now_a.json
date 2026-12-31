@@ -1,21 +1,21 @@
 {
- "ts": 1798690346,
+ "ts": 1798692135,
  "receipts": [
   {
-   "ts": 1798689942,
+   "ts": 1798691727,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 66% في أمازون ناو 🔁\n📦 Mafaza Beef Frankfurters\n💰 93 جنيه بدل 270\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 6467
+   "message_id": 6474
   },
   {
-   "ts": 1798689942,
+   "ts": 1798691728,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 66% في أمازون ناو 🔁\n📦 Mafaza Beef Frankfurters\n💰 93 جنيه بدل 270\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 32325
+   "message_id": 32336
   }
  ]
 }
