@@ -1,21 +1,37 @@
 {
- "ts": 1798739397,
+ "ts": 1798741186,
  "receipts": [
   {
-   "ts": 1798739036,
+   "ts": 1798740535,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 54% في أمازون ناو\n📦 Valley Greens - Mushroom 200g\n💰 37.95 جنيه بدل 83\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNM9MRV?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6564
+  },
+  {
+   "ts": 1798740536,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 54% في أمازون ناو\n📦 Valley Greens - Mushroom 200g\n💰 37.95 جنيه بدل 83\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HMNM9MRV?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32519
+  },
+  {
+   "ts": 1798740834,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 6561
+   "message_id": 6565
   },
   {
-   "ts": 1798739036,
+   "ts": 1798740834,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 32514
+   "message_id": 32520
   }
  ]
 }
