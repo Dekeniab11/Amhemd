@@ -582,6 +582,10 @@ def scan_main():
              # told apart from a full one.
              "targets_plan": 0,
              "reloads_skipped": 0,
+             # Areas whose area cookie carries no food zone: their offers must
+             # not go out under that area name, so the area sends nothing this
+             # round instead of labelling a default zone stock as that area.
+             "zone_unconfirmed": [],
              "areas": {}}
     sent_here = set()
     send_stats = {"alerts": 0, "prio": 0, "fails": [], "sent": []}
@@ -685,6 +689,12 @@ def scan_main():
                     print(f"AREA CHECK [{area}]:", stats["areas"][area])
                 except Exception as e:
                     stats["areas"][area] = {"c": "", "h": f"err {e}"}
+                cookie = (stats["areas"][area] or {}).get("c") or ""
+                if cookie and "food=" not in cookie:
+                    if area not in stats["zone_unconfirmed"]:
+                        stats["zone_unconfirmed"].append(area)
+                    print(f"AREA SKIP [{area}]: no food zone in area cookie")
+                    return pnum, True
             global PAGES_WALKED
             PAGES_WALKED += 1
             fresh = [i for i in items if i["id"] not in scanned_ids]
@@ -706,19 +716,19 @@ def scan_main():
     def run_area(page, area):
         """Every priority, meat, regular and extra target for one area."""
         for label, path in PRIORITY_TARGETS:
-            if not ok_now():
+            if not ok_now() or area["name"] in stats["zone_unconfirmed"]:
                 break
             run_target(page, label, path, 0, PRIORITY_PAGES, area["name"])
         for label, path in MEAT_TARGETS:
-            if not ok_now():
+            if not ok_now() or area["name"] in stats["zone_unconfirmed"]:
                 break
             run_target(page, label, path, 0, PRIORITY_PAGES, area["name"])
         for label, path in REGULAR_TARGETS:
-            if not ok_now():
+            if not ok_now() or area["name"] in stats["zone_unconfirmed"]:
                 break
             run_target(page, label, path, 0, MAX_PAGES, area["name"])
         for label, path in EXTRA_TARGETS:
-            if not ok_now():
+            if not ok_now() or area["name"] in stats["zone_unconfirmed"]:
                 break
             run_target(page, label, path, 0, EXTRA_PAGES, area["name"])
 
@@ -1007,6 +1017,7 @@ def report_main():
     recovered_zones = []
     empty_zones = []
     blank_zones = []
+    zone_skipped = []
     for g in groups:
         for z in (g.get("blocked_areas") or []):
             if z not in blocked_zones:
@@ -1020,6 +1031,9 @@ def report_main():
         for z in (g.get("blank_areas") or []):
             if z not in blank_zones and z not in blocked_zones:
                 blank_zones.append(z)
+        for z in (g.get("zone_unconfirmed") or []):
+            if z not in zone_skipped:
+                zone_skipped.append(z)
     deals_by_label = {}
     for d in deals.values():
         k = d.get("label") or "?"
@@ -1071,6 +1085,7 @@ def report_main():
             "recovered_areas": g.get("recovered_areas") or [],
             "empty_areas": g.get("empty_areas") or [],
             "blank_areas": g.get("blank_areas") or [],
+            "zone_unconfirmed": g.get("zone_unconfirmed") or [],
             "empty_pages": g.get("empty_pages") or {},
             "blocked_retries": g.get("blocked_retries") or 0,
             "nav_failures": g.get("nav_failures"),
@@ -1141,6 +1156,8 @@ def report_main():
         status += ("\n⬜ مناطق رجعت صفحة فاضية (مفيش عنوان ولا محتوى): " + "، ".join(blank_zones))
     if empty_zones:
         status += ("\n🚫 مناطق فتحت صفحة عادية بس من غير منتجات: " + "، ".join(empty_zones))
+    if zone_skipped:
+        status += ("\n⏭️ مناطق اتخطّت (زون الأكل مش متأكد): " + "، ".join(zone_skipped))
     if empty_groups:
         status += ("\n⚠️ مجموعات مفحصتش ولا منتج: " + "، ".join(empty_groups)
                    + " (منطقتها مش ظاهرة في القايمة تحت)")
