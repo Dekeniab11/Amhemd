@@ -379,5 +379,37 @@
   "TITLE_agrovate fresh bananas": {
     "price": 59.75,
     "ts": 1798732916
+  },
+  "ASIN_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1798732980
+  },
+  "PROD_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1798732980
+  },
+  "IMG_4135CE8KF1S": {
+    "price": 28,
+    "ts": 1798732980
+  },
+  "TITLE_loacker crispy wafers": {
+    "price": 28,
+    "ts": 1798732980
+  },
+  "ASIN_B0FTMHYKZ7": {
+    "price": 39.99,
+    "ts": 1798733035
+  },
+  "PROD_B0FTMHYKZ7": {
+    "price": 39.99,
+    "ts": 1798733035
+  },
+  "IMG_413O9O2I9RL": {
+    "price": 39.99,
+    "ts": 1798733035
+  },
+  "TITLE_cadbury dairy milk chocolate": {
+    "price": 39.99,
+    "ts": 1798733035
   }
 }
