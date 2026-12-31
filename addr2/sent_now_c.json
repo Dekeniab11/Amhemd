@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2476,
+    "items": 2469,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52931702102",
-    "stats_written_at": 1798706633,
+    "run_id": "52935724025",
+    "stats_written_at": 1798708360,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -95,22 +95,6 @@
   "TITLE_agrovate cherry tomatoes": {
     "price": 39.5,
     "ts": 1798463262
-  },
-  "ASIN_B08WJPPYRH": {
-    "price": 27.6,
-    "ts": 1798101189
-  },
-  "PROD_B08WJPPYRH": {
-    "price": 27.6,
-    "ts": 1798101189
-  },
-  "IMG_31on9VRRkkL": {
-    "price": 27.6,
-    "ts": 1798101189
-  },
-  "TITLE_speed flash floor and bath c": {
-    "price": 27.6,
-    "ts": 1798101189
   },
   "ASIN_B00CI4494E": {
     "price": 73.5,
