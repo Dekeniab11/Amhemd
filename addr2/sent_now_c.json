@@ -7,8 +7,8 @@
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "52939972137",
-    "stats_written_at": 1798710195,
+    "run_id": "52944117091",
+    "stats_written_at": 1798711970,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -95,22 +95,6 @@
   "TITLE_agrovate cherry tomatoes": {
     "price": 39.5,
     "ts": 1798463262
-  },
-  "ASIN_B00CI4494E": {
-    "price": 73.5,
-    "ts": 1798105256
-  },
-  "PROD_B00CI4494E": {
-    "price": 73.5,
-    "ts": 1798105256
-  },
-  "IMG_41FJspwD+jL": {
-    "price": 73.5,
-    "ts": 1798105256
-  },
-  "TITLE_عصير برتقال 1 لتر من جهينة": {
-    "price": 73.5,
-    "ts": 1798105256
   },
   "TITLE_مافا طماطم تشيري بونيت 500": {
     "price": 76,
