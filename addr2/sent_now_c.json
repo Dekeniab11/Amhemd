@@ -763,5 +763,37 @@
   "TITLE_mafa dill 100 gm": {
     "price": 12,
     "ts": 1798717094
+  },
+  "ASIN_B0G3TRX9KQ": {
+    "price": 29.75,
+    "ts": 1798733287
+  },
+  "PROD_B0G3TRX9KQ": {
+    "price": 29.75,
+    "ts": 1798733287
+  },
+  "IMG_21DRey7j9oL": {
+    "price": 29.75,
+    "ts": 1798733287
+  },
+  "TITLE_fresh pick mix stuffed": {
+    "price": 29.75,
+    "ts": 1798733287
+  },
+  "ASIN_B0G64GD43P": {
+    "price": 35,
+    "ts": 1798733289
+  },
+  "PROD_B0G64GD43P": {
+    "price": 35,
+    "ts": 1798733289
+  },
+  "IMG_41fVKursPrL": {
+    "price": 35,
+    "ts": 1798733289
+  },
+  "TITLE_fresh source tomatoes": {
+    "price": 35,
+    "ts": 1798733289
   }
 }
