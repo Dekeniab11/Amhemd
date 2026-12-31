@@ -443,5 +443,37 @@
   "TITLE_bobana hair serum jojoba oil": {
     "price": 136.84,
     "ts": 1798733206
+  },
+  "ASIN_B08WJMSZYJ": {
+    "price": 55.74,
+    "ts": 1798733208
+  },
+  "PROD_B08WJMSZYJ": {
+    "price": 55.74,
+    "ts": 1798733208
+  },
+  "IMG_3190gFAuqML": {
+    "price": 55.74,
+    "ts": 1798733208
+  },
+  "TITLE_bobana natural mud mask 400 ": {
+    "price": 55.74,
+    "ts": 1798733208
+  },
+  "ASIN_B0114C3GDA": {
+    "price": 49.21,
+    "ts": 1798733209
+  },
+  "PROD_B0114C3GDA": {
+    "price": 49.21,
+    "ts": 1798733209
+  },
+  "IMG_31PR0CxGe0L": {
+    "price": 49.21,
+    "ts": 1798733209
+  },
+  "TITLE_bobana bobana shea butter mu": {
+    "price": 49.21,
+    "ts": 1798733209
   }
 }
