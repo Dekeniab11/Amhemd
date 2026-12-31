@@ -411,5 +411,37 @@
   "TITLE_cadbury dairy milk chocolate": {
     "price": 39.99,
     "ts": 1798733035
+  },
+  "ASIN_B07QZNNQZ2": {
+    "price": 20.13,
+    "ts": 1798733118
+  },
+  "PROD_B07QZNNQZ2": {
+    "price": 20.13,
+    "ts": 1798733118
+  },
+  "IMG_41Ki9JyzHPL": {
+    "price": 20.13,
+    "ts": 1798733118
+  },
+  "TITLE_cooks salt 700g": {
+    "price": 20.13,
+    "ts": 1798733118
+  },
+  "ASIN_B0114C7JQU": {
+    "price": 136.84,
+    "ts": 1798733206
+  },
+  "PROD_B0114C7JQU": {
+    "price": 136.84,
+    "ts": 1798733206
+  },
+  "IMG_31jk3Bykr0L": {
+    "price": 136.84,
+    "ts": 1798733206
+  },
+  "TITLE_bobana hair serum jojoba oil": {
+    "price": 136.84,
+    "ts": 1798733206
   }
 }
