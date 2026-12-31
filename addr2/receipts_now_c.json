@@ -1,21 +1,4 @@
 {
- "ts": 1798693973,
- "receipts": [
-  {
-   "ts": 1798693774,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 66% في أمازون ناو 🔁\n📦 Mafaza Beef Frankfurters\n💰 93 جنيه بدل 270\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6481
-  },
-  {
-   "ts": 1798693774,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 66% في أمازون ناو 🔁\n📦 Mafaza Beef Frankfurters\n💰 93 جنيه بدل 270\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32346
-  }
- ]
+ "ts": 1798696098,
+ "receipts": []
 }
