@@ -5,11 +5,11 @@
     "cats_done": 18,
     "cats_total": 18,
     "items": 2154,
-    "sent": 0,
+    "sent": 1,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "53018710739",
-    "stats_written_at": 1798743120,
+    "run_id": "53021460721",
+    "stats_written_at": 1798744382,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -596,5 +596,21 @@
   "TITLE_ماسك الطمي بخلاصة زبدة الشيا": {
     "price": 49.21,
     "ts": 1798732027
+  },
+  "ASIN_B08WJJHJQH": {
+    "price": 45,
+    "ts": 1798744382
+  },
+  "PROD_B08WJJHJQH": {
+    "price": 45,
+    "ts": 1798744382
+  },
+  "IMG_31kv8qxnibL": {
+    "price": 45,
+    "ts": 1798744382
+  },
+  "TITLE_برايفت فوط قطنية طبيعية بملم": {
+    "price": 45,
+    "ts": 1798744382
   }
 }
