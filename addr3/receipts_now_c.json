@@ -1,21 +1,69 @@
 {
- "ts": 1798732192,
+ "ts": 1798734001,
  "receipts": [
   {
-   "ts": 1798731834,
+   "ts": 1798733641,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 45% في أمازون ناو\n📦 افوكادو مستورد من اجروفات، 500 جرام، مصر\n💰 104.82 جنيه بدل 189\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCSYLXR?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6547
+  },
+  {
+   "ts": 1798733641,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 45% في أمازون ناو\n📦 افوكادو مستورد من اجروفات، 500 جرام، مصر\n💰 104.82 جنيه بدل 189\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCSYLXR?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32489
+  },
+  {
+   "ts": 1798733642,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 6526
+   "message_id": 6548
   },
   {
-   "ts": 1798731834,
+   "ts": 1798733642,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 69% في أمازون ناو 🔁\n📦 مافا طماطم تشيري بونيت 500\n💰 76 جنيه بدل 247.05\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07JLTDXHJ?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 32466
+   "message_id": 32490
+  },
+  {
+   "ts": 1798733643,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 فريش بيك ميكس محشو 350 جرام\n💰 29.75 جنيه بدل 46\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3TRX9KQ?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6549
+  },
+  {
+   "ts": 1798733644,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 فريش بيك ميكس محشو 350 جرام\n💰 29.75 جنيه بدل 46\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G3TRX9KQ?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32491
+  },
+  {
+   "ts": 1798733791,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 شهد كبد دجاج طازج 500 جرام\n💰 46.2 جنيه بدل 74.5\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWK1BKBV?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6550
+  },
+  {
+   "ts": 1798733791,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 شهد كبد دجاج طازج 500 جرام\n💰 46.2 جنيه بدل 74.5\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWK1BKBV?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32493
   }
  ]
 }
