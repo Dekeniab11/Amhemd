@@ -763,5 +763,21 @@
   "TITLE_agrovate fresh bananas": {
     "price": 59.75,
     "ts": 1798735079
+  },
+  "ASIN_B0FM8C7GXW": {
+    "price": 92.63,
+    "ts": 1798735147
+  },
+  "PROD_B0FM8C7GXW": {
+    "price": 92.63,
+    "ts": 1798735147
+  },
+  "IMG_31fjQuSETXL": {
+    "price": 92.63,
+    "ts": 1798735147
+  },
+  "TITLE_frida air freshner rose gold": {
+    "price": 92.63,
+    "ts": 1798735147
   }
 }
