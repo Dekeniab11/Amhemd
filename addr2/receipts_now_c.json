@@ -1,4 +1,21 @@
 {
- "ts": 1798825389,
- "receipts": []
+ "ts": 1798827201,
+ "receipts": [
+  {
+   "ts": 1798827003,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Temry Chicken Wings\n💰 81.66 جنيه بدل 149.94\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZF1M73?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6673
+  },
+  {
+   "ts": 1798827003,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 46% في أمازون ناو\n📦 Temry Chicken Wings\n💰 81.66 جنيه بدل 149.94\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G1ZF1M73?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32796
+  }
+ ]
 }
