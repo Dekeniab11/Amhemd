@@ -732,5 +732,21 @@
   "TITLE_valley greens iceberg lettuc": {
     "price": 25,
     "ts": 1798786987
+  },
+  "ASIN_B0HMNCKFR2": {
+    "price": 18.5,
+    "ts": 1798792118
+  },
+  "PROD_B0HMNCKFR2": {
+    "price": 18.5,
+    "ts": 1798792118
+  },
+  "IMG_31EcGso62YL": {
+    "price": 18.5,
+    "ts": 1798792118
+  },
+  "TITLE_valley greens beetroot 500g": {
+    "price": 18.5,
+    "ts": 1798792118
   }
 }
