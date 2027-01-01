@@ -61,11 +61,20 @@ jobs:
               print(int((datetime.datetime.utcnow() - t).total_seconds() // 60))
           ' "${GITHUB_RUN_ID}")
           echo "minutes since the last other run: ${minutes:-none}"
+          # Never start inside the last 12 minutes of the hour: the :00 round
+          # is about to arrive and would queue behind a whole scan. This cannot
+          # swallow an hour silently - the line it writes says which hour has
+          # no round and when the next fallback chance is.
+          now_min=$((10#$(date -u +%M)))
+          left=$((60 - now_min))
           if [ "${GITHUB_EVENT_NAME}" != "schedule" ]; then
             echo "not the scheduled fallback, running normally"
             echo "skip=0" >> "$GITHUB_OUTPUT"
           elif [ -n "$minutes" ] && [ "$minutes" -lt 45 ]; then
             echo "a round already started ${minutes} minutes ago, the fallback exits without scanning"
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+          elif [ "$now_min" -ge 48 ]; then
+            echo "refusing to start ${now_min} minutes past the hour: the next :00 round starts in ${left} min, so this fallback would only queue behind it. Next fallback chance is :30 of the following hour, which means this hour has no fallback round if its :00 round was dropped"
             echo "skip=1" >> "$GITHUB_OUTPUT"
           else
             echo "no round in the last 45 minutes, the fallback takes this hour"
