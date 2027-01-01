@@ -1,4 +1,21 @@
 {
- "ts": 1798810937,
- "receipts": []
+ "ts": 1798812720,
+ "receipts": [
+  {
+   "ts": 1798812310,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Cooks Custard\n💰 38.85 جنيه بدل 69\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKLXG7?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6656
+  },
+  {
+   "ts": 1798812310,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 44% في أمازون ناو\n📦 Cooks Custard\n💰 38.85 جنيه بدل 69\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKLXG7?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32751
+  }
+ ]
 }
