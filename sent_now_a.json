@@ -5,11 +5,11 @@
     "cats_done": 18,
     "cats_total": 18,
     "items": 2164,
-    "sent": 1,
+    "sent": 0,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "53146383176",
-    "stats_written_at": 1798811544,
+    "run_id": "53148573330",
+    "stats_written_at": 1798812766,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -24,22 +24,6 @@
   "IMG_41YCpVjmXwL": {
     "price": 93,
     "ts": 1798693554
-  },
-  "ASIN_B0B4BRZN7Z": {
-    "price": 27.45,
-    "ts": 1798206449
-  },
-  "PROD_B0B4BRZN7Z": {
-    "price": 27.45,
-    "ts": 1798206449
-  },
-  "IMG_517FDkI2n3L": {
-    "price": 27.45,
-    "ts": 1798206449
-  },
-  "TITLE_ليفة صناعية صغيرة من ميراكس": {
-    "price": 27.45,
-    "ts": 1798206449
   },
   "ASIN_B07VRSTQ7Z": {
     "price": 46.7,
