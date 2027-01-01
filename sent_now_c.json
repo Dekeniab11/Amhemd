@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2468,
+    "items": 2467,
     "sent": 0,
     "max_disc": 50,
     "session_healthy": true,
-    "run_id": "53097694985",
-    "stats_written_at": 1798784050,
+    "run_id": "53099775139",
+    "stats_written_at": 1798785253,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -40,10 +40,6 @@
   "IMG_41YCpVjmXwL": {
     "price": 93,
     "ts": 1798693829
-  },
-  "TITLE_mafaza beef frankfurters": {
-    "price": 108.5,
-    "ts": 1798178997
   },
   "TITLE_فلفل احمر حار من اجروفيت 250": {
     "price": 17.75,
