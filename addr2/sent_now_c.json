@@ -747,5 +747,21 @@
   "TITLE_fresh pick cucumber": {
     "price": 20.25,
     "ts": 1798805271
+  },
+  "ASIN_B0G3TVP9DK": {
+    "price": 60.2,
+    "ts": 1798819666
+  },
+  "PROD_B0G3TVP9DK": {
+    "price": 60.2,
+    "ts": 1798819666
+  },
+  "IMG_31MXcU8l01L": {
+    "price": 60.2,
+    "ts": 1798819666
+  },
+  "TITLE_fresh pick cantalope": {
+    "price": 60.2,
+    "ts": 1798819666
   }
 }
