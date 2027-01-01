@@ -1,4 +1,21 @@
 {
- "ts": 1798764107,
- "receipts": []
+ "ts": 1798765904,
+ "receipts": [
+  {
+   "ts": 1798765592,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Bobana Dead Sea Salts Mud Mask 400 Gm | Natural Mud Mask\n💰 57.49 جنيه بدل 92.63\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0114C3ME8?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6610
+  },
+  {
+   "ts": 1798765592,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Bobana Dead Sea Salts Mud Mask 400 Gm | Natural Mud Mask\n💰 57.49 جنيه بدل 92.63\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0114C3ME8?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32614
+  }
+ ]
 }
