@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2463,
-    "sent": 1,
+    "items": 2464,
+    "sent": 0,
     "max_disc": 50,
     "session_healthy": true,
-    "run_id": "53103951667",
-    "stats_written_at": 1798787645,
+    "run_id": "53106090676",
+    "stats_written_at": 1798788832,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -56,22 +56,6 @@
   "TITLE_مافا طماطم تشيري بونيت 500": {
     "price": 76,
     "ts": 1798721321
-  },
-  "ASIN_B09GLLGL7B": {
-    "price": 78.75,
-    "ts": 1798182181
-  },
-  "PROD_B09GLLGL7B": {
-    "price": 78.75,
-    "ts": 1798182181
-  },
-  "IMG_21QMH8tkxOL": {
-    "price": 78.75,
-    "ts": 1798182181
-  },
-  "TITLE_فطر من فريش روتس، 200 جرام، ": {
-    "price": 78.75,
-    "ts": 1798182181
   },
   "ASIN_B09H6LZR7Y": {
     "price": 20.85,
