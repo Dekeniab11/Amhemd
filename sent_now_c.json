@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2434,
+    "items": 2378,
     "sent": 0,
     "max_disc": 54,
     "session_healthy": true,
-    "run_id": "53139753967",
-    "stats_written_at": 1798808037,
+    "run_id": "53141902598",
+    "stats_written_at": 1798809241,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -56,22 +56,6 @@
   "TITLE_مافا طماطم تشيري بونيت 500": {
     "price": 76,
     "ts": 1798721321
-  },
-  "ASIN_B0CL4NSLWP": {
-    "price": 115,
-    "ts": 1798203064
-  },
-  "PROD_B0CL4NSLWP": {
-    "price": 115,
-    "ts": 1798203064
-  },
-  "IMG_31YLCwwJg9L": {
-    "price": 115,
-    "ts": 1798203064
-  },
-  "TITLE_جل غسيل أوتوماتيك برائحة الل": {
-    "price": 115,
-    "ts": 1798203064
   },
   "ASIN_B0G3V8FMSD": {
     "price": 15,
