@@ -1,21 +1,4 @@
 {
- "ts": 1798793017,
- "receipts": [
-  {
-   "ts": 1798792653,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Valley Greens - Beetroot 500g\n💰 18.5 جنيه بدل 29\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNCKFR2?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6629
-  },
-  {
-   "ts": 1798792653,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Valley Greens - Beetroot 500g\n💰 18.5 جنيه بدل 29\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0HMNCKFR2?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32686
-  }
- ]
+ "ts": 1798794825,
+ "receipts": []
 }
