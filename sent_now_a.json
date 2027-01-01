@@ -4,12 +4,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2164,
+    "items": 2162,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "53101897418",
-    "stats_written_at": 1798786320,
+    "run_id": "53103951667",
+    "stats_written_at": 1798787551,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -40,54 +40,6 @@
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
     "ts": 1798205526
-  },
-  "ASIN_B0FY3DF78H": {
-    "price": 25,
-    "ts": 1798181016
-  },
-  "PROD_B0FY3DF78H": {
-    "price": 25,
-    "ts": 1798181016
-  },
-  "IMG_31vBpN0ObBL": {
-    "price": 25,
-    "ts": 1798181016
-  },
-  "TITLE_كريسينا دايت من الاصدقة، 200": {
-    "price": 25,
-    "ts": 1798181016
-  },
-  "ASIN_B0FSKXJ1FM": {
-    "price": 89.99,
-    "ts": 1798181073
-  },
-  "PROD_B0FSKXJ1FM": {
-    "price": 89.99,
-    "ts": 1798181073
-  },
-  "IMG_41P2YKy1IHL": {
-    "price": 89.99,
-    "ts": 1798181073
-  },
-  "TITLE_قالب شوكولاتة بالبندق ديري م": {
-    "price": 89.99,
-    "ts": 1798181073
-  },
-  "ASIN_B0BD9J465K": {
-    "price": 103.5,
-    "ts": 1798181263
-  },
-  "PROD_B0BD9J465K": {
-    "price": 103.5,
-    "ts": 1798181263
-  },
-  "IMG_31X2MBtS14L": {
-    "price": 103.5,
-    "ts": 1798181263
-  },
-  "TITLE_كريم شعر بانثينول من هيبتا 1": {
-    "price": 103.5,
-    "ts": 1798181263
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
