@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2158,
+    "items": 2180,
     "sent": 0,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "53080022154",
-    "stats_written_at": 1798773546,
+    "run_id": "53083199416",
+    "stats_written_at": 1798775612,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -43,22 +43,6 @@
   "TITLE_فرانكفورترز لحم بقري من مفاز": {
     "price": 93,
     "ts": 1798661530
-  },
-  "ASIN_B0B74JWMQ6": {
-    "price": 48.87,
-    "ts": 1798168414
-  },
-  "PROD_B0B74JWMQ6": {
-    "price": 48.87,
-    "ts": 1798168414
-  },
-  "IMG_410kePO2heL": {
-    "price": 48.87,
-    "ts": 1798168414
-  },
-  "TITLE_كيس قناع الشعر بالصبار من اي": {
-    "price": 48.87,
-    "ts": 1798168414
   },
   "ASIN_B0B4BRZN7Z": {
     "price": 27.45,
