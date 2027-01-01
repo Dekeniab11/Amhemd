@@ -795,5 +795,21 @@
   "TITLE_delimore beef sausages": {
     "price": 170,
     "ts": 1798745990
+  },
+  "ASIN_B0HMNCKFR2": {
+    "price": 18.5,
+    "ts": 1798792653
+  },
+  "PROD_B0HMNCKFR2": {
+    "price": 18.5,
+    "ts": 1798792653
+  },
+  "IMG_31EcGso62YL": {
+    "price": 18.5,
+    "ts": 1798792653
+  },
+  "TITLE_valley greens beetroot 500g": {
+    "price": 18.5,
+    "ts": 1798792653
   }
 }
