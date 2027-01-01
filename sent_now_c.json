@@ -8,8 +8,8 @@
     "sent": 0,
     "max_disc": 50,
     "session_healthy": true,
-    "run_id": "53126899744",
-    "stats_written_at": 1798800861,
+    "run_id": "53128947933",
+    "stats_written_at": 1798802036,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -56,22 +56,6 @@
   "TITLE_مافا طماطم تشيري بونيت 500": {
     "price": 76,
     "ts": 1798721321
-  },
-  "ASIN_B09H6LZR7Y": {
-    "price": 20.85,
-    "ts": 1798195393
-  },
-  "PROD_B09H6LZR7Y": {
-    "price": 20.85,
-    "ts": 1798195393
-  },
-  "IMG_41RudQSuHFL": {
-    "price": 20.85,
-    "ts": 1798195393
-  },
-  "TITLE_أكياس حفظ الطعام طازجة، 100 ": {
-    "price": 20.85,
-    "ts": 1798195393
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
