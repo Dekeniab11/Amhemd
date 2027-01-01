@@ -1,21 +1,4 @@
 {
- "ts": 1798803658,
- "receipts": [
-  {
-   "ts": 1798803291,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Chupa Chups Milky Lollipops\n💰 120.75 جنيه بدل 282.81\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00EOLEXD6?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6640
-  },
-  {
-   "ts": 1798803292,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Chupa Chups Milky Lollipops\n💰 120.75 جنيه بدل 282.81\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00EOLEXD6?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32718
-  }
- ]
+ "ts": 1798805502,
+ "receipts": []
 }
