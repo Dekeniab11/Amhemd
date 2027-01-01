@@ -1,0 +1,43 @@
+name: checkout-probe
+
+# One-off: can a district be set at checkout without an account?
+# Adds a cheap item to the cart, opens the cart, clicks proceed to checkout and
+# dumps whatever address form appears. Never places an order, never touches
+# payment. Dispatched by hand, never scheduled.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checkout-probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Install Playwright (bounded retry)
+        run: |
+          ok=0
+          for i in 1 2 3; do
+            if [ "$i" = 3 ]; then
+              if timeout 180 playwright install chromium; then ok=1; break; fi
+            else
+              if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
+            fi
+            sudo rm -f /var/lib/dpkg/lock-frontend /var/lib/dpkg/lock /var/cache/apt/archives/lock 2>/dev/null || true
+            sudo timeout 60 dpkg --configure -a >/dev/null 2>&1 || true
+          done
+          [ "$ok" = 1 ] || exit 1
+      - name: Reach the checkout address form and stop
+        env:
+          AMAZON_COOKIES: ${{ secrets.AMAZON_COOKIES }}
+        run: xvfb-run -a python checkout_probe.py
