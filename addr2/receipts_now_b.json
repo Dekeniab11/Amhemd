@@ -1,21 +1,4 @@
 {
- "ts": 1798821688,
- "receipts": [
-  {
-   "ts": 1798821309,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Moko Crunchy Lotus Chocolate 70 g\n💰 135.09 جنيه بدل 220\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GPQBKC6Y?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6671
-  },
-  {
-   "ts": 1798821310,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Moko Crunchy Lotus Chocolate 70 g\n💰 135.09 جنيه بدل 220\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GPQBKC6Y?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32784
-  }
- ]
+ "ts": 1798823481,
+ "receipts": []
 }
