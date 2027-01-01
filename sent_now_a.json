@@ -4,12 +4,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2164,
+    "items": 2163,
     "sent": 0,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "53164995569",
-    "stats_written_at": 1798821158,
+    "run_id": "53167415347",
+    "stats_written_at": 1798822546,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -24,22 +24,6 @@
   "IMG_41YCpVjmXwL": {
     "price": 93,
     "ts": 1798693554
-  },
-  "ASIN_B07VRSTQ7Z": {
-    "price": 46.7,
-    "ts": 1798216056
-  },
-  "PROD_B07VRSTQ7Z": {
-    "price": 46.7,
-    "ts": 1798216056
-  },
-  "IMG_41C6bUF6C9L": {
-    "price": 46.7,
-    "ts": 1798216056
-  },
-  "TITLE_ايلوفا اداة تقشير البشرة وال": {
-    "price": 46.7,
-    "ts": 1798216056
   },
   "ASIN_B0114C2NRK": {
     "price": 54.21,
