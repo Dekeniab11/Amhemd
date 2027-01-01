@@ -1,21 +1,21 @@
 {
- "ts": 1798803723,
+ "ts": 1798805502,
  "receipts": [
   {
-   "ts": 1798803519,
+   "ts": 1798804903,
    "status": 200,
    "chat": "496",
-   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Chupa Chups Milky Lollipops\n💰 120.75 جنيه بدل 282.81\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00EOLEXD6?tag=shoppingof14-21",
+   "caption": "🛒 خصم 54% في أمازون ناو\n📦 Fresh Pick Cucumber\n💰 20.25 جنيه بدل 44.5\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VN22VP?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 6641
+   "message_id": 6643
   },
   {
-   "ts": 1798803519,
+   "ts": 1798804903,
    "status": 200,
    "chat": "027",
-   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Chupa Chups Milky Lollipops\n💰 120.75 جنيه بدل 282.81\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00EOLEXD6?tag=shoppingof14-21",
+   "caption": "🛒 خصم 54% في أمازون ناو\n📦 Fresh Pick Cucumber\n💰 20.25 جنيه بدل 44.5\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VN22VP?tag=shoppingof14-21",
    "photo": true,
-   "message_id": 32719
+   "message_id": 32724
   }
  ]
 }
