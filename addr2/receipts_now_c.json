@@ -1,21 +1,4 @@
 {
- "ts": 1798805612,
- "receipts": [
-  {
-   "ts": 1798805271,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 54% في أمازون ناو\n📦 Fresh Pick Cucumber\n💰 20.25 جنيه بدل 44.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VN22VP?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 6646
-  },
-  {
-   "ts": 1798805271,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 54% في أمازون ناو\n📦 Fresh Pick Cucumber\n💰 20.25 جنيه بدل 44.5\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3VN22VP?tag=shoppingof14-21",
-   "photo": true,
-   "message_id": 32727
-  }
- ]
+ "ts": 1798807365,
+ "receipts": []
 }
