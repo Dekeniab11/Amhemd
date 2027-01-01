@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1947,
+    "items": 1911,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "53203364920",
-    "stats_written_at": 1798840088,
+    "run_id": "53206867650",
+    "stats_written_at": 1798841843,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -27,22 +27,6 @@
   "TITLE_سيريلاك بالفاكهة والقمح مع ا": {
     "price": 64,
     "ts": 1798368322
-  },
-  "ASIN_B0HBXQFGMM": {
-    "price": 116.15,
-    "ts": 1798235209
-  },
-  "PROD_B0HBXQFGMM": {
-    "price": 116.15,
-    "ts": 1798235209
-  },
-  "IMG_314f555CgML": {
-    "price": 116.15,
-    "ts": 1798235209
-  },
-  "TITLE_لبنة المراعي طازجة بوزن 250 ": {
-    "price": 116.15,
-    "ts": 1798235209
   },
   "ASIN_B00EOLEXD6": {
     "price": 120.75,
