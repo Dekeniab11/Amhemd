@@ -1,0 +1,42 @@
+name: map-probe2
+
+# One-off, read-only discovery: find the map picker in the location sheet, type
+# one district name into its search, print what it returns, then try to confirm
+# it and read the header back. Dispatched by hand, never scheduled.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: map-probe2
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Install Playwright (bounded retry)
+        run: |
+          ok=0
+          for i in 1 2 3; do
+            if [ "$i" = 3 ]; then
+              if timeout 180 playwright install chromium; then ok=1; break; fi
+            else
+              if timeout 240 playwright install --with-deps chromium; then ok=1; break; fi
+            fi
+            sudo rm -f /var/lib/dpkg/lock-frontend /var/lib/dpkg/lock /var/cache/apt/archives/lock 2>/dev/null || true
+            sudo timeout 60 dpkg --configure -a >/dev/null 2>&1 || true
+          done
+          [ "$ok" = 1 ] || exit 1
+      - name: Find the map picker and try one district
+        env:
+          AMAZON_COOKIES: ${{ secrets.AMAZON_COOKIES }}
+        run: xvfb-run -a python map_probe2.py
