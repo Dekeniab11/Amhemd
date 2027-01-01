@@ -57,22 +57,6 @@
     "price": 76,
     "ts": 1798721321
   },
-  "ASIN_B0HMNMDJ9S": {
-    "price": 28,
-    "ts": 1798180977
-  },
-  "PROD_B0HMNMDJ9S": {
-    "price": 28,
-    "ts": 1798180977
-  },
-  "IMG_41s3f5qR2cL": {
-    "price": 28,
-    "ts": 1798180977
-  },
-  "TITLE_valley greens iceberg lettuc": {
-    "price": 28,
-    "ts": 1798180977
-  },
   "ASIN_B09GLLGL7B": {
     "price": 78.75,
     "ts": 1798182181
@@ -748,5 +732,21 @@
   "TITLE_شمام من اجروفيت 800 جرام، مص": {
     "price": 35.95,
     "ts": 1798753704
+  },
+  "ASIN_B0HMNMDJ9S": {
+    "price": 25,
+    "ts": 1798786987
+  },
+  "PROD_B0HMNMDJ9S": {
+    "price": 25,
+    "ts": 1798786987
+  },
+  "IMG_41s3f5qR2cL": {
+    "price": 25,
+    "ts": 1798786987
+  },
+  "TITLE_valley greens iceberg lettuc": {
+    "price": 25,
+    "ts": 1798786987
   }
 }
