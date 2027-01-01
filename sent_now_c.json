@@ -4,26 +4,14 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2442,
+    "items": 2423,
     "sent": 0,
     "max_disc": 54,
     "session_healthy": true,
-    "run_id": "53144170802",
-    "stats_written_at": 1798810455,
+    "run_id": "53146383176",
+    "stats_written_at": 1798811609,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
-  },
-  "ASIN_B0FWCV5Z2G": {
-    "price": 17.75,
-    "ts": 1798205291
-  },
-  "PROD_B0FWCV5Z2G": {
-    "price": 17.75,
-    "ts": 1798205291
-  },
-  "IMG_21BBecwrWfL": {
-    "price": 17.75,
-    "ts": 1798205291
   },
   "ASIN_B0FWCD6MVF": {
     "price": 93,
@@ -36,10 +24,6 @@
   "IMG_41YCpVjmXwL": {
     "price": 93,
     "ts": 1798693829
-  },
-  "TITLE_فلفل احمر حار من اجروفيت 250": {
-    "price": 17.75,
-    "ts": 1798205291
   },
   "ASIN_B07JLTDXHJ": {
     "price": 76,
@@ -56,22 +40,6 @@
   "TITLE_مافا طماطم تشيري بونيت 500": {
     "price": 76,
     "ts": 1798721321
-  },
-  "ASIN_B0G3V8FMSD": {
-    "price": 15,
-    "ts": 1798205288
-  },
-  "PROD_B0G3V8FMSD": {
-    "price": 15,
-    "ts": 1798205288
-  },
-  "IMG_21fY2ln+sSL": {
-    "price": 15,
-    "ts": 1798205288
-  },
-  "TITLE_خس ايسبيرغ من فريش بيك": {
-    "price": 15,
-    "ts": 1798205288
   },
   "ASIN_B0FSKXJ1FM": {
     "price": 89.99,
