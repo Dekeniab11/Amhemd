@@ -1,56 +1,34 @@
 {
  "__cursor_g4_القاهرة__": {
   "idx": 1,
-  "page": 10,
-  "ts": 1798769870.1021633
+  "page": 18,
+  "ts": 1798773366.7539213
  },
  "__last_stats__": {
-  "ts": 1798769870,
-  "run_id": "53072774289",
-  "scanned": 4230,
-  "deals_30plus": 87,
-  "alerts_sent": 50,
-  "prio_alerts": 9,
+  "ts": 1798773366,
+  "run_id": "53079282667",
+  "scanned": 5074,
+  "deals_30plus": 97,
+  "alerts_sent": 28,
+  "prio_alerts": 0,
   "top_discount": 56,
   "groups": 8,
   "bad_groups": [],
   "per_area": {
-   "الإسكندرية": 1562,
-   "سموحة": 1978,
-   "برج العرب": 1611,
-   "القاهرة": 1933,
-   "القاهرة الجديدة": 1930,
-   "المعادي": 2045,
-   "الجيزة": 2241,
-   "الساحل الشمالي": 1984
+   "الإسكندرية": 1957,
+   "سموحة": 2211,
+   "برج العرب": 1811,
+   "القاهرة": 2174,
+   "القاهرة الجديدة": 2252,
+   "المعادي": 1950,
+   "الجيزة": 2010,
+   "الساحل الشمالي": 1768
   },
   "per_group": {
    "1": {
-    "pages": 70,
-    "seconds": 842,
-    "scanned": 1562,
-    "sent": 9,
-    "blocked": false,
-    "blocked_areas": [],
-    "recovered_areas": [],
-    "empty_areas": [],
-    "blank_areas": [],
-    "zone_unconfirmed": [],
-    "empty_pages": {},
-    "blocked_retries": 0,
-    "nav_failures": 0,
-    "pages_tried": 87,
-    "targets": 28,
-    "reloads": 6,
-    "reloads_skipped": 10,
-    "truncated": true,
-    "targets_walked": 28,
-    "targets_total": 29
-   },
-   "2": {
-    "pages": 78,
+    "pages": 86,
     "seconds": 841,
-    "scanned": 1978,
+    "scanned": 1957,
     "sent": 2,
     "blocked": false,
     "blocked_areas": [],
@@ -61,19 +39,41 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 94,
-    "targets": 29,
+    "pages_tried": 104,
+    "targets": 31,
     "reloads": 6,
-    "reloads_skipped": 12,
+    "reloads_skipped": 10,
+    "truncated": false,
+    "targets_walked": 29,
+    "targets_total": 29
+   },
+   "2": {
+    "pages": 96,
+    "seconds": 842,
+    "scanned": 2211,
+    "sent": 0,
+    "blocked": false,
+    "blocked_areas": [],
+    "recovered_areas": [],
+    "empty_areas": [],
+    "blank_areas": [],
+    "zone_unconfirmed": [],
+    "empty_pages": {},
+    "blocked_retries": 0,
+    "nav_failures": 0,
+    "pages_tried": 113,
+    "targets": 32,
+    "reloads": 6,
+    "reloads_skipped": 9,
     "truncated": false,
     "targets_walked": 29,
     "targets_total": 29
    },
    "3": {
-    "pages": 69,
-    "seconds": 845,
-    "scanned": 1611,
-    "sent": 10,
+    "pages": 78,
+    "seconds": 862,
+    "scanned": 1811,
+    "sent": 3,
     "blocked": false,
     "blocked_areas": [],
     "recovered_areas": [],
@@ -83,19 +83,19 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 87,
-    "targets": 31,
+    "pages_tried": 98,
+    "targets": 32,
     "reloads": 6,
-    "reloads_skipped": 12,
+    "reloads_skipped": 11,
     "truncated": false,
     "targets_walked": 29,
     "targets_total": 29
    },
    "4": {
-    "pages": 80,
-    "seconds": 843,
-    "scanned": 1933,
-    "sent": 6,
+    "pages": 83,
+    "seconds": 841,
+    "scanned": 2174,
+    "sent": 7,
     "blocked": false,
     "blocked_areas": [],
     "recovered_areas": [],
@@ -105,7 +105,51 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 97,
+    "pages_tried": 100,
+    "targets": 30,
+    "reloads": 6,
+    "reloads_skipped": 8,
+    "truncated": false,
+    "targets_walked": 29,
+    "targets_total": 29
+   },
+   "5": {
+    "pages": 87,
+    "seconds": 841,
+    "scanned": 2252,
+    "sent": 3,
+    "blocked": false,
+    "blocked_areas": [],
+    "recovered_areas": [],
+    "empty_areas": [],
+    "blank_areas": [],
+    "zone_unconfirmed": [],
+    "empty_pages": {},
+    "blocked_retries": 0,
+    "nav_failures": 0,
+    "pages_tried": 106,
+    "targets": 32,
+    "reloads": 6,
+    "reloads_skipped": 9,
+    "truncated": false,
+    "targets_walked": 29,
+    "targets_total": 29
+   },
+   "6": {
+    "pages": 76,
+    "seconds": 844,
+    "scanned": 1950,
+    "sent": 13,
+    "blocked": false,
+    "blocked_areas": [],
+    "recovered_areas": [],
+    "empty_areas": [],
+    "blank_areas": [],
+    "zone_unconfirmed": [],
+    "empty_pages": {},
+    "blocked_retries": 0,
+    "nav_failures": 0,
+    "pages_tried": 93,
     "targets": 30,
     "reloads": 6,
     "reloads_skipped": 10,
@@ -113,33 +157,11 @@
     "targets_walked": 29,
     "targets_total": 29
    },
-   "5": {
-    "pages": 81,
-    "seconds": 845,
-    "scanned": 1930,
-    "sent": 2,
-    "blocked": false,
-    "blocked_areas": [],
-    "recovered_areas": [],
-    "empty_areas": [],
-    "blank_areas": [],
-    "zone_unconfirmed": [],
-    "empty_pages": {},
-    "blocked_retries": 0,
-    "nav_failures": 0,
-    "pages_tried": 97,
-    "targets": 30,
-    "reloads": 6,
-    "reloads_skipped": 12,
-    "truncated": false,
-    "targets_walked": 29,
-    "targets_total": 29
-   },
-   "6": {
-    "pages": 79,
-    "seconds": 854,
-    "scanned": 2045,
-    "sent": 10,
+   "7": {
+    "pages": 78,
+    "seconds": 840,
+    "scanned": 2010,
+    "sent": 0,
     "blocked": false,
     "blocked_areas": [],
     "recovered_areas": [],
@@ -150,39 +172,17 @@
     "blocked_retries": 0,
     "nav_failures": 0,
     "pages_tried": 96,
-    "targets": 30,
+    "targets": 31,
     "reloads": 6,
-    "reloads_skipped": 10,
-    "truncated": false,
-    "targets_walked": 29,
-    "targets_total": 29
-   },
-   "7": {
-    "pages": 86,
-    "seconds": 843,
-    "scanned": 2241,
-    "sent": 11,
-    "blocked": false,
-    "blocked_areas": [],
-    "recovered_areas": [],
-    "empty_areas": [],
-    "blank_areas": [],
-    "zone_unconfirmed": [],
-    "empty_pages": {},
-    "blocked_retries": 0,
-    "nav_failures": 0,
-    "pages_tried": 103,
-    "targets": 30,
-    "reloads": 6,
-    "reloads_skipped": 9,
+    "reloads_skipped": 11,
     "truncated": false,
     "targets_walked": 29,
     "targets_total": 29
    },
    "8": {
-    "pages": 85,
-    "seconds": 841,
-    "scanned": 1984,
+    "pages": 83,
+    "seconds": 853,
+    "scanned": 1768,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -205,36 +205,43 @@
   "per_label": {
    "جبنة": 1792,
    "لبن": 645,
-   "نسكافيه": 1771,
-   "شوكولاتة": 1791,
-   "السوبر ماركت (أطعمة)": 367,
-   "الأطعمة المجمدة": 483,
-   "لحوم ودواجن": 641,
-   "سمك ومأكولات بحرية": 426,
-   "مقبلات لحوم": 1165,
+   "نسكافيه": 1575,
+   "شوكولاتة": 1792,
+   "السوبر ماركت (أطعمة)": 320,
+   "الأطعمة المجمدة": 418,
+   "لحوم ودواجن": 636,
+   "سمك ومأكولات بحرية": 419,
+   "مقبلات لحوم": 1145,
    "لحوم ودواجن مجمدة": 282,
    "سمك مجمد": 12,
-   "ركن العروض": 198,
-   "المشروبات": 372,
-   "سناكس": 485,
-   "المناديل": 240,
-   "مستلزمات الأطفال": 247,
-   "زيت وسمنة": 361,
-   "أرز ومكرونة": 435,
-   "سكر": 415,
-   "قهوة وشاي": 7,
-   "مياه وعصير": 332,
-   "تونة ومعلبات": 411,
-   "بسكويت وحلويات": 374,
-   "مستلزمات الغسيل": 563,
-   "منظفات": 386,
-   "أطعمة مجمدة (كامل)": 94,
-   "الجمال والعناية الشخصية": 84,
-   "أدوات التنظيف المنزلية": 49,
-   "منتجات المنزل والحدائق": 84,
-   "الإلكترونيات والأجهزة المنزلية": 331,
-   "ملابس وحقائب": 51,
-   "ألعاب أطفال": 390
+   "ركن العروض": 410,
+   "المشروبات": 355,
+   "سناكس": 484,
+   "مستلزمات الغسيل": 558,
+   "المناديل": 320,
+   "مستلزمات الأطفال": 231,
+   "زيت وسمنة": 344,
+   "أرز ومكرونة": 426,
+   "سكر": 408,
+   "قهوة وشاي": 42,
+   "مياه وعصير": 329,
+   "تونة ومعلبات": 405,
+   "بسكويت وحلويات": 413,
+   "منظفات": 442,
+   "المشروبات (كامل)": 117,
+   "السوبر ماركت (كامل)": 219,
+   "أطعمة طازجة": 56,
+   "المخبوزات": 213,
+   "أطعمة مجمدة (كامل)": 159,
+   "أغذية عضوية وحيوية": 56,
+   "الجمال والعناية الشخصية": 224,
+   "أدوات التنظيف المنزلية": 281,
+   "منتجات ورقية": 48,
+   "منتجات المنزل والحدائق": 112,
+   "الإلكترونيات والأجهزة المنزلية": 26,
+   "موبيلات والكترونيات": 56,
+   "ألعاب أطفال": 117,
+   "ملابس وحقائب": 246
   },
   "deals_by_label": {
    "جبنة": 1,
@@ -243,28 +250,30 @@
    "لحوم ودواجن": 2,
    "سمك ومأكولات بحرية": 2,
    "ركن العروض": 7,
-   "المشروبات": 1,
-   "المناديل": 8,
+   "المناديل": 7,
    "مستلزمات الأطفال": 4,
    "سكر": 1,
    "مياه وعصير": 1,
    "بسكويت وحلويات": 1,
-   "السوبر ماركت (أطعمة)": 1,
-   "سمك مجمد": 2,
-   "مستلزمات الغسيل": 7,
    "منظفات": 2,
-   "أطعمة مجمدة (كامل)": 9,
+   "المشروبات (كامل)": 1,
+   "السوبر ماركت (كامل)": 2,
+   "سمك مجمد": 2,
+   "المشروبات": 1,
+   "مستلزمات الغسيل": 7,
+   "أطعمة مجمدة (كامل)": 12,
    "شوكولاتة": 1,
    "لحوم ودواجن مجمدة": 1,
-   "الجمال والعناية الشخصية": 7,
-   "أدوات التنظيف المنزلية": 1,
-   "منتجات المنزل والحدائق": 9,
-   "الإلكترونيات والأجهزة المنزلية": 7
+   "الجمال والعناية الشخصية": 8,
+   "أدوات التنظيف المنزلية": 6,
+   "منتجات المنزل والحدائق": 13,
+   "الإلكترونيات والأجهزة المنزلية": 1,
+   "موبيلات والكترونيات": 2
   },
   "discount_bands": {
-   "30-39": 71,
-   "40-49": 11,
-   "50-59": 5,
+   "30-39": 73,
+   "40-49": 17,
+   "50-59": 7,
    "60-69": 0,
    "70+": 0
   },
@@ -280,36 +289,36 @@
   }
  },
  "__last_send__": {
-  "ts": 1798769870,
-  "alerts_sent": 50,
+  "ts": 1798773367,
+  "alerts_sent": 28,
   "summary_ok": true,
   "receipts": [
    {
     "chat": "027",
-    "message_id": 5484,
-    "ts": 1798769870
+    "message_id": 5513,
+    "ts": 1798773367
    }
   ]
  },
  "__cursor_g1_الإسكندرية__": {
-  "idx": 1,
-  "page": 15,
-  "ts": 1798766200.6145332
+  "idx": 0,
+  "page": 13,
+  "ts": 1798773366.7537186
  },
  "__cursor_g2_سموحة__": {
   "idx": 0,
-  "page": 11,
-  "ts": 1798758973.387878
+  "page": 1,
+  "ts": 1798773366.7537892
  },
  "__cursor_g6_المعادي__": {
   "idx": 0,
-  "page": 14,
-  "ts": 1798769870.1022747
+  "page": 18,
+  "ts": 1798773366.7540514
  },
  "__cursor_g7_الجيزة__": {
-  "idx": 0,
-  "page": 21,
-  "ts": 1798769870.1023388
+  "idx": 1,
+  "page": 2,
+  "ts": 1798773366.7541094
  },
  "__cursor_g8_الساحل الشمالي__": {
   "idx": 1,
@@ -323,8 +332,8 @@
  },
  "__cursor_g5_القاهرة الجديدة__": {
   "idx": 0,
-  "page": 20,
-  "ts": 1798769870.102216
+  "page": 12,
+  "ts": 1798773366.7539933
  },
  "337702": {
   "discount": 35,
@@ -1017,9 +1026,9 @@
   "ts": 1798532156.2587147
  },
  "657540": {
-  "discount": 38,
-  "price": 219.99,
-  "ts": 1798532156.2587235
+  "discount": 44,
+  "price": 199.99,
+  "ts": 1798773366.754669
  },
  "625158": {
   "discount": 43,
@@ -1127,9 +1136,9 @@
   "ts": 1798769870.1027758
  },
  "659150": {
-  "discount": 31,
-  "price": 89.99,
-  "ts": 1798596976.3728282
+  "discount": 42,
+  "price": 74.99,
+  "ts": 1798773366.754671
  },
  "628003": {
   "discount": 31,
@@ -1517,9 +1526,9 @@
   "ts": 1798622262.7149749
  },
  "666203": {
-  "discount": 38,
-  "price": 119.99,
-  "ts": 1798632938.524354
+  "discount": 48,
+  "price": 99.99,
+  "ts": 1798773366.7546737
  },
  "655757": {
   "discount": 36,
@@ -1860,5 +1869,130 @@
   "discount": 33,
   "price": 699,
   "ts": 1798769870.1027849
+ },
+ "682278": {
+  "discount": 31,
+  "price": 589.99,
+  "ts": 1798773366.754661
+ },
+ "603777": {
+  "discount": 33,
+  "price": 11.99,
+  "ts": 1798773366.7546651
+ },
+ "332195": {
+  "discount": 31,
+  "price": 249.99,
+  "ts": 1798773366.7546682
+ },
+ "278777": {
+  "discount": 31,
+  "price": 229.99,
+  "ts": 1798773366.7546685
+ },
+ "650189": {
+  "discount": 35,
+  "price": 99.99,
+  "ts": 1798773366.7546716
+ },
+ "494387": {
+  "discount": 33,
+  "price": 99.99,
+  "ts": 1798773366.7546718
+ },
+ "495147": {
+  "discount": 37,
+  "price": 174.99,
+  "ts": 1798773366.7546723
+ },
+ "578777": {
+  "discount": 30,
+  "price": 174.99,
+  "ts": 1798773366.7546725
+ },
+ "495140": {
+  "discount": 31,
+  "price": 174.99,
+  "ts": 1798773366.7546732
+ },
+ "502436": {
+  "discount": 37,
+  "price": 119.99,
+  "ts": 1798773366.754674
+ },
+ "647244": {
+  "discount": 34,
+  "price": 299.99,
+  "ts": 1798773366.7546747
+ },
+ "486619": {
+  "discount": 31,
+  "price": 109.99,
+  "ts": 1798773366.754675
+ },
+ "686765": {
+  "discount": 38,
+  "price": 2499,
+  "ts": 1798773366.7546756
+ },
+ "668397": {
+  "discount": 38,
+  "price": 1499,
+  "ts": 1798773366.7546763
+ },
+ "681492": {
+  "discount": 38,
+  "price": 249,
+  "ts": 1798773366.7546766
+ },
+ "647585": {
+  "discount": 37,
+  "price": 189,
+  "ts": 1798773366.7546768
+ },
+ "577244": {
+  "discount": 44,
+  "price": 1799,
+  "ts": 1798773366.754677
+ },
+ "663986": {
+  "discount": 30,
+  "price": 279,
+  "ts": 1798773366.7546773
+ },
+ "691283": {
+  "discount": 50,
+  "price": 3999,
+  "ts": 1798773366.7546775
+ },
+ "521268": {
+  "discount": 36,
+  "price": 6999,
+  "ts": 1798773366.754678
+ },
+ "689234": {
+  "discount": 53,
+  "price": 899,
+  "ts": 1798773366.7546782
+ },
+ "514689": {
+  "discount": 33,
+  "price": 199,
+  "ts": 1798773366.7546785
+ },
+ "642338": {
+  "discount": 56,
+  "price": 1749,
+  "ts": 1798773366.754679
+ },
+ "668785": {
+  "discount": 32,
+  "price": 339,
+  "ts": 1798773366.7546792
+ },
+ "628152": {
+  "discount": 44,
+  "price": 3899,
+  "ts": 1798773366.7546794
  }
 }
