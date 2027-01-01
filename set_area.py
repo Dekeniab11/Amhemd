@@ -35,41 +35,6 @@ AREAS = {
         "query": "Giza",
         "hints": ["giza", "الجيزة", "الجيزه", "الدقي", "المهندسين", "فيصل", "الهرم"],
     },
-    "smouha": {
-        "query": "Smouha",
-        "query_ar": "سموحة",
-        "hints": ["سموحة", "سموحه", "smouha"],
-    },
-    "sidi_beshr": {
-        "query": "Sidi Bishr",
-        "query_ar": "سيدي بشر",
-        "hints": ["سيدي بشر", "سيدى بشر", "sidi bishr", "sidi beshr"],
-    },
-    "lauran": {
-        "query": "Louran",
-        "query_ar": "لوران",
-        "hints": ["لوران", "louran", "lauran"],
-    },
-    "haram": {
-        "query": "Haram",
-        "query_ar": "الهرم",
-        "hints": ["الهرم", "haram"],
-    },
-    "october6": {
-        "query": "6th of October",
-        "query_ar": "٦ أكتوبر",
-        "hints": ["٦ أكتوبر", "6 أكتوبر", "اكتوبر", "أكتوبر", "october"],
-    },
-    "sayeda_zeinab": {
-        "query": "El Sayeda Zeinab",
-        "query_ar": "السيدة زينب",
-        "hints": ["السيدة زينب", "السيده زينب", "sayeda zeinab"],
-    },
-    "sheikh_zayed": {
-        "query": "Sheikh Zayed",
-        "query_ar": "الشيخ زايد",
-        "hints": ["الشيخ زايد", "sheikh zayed"],
-    },
 }
 
 HEADER_JS = (
