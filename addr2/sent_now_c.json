@@ -92,22 +92,6 @@
     "price": 39.5,
     "ts": 1798463262
   },
-  "ASIN_B0G1ZF1M73": {
-    "price": 81.66,
-    "ts": 1798220413
-  },
-  "PROD_B0G1ZF1M73": {
-    "price": 81.66,
-    "ts": 1798220413
-  },
-  "IMG_41cJaj5SnTL": {
-    "price": 81.66,
-    "ts": 1798220413
-  },
-  "TITLE_temry chicken wings": {
-    "price": 81.66,
-    "ts": 1798220413
-  },
   "ASIN_B0FWCQBG1V": {
     "price": 17.25,
     "ts": 1798241836
@@ -763,5 +747,21 @@
   "TITLE_fresh pick cantalope": {
     "price": 60.2,
     "ts": 1798819666
+  },
+  "ASIN_B0G1ZF1M73": {
+    "price": 81.66,
+    "ts": 1798827003
+  },
+  "PROD_B0G1ZF1M73": {
+    "price": 81.66,
+    "ts": 1798827003
+  },
+  "IMG_41cJaj5SnTL": {
+    "price": 81.66,
+    "ts": 1798827003
+  },
+  "TITLE_temry chicken wings": {
+    "price": 81.66,
+    "ts": 1798827003
   }
 }
