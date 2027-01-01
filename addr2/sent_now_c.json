@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2461,
+    "items": 2458,
     "sent": 0,
     "max_disc": 50,
     "session_healthy": true,
-    "run_id": "53107129775",
-    "stats_written_at": 1798789420,
+    "run_id": "53110161989",
+    "stats_written_at": 1798791230,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -91,22 +91,6 @@
   "TITLE_agrovate cherry tomatoes": {
     "price": 39.5,
     "ts": 1798463262
-  },
-  "ASIN_B0CL4NSLWP": {
-    "price": 115,
-    "ts": 1798184461
-  },
-  "PROD_B0CL4NSLWP": {
-    "price": 115,
-    "ts": 1798184461
-  },
-  "IMG_31YLCwwJg9L": {
-    "price": 115,
-    "ts": 1798184461
-  },
-  "TITLE_velveta automatic washing ge": {
-    "price": 115,
-    "ts": 1798184461
   },
   "ASIN_B09GLLGL7B": {
     "price": 78.75,
