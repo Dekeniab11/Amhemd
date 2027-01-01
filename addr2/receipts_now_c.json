@@ -1,4 +1,21 @@
 {
- "ts": 1798802006,
- "receipts": []
+ "ts": 1798803753,
+ "receipts": [
+  {
+   "ts": 1798803125,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 54% في أمازون ناو\n📦 Adhesive Hooks Heavy Duty Wall Hooks 20Pack\n💰 67.4 جنيه بدل 148\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07XQKQSM3?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6639
+  },
+  {
+   "ts": 1798803125,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 54% في أمازون ناو\n📦 Adhesive Hooks Heavy Duty Wall Hooks 20Pack\n💰 67.4 جنيه بدل 148\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07XQKQSM3?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32716
+  }
+ ]
 }
