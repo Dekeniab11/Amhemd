@@ -4,30 +4,14 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1972,
+    "items": 1974,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "53174737952",
-    "stats_written_at": 1798825887,
+    "run_id": "53177100993",
+    "stats_written_at": 1798827070,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
-  },
-  "ASIN_B0FWBZ2KJ4": {
-    "price": 21,
-    "ts": 1798220855
-  },
-  "PROD_B0FWBZ2KJ4": {
-    "price": 21,
-    "ts": 1798220855
-  },
-  "IMG_51swugupBIL": {
-    "price": 21,
-    "ts": 1798220855
-  },
-  "TITLE_المراعي زبادي يوناني سادة 5 ": {
-    "price": 21,
-    "ts": 1798220855
   },
   "ASIN_B0BKL3LND8": {
     "price": 19.99,
