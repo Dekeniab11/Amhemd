@@ -44,22 +44,6 @@
     "price": 93,
     "ts": 1798693526
   },
-  "ASIN_B08WJKTV74": {
-    "price": 64,
-    "ts": 1798213315
-  },
-  "PROD_B08WJKTV74": {
-    "price": 64,
-    "ts": 1798213315
-  },
-  "IMG_41MtvC2qxRL": {
-    "price": 64,
-    "ts": 1798213315
-  },
-  "TITLE_cerelac 3 fruits with milk": {
-    "price": 64,
-    "ts": 1798213315
-  },
   "ASIN_B07VRSTQ7Z": {
     "price": 46.7,
     "ts": 1798216635
@@ -443,5 +427,21 @@
   "TITLE_cooks custard": {
     "price": 38.85,
     "ts": 1798812310
+  },
+  "ASIN_B0GPQBKC6Y": {
+    "price": 135.09,
+    "ts": 1798819447
+  },
+  "PROD_B0GPQBKC6Y": {
+    "price": 135.09,
+    "ts": 1798819447
+  },
+  "IMG_31A9mWE+UAL": {
+    "price": 135.09,
+    "ts": 1798819447
+  },
+  "TITLE_moko crunchy lotus chocolate": {
+    "price": 135.09,
+    "ts": 1798819447
   }
 }
