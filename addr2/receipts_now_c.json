@@ -1,4 +1,21 @@
 {
- "ts": 1798818192,
- "receipts": []
+ "ts": 1798820010,
+ "receipts": [
+  {
+   "ts": 1798819666,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Pick Cantalope\n💰 60.2 جنيه بدل 92.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3TVP9DK?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6667
+  },
+  {
+   "ts": 1798819666,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Pick Cantalope\n💰 60.2 جنيه بدل 92.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3TVP9DK?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32776
+  }
+ ]
 }
