@@ -443,5 +443,21 @@
   "TITLE_chupa chups milky lollipops": {
     "price": 120.75,
     "ts": 1798803519
+  },
+  "ASIN_B0G3VN22VP": {
+    "price": 20.25,
+    "ts": 1798804904
+  },
+  "PROD_B0G3VN22VP": {
+    "price": 20.25,
+    "ts": 1798804904
+  },
+  "IMG_311UlFMEyCL": {
+    "price": 20.25,
+    "ts": 1798804904
+  },
+  "TITLE_fresh pick cucumber": {
+    "price": 20.25,
+    "ts": 1798804904
   }
 }
