@@ -60,38 +60,6 @@
     "price": 64,
     "ts": 1798213315
   },
-  "ASIN_B08WJKLXG7": {
-    "price": 40,
-    "ts": 1798205735
-  },
-  "PROD_B08WJKLXG7": {
-    "price": 40,
-    "ts": 1798205735
-  },
-  "IMG_31+Ce2oALxL": {
-    "price": 40,
-    "ts": 1798205735
-  },
-  "TITLE_cooks custard": {
-    "price": 40,
-    "ts": 1798205735
-  },
-  "ASIN_B0BHRJN8FW": {
-    "price": 151.23,
-    "ts": 1798205736
-  },
-  "PROD_B0BHRJN8FW": {
-    "price": 151.23,
-    "ts": 1798205736
-  },
-  "IMG_31ikIvtCdoL": {
-    "price": 151.23,
-    "ts": 1798205736
-  },
-  "TITLE_abu auf ground nutmeg": {
-    "price": 151.23,
-    "ts": 1798205736
-  },
   "ASIN_B07VRSTQ7Z": {
     "price": 46.7,
     "ts": 1798216635
@@ -459,5 +427,21 @@
   "TITLE_fresh pick cucumber": {
     "price": 20.25,
     "ts": 1798804904
+  },
+  "ASIN_B08WJKLXG7": {
+    "price": 38.85,
+    "ts": 1798812310
+  },
+  "PROD_B08WJKLXG7": {
+    "price": 38.85,
+    "ts": 1798812310
+  },
+  "IMG_31+Ce2oALxL": {
+    "price": 38.85,
+    "ts": 1798812310
+  },
+  "TITLE_cooks custard": {
+    "price": 38.85,
+    "ts": 1798812310
   }
 }
