@@ -8,8 +8,8 @@
     "sent": 0,
     "max_disc": 50,
     "session_healthy": true,
-    "run_id": "53099775139",
-    "stats_written_at": 1798785253,
+    "run_id": "53101897418",
+    "stats_written_at": 1798786407,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -24,10 +24,6 @@
   "IMG_21BBecwrWfL": {
     "price": 17.75,
     "ts": 1798205291
-  },
-  "TITLE_agrovate red hot peppers": {
-    "price": 17.75,
-    "ts": 1798180635
   },
   "ASIN_B0FWCD6MVF": {
     "price": 93,
@@ -56,10 +52,6 @@
   "IMG_41IP63DffbL": {
     "price": 76,
     "ts": 1798721321
-  },
-  "TITLE_mafa cherry tomato punnet 50": {
-    "price": 76,
-    "ts": 1798180634
   },
   "TITLE_مافا طماطم تشيري بونيت 500": {
     "price": 76,

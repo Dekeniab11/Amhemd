@@ -8,8 +8,8 @@
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "53099775139",
-    "stats_written_at": 1798785160,
+    "run_id": "53101897418",
+    "stats_written_at": 1798786320,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -24,10 +24,6 @@
   "IMG_41YCpVjmXwL": {
     "price": 93,
     "ts": 1798693554
-  },
-  "TITLE_mafaza beef frankfurters": {
-    "price": 108.5,
-    "ts": 1798180505
   },
   "ASIN_B08WJKTV74": {
     "price": 64,
