@@ -4,12 +4,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2166,
+    "items": 2154,
     "sent": 0,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "53257301325",
-    "stats_written_at": 1798870351,
+    "run_id": "53259363550",
+    "stats_written_at": 1798871559,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -24,22 +24,6 @@
   "IMG_41YCpVjmXwL": {
     "price": 93,
     "ts": 1798693554
-  },
-  "ASIN_B0114C2NRK": {
-    "price": 54.21,
-    "ts": 1798265280
-  },
-  "PROD_B0114C2NRK": {
-    "price": 54.21,
-    "ts": 1798265280
-  },
-  "IMG_41xgYlJGZFL": {
-    "price": 54.21,
-    "ts": 1798265280
-  },
-  "TITLE_مقشر للبشرة بالقهوة من بوبان": {
-    "price": 54.21,
-    "ts": 1798265280
   },
   "ASIN_B0GFNTZCKZ": {
     "price": 14.99,
