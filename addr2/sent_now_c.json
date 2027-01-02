@@ -92,22 +92,6 @@
     "price": 39.5,
     "ts": 1798463262
   },
-  "ASIN_B0FWCQBG1V": {
-    "price": 17.25,
-    "ts": 1798241836
-  },
-  "PROD_B0FWCQBG1V": {
-    "price": 17.25,
-    "ts": 1798241836
-  },
-  "IMG_31CEuK6Hp8L": {
-    "price": 17.25,
-    "ts": 1798241836
-  },
-  "TITLE_agrovate fresh beetroot": {
-    "price": 17.25,
-    "ts": 1798241836
-  },
   "ASIN_B09NW4H146": {
     "price": 165,
     "ts": 1798257752
@@ -779,5 +763,21 @@
   "TITLE_fresh source cucumber": {
     "price": 32.25,
     "ts": 1798837834
+  },
+  "ASIN_B0FWCQBG1V": {
+    "price": 17.25,
+    "ts": 1798848476
+  },
+  "PROD_B0FWCQBG1V": {
+    "price": 17.25,
+    "ts": 1798848476
+  },
+  "IMG_31CEuK6Hp8L": {
+    "price": 17.25,
+    "ts": 1798848476
+  },
+  "TITLE_agrovate fresh beetroot": {
+    "price": 17.25,
+    "ts": 1798848476
   }
 }
