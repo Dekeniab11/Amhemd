@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2439,
+    "items": 2415,
     "sent": 0,
     "max_disc": 50,
     "session_healthy": true,
-    "run_id": "53254396736",
-    "stats_written_at": 1798868612,
+    "run_id": "53257309927",
+    "stats_written_at": 1798870364,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -91,22 +91,6 @@
   "TITLE_agrovate cherry tomatoes": {
     "price": 39.5,
     "ts": 1798463262
-  },
-  "ASIN_B0HMNMDJ9S": {
-    "price": 25,
-    "ts": 1798263132
-  },
-  "PROD_B0HMNMDJ9S": {
-    "price": 25,
-    "ts": 1798263132
-  },
-  "IMG_41s3f5qR2cL": {
-    "price": 25,
-    "ts": 1798263132
-  },
-  "TITLE_valley greens iceberg lettuc": {
-    "price": 25,
-    "ts": 1798263132
   },
   "ASIN_B0FTMHYKZ7": {
     "price": 39.99,
