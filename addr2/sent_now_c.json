@@ -4,11 +4,11 @@
     "cats_done": 17,
     "cats_total": 17,
     "items": 2359,
-    "sent": 0,
-    "max_disc": 50,
+    "sent": 1,
+    "max_disc": 51,
     "session_healthy": true,
-    "run_id": "53278634080",
-    "stats_written_at": 1798883002,
+    "run_id": "53281684815",
+    "stats_written_at": 1798884730,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -747,5 +747,21 @@
   "TITLE_agrovate fresh beetroot": {
     "price": 17.25,
     "ts": 1798848476
+  },
+  "ASIN_B07N8QQ82M": {
+    "price": 98.5,
+    "ts": 1798884662
+  },
+  "PROD_B07N8QQ82M": {
+    "price": 98.5,
+    "ts": 1798884662
+  },
+  "IMG_41OSKeSjJNL": {
+    "price": 98.5,
+    "ts": 1798884662
+  },
+  "TITLE_dettol original antibacteria": {
+    "price": 98.5,
+    "ts": 1798884662
   }
 }
