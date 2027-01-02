@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2422,
-    "sent": 0,
-    "max_disc": 50,
+    "items": 2375,
+    "sent": 1,
+    "max_disc": 51,
     "session_healthy": true,
-    "run_id": "53277593349",
-    "stats_written_at": 1798882386,
+    "run_id": "53279668113",
+    "stats_written_at": 1798883556,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -684,5 +684,21 @@
   "TITLE_خيار فريش سورس، 1 كجم": {
     "price": 32.25,
     "ts": 1798836482
+  },
+  "ASIN_B07N8QQ82M": {
+    "price": 98.5,
+    "ts": 1798883488
+  },
+  "PROD_B07N8QQ82M": {
+    "price": 98.5,
+    "ts": 1798883488
+  },
+  "IMG_41OSKeSjJNL": {
+    "price": 98.5,
+    "ts": 1798883488
+  },
+  "TITLE_مناديل مبللة للبشرة مضادة لل": {
+    "price": 98.5,
+    "ts": 1798883488
   }
 }
