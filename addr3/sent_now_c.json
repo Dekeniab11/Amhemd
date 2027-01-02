@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2420,
+    "items": 2429,
     "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "53227234719",
-    "stats_written_at": 1798852769,
+    "run_id": "53230472631",
+    "stats_written_at": 1798854587,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -75,38 +75,6 @@
   "TITLE_فرانكفورترز لحم بقري من مفاز": {
     "price": 93,
     "ts": 1798661810
-  },
-  "ASIN_B08LM9Y1PX": {
-    "price": 79.99,
-    "ts": 1798247837
-  },
-  "PROD_B08LM9Y1PX": {
-    "price": 79.99,
-    "ts": 1798247837
-  },
-  "IMG_51t-EZRoJ8L": {
-    "price": 79.99,
-    "ts": 1798247837
-  },
-  "TITLE_شوكولاتة كادبوري ديري ميلك ب": {
-    "price": 79.99,
-    "ts": 1798247837
-  },
-  "ASIN_B083PGNGWB": {
-    "price": 54.99,
-    "ts": 1798247839
-  },
-  "PROD_B083PGNGWB": {
-    "price": 54.99,
-    "ts": 1798247839
-  },
-  "IMG_416I6VFEoQL": {
-    "price": 54.99,
-    "ts": 1798247839
-  },
-  "TITLE_شوكولاتة كادبوري بالحليب محش": {
-    "price": 54.99,
-    "ts": 1798247839
   },
   "ASIN_B0D1YJZ2N3": {
     "price": 18,
