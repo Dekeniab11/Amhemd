@@ -1,4 +1,21 @@
 {
- "ts": 1798846938,
- "receipts": []
+ "ts": 1798848824,
+ "receipts": [
+  {
+   "ts": 1798848476,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Agrovate Fresh Beetroot\n💰 17.25 جنيه بدل 29.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCQBG1V?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 6678
+  },
+  {
+   "ts": 1798848476,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Agrovate Fresh Beetroot\n💰 17.25 جنيه بدل 29.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCQBG1V?tag=shoppingof14-21",
+   "photo": true,
+   "message_id": 32843
+  }
+ ]
 }
