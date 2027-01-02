@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2436,
+    "items": 2435,
     "sent": 0,
     "max_disc": 50,
     "session_healthy": true,
-    "run_id": "53235013761",
-    "stats_written_at": 1798857245,
+    "run_id": "53237102113",
+    "stats_written_at": 1798858430,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -40,22 +40,6 @@
   "TITLE_مافا طماطم تشيري بونيت 500": {
     "price": 76,
     "ts": 1798721321
-  },
-  "ASIN_B0FSKXJ1FM": {
-    "price": 89.99,
-    "ts": 1798252195
-  },
-  "PROD_B0FSKXJ1FM": {
-    "price": 89.99,
-    "ts": 1798252195
-  },
-  "IMG_41P2YKy1IHL": {
-    "price": 89.99,
-    "ts": 1798252195
-  },
-  "TITLE_قالب شوكولاتة بالبندق ديري م": {
-    "price": 89.99,
-    "ts": 1798252195
   },
   "ASIN_B09NW4H146": {
     "price": 165,
