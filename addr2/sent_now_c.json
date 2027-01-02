@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2431,
+    "items": 2439,
     "sent": 0,
     "max_disc": 50,
     "session_healthy": true,
-    "run_id": "53245306816",
-    "stats_written_at": 1798863219,
+    "run_id": "53248393999",
+    "stats_written_at": 1798864944,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -91,22 +91,6 @@
   "TITLE_agrovate cherry tomatoes": {
     "price": 39.5,
     "ts": 1798463262
-  },
-  "ASIN_B09NW4H146": {
-    "price": 165,
-    "ts": 1798257752
-  },
-  "PROD_B09NW4H146": {
-    "price": 165,
-    "ts": 1798257752
-  },
-  "IMG_41Aod6jWXSL": {
-    "price": 165,
-    "ts": 1798257752
-  },
-  "TITLE_entemah french press coffee ": {
-    "price": 165,
-    "ts": 1798257752
   },
   "ASIN_B0HMNMDJ9S": {
     "price": 25,
