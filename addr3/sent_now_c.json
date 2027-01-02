@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2403,
+    "items": 2410,
     "sent": 0,
     "max_disc": 82,
     "session_healthy": true,
-    "run_id": "53291885961",
-    "stats_written_at": 1798890607,
+    "run_id": "53295048353",
+    "stats_written_at": 1798892372,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -75,22 +75,6 @@
   "TITLE_فرانكفورترز لحم بقري من مفاز": {
     "price": 93,
     "ts": 1798661810
-  },
-  "ASIN_B0D1YJZ2N3": {
-    "price": 18,
-    "ts": 1798285717
-  },
-  "PROD_B0D1YJZ2N3": {
-    "price": 18,
-    "ts": 1798285717
-  },
-  "IMG_41Kb+PsUTNL": {
-    "price": 18,
-    "ts": 1798285717
-  },
-  "TITLE_قهوة من نسكافيه سائلة بعلبة ": {
-    "price": 18,
-    "ts": 1798285717
   },
   "ASIN_B0G3VGDWC8": {
     "price": 34.65,
