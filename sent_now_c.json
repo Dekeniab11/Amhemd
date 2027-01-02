@@ -4,12 +4,12 @@
     "group": "c",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2424,
+    "items": 2422,
     "sent": 0,
     "max_disc": 50,
     "session_healthy": true,
-    "run_id": "53275458215",
-    "stats_written_at": 1798881225,
+    "run_id": "53277593349",
+    "stats_written_at": 1798882386,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -40,22 +40,6 @@
   "TITLE_مافا طماطم تشيري بونيت 500": {
     "price": 76,
     "ts": 1798721321
-  },
-  "ASIN_B0GFNTZCKZ": {
-    "price": 14.99,
-    "ts": 1798276250
-  },
-  "PROD_B0GFNTZCKZ": {
-    "price": 14.99,
-    "ts": 1798276250
-  },
-  "IMG_41ou-xwKvWL": {
-    "price": 14.99,
-    "ts": 1798276250
-  },
-  "TITLE_كادبوري لوح شوكولاتة بابلي ب": {
-    "price": 14.99,
-    "ts": 1798276250
   },
   "ASIN_B0D1YJZ2N3": {
     "price": 18,

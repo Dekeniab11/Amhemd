@@ -4,12 +4,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2169,
+    "items": 2166,
     "sent": 0,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "53275458215",
-    "stats_written_at": 1798881161,
+    "run_id": "53277593349",
+    "stats_written_at": 1798882330,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
@@ -24,22 +24,6 @@
   "IMG_41YCpVjmXwL": {
     "price": 93,
     "ts": 1798693554
-  },
-  "ASIN_B0GFNTZCKZ": {
-    "price": 14.99,
-    "ts": 1798275892
-  },
-  "PROD_B0GFNTZCKZ": {
-    "price": 14.99,
-    "ts": 1798275892
-  },
-  "IMG_41ou-xwKvWL": {
-    "price": 14.99,
-    "ts": 1798275892
-  },
-  "TITLE_كادبوري لوح شوكولاتة بابلي ب": {
-    "price": 14.99,
-    "ts": 1798275892
   },
   "ASIN_B00VHV3HK6": {
     "price": 10.8,
