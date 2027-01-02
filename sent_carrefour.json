@@ -5,30 +5,31 @@
   "ts": 1798856167.7779412
  },
  "__last_stats__": {
-  "ts": 1798856167,
-  "run_id": "53232869307",
-  "scanned": 7606,
-  "deals_30plus": 286,
+  "ts": 1798859772,
+  "run_id": "53239121075",
+  "scanned": 7059,
+  "deals_30plus": 280,
   "alerts_sent": 2,
   "prio_alerts": 0,
   "top_discount": 60,
   "groups": 8,
-  "bad_groups": [],
+  "bad_groups": [
+   "4"
+  ],
   "per_area": {
-   "الإسكندرية": 2388,
-   "سموحة": 2478,
-   "برج العرب": 2017,
-   "القاهرة": 2691,
-   "القاهرة الجديدة": 2590,
-   "المعادي": 2744,
-   "الجيزة": 2859,
-   "الساحل الشمالي": 2521
+   "الإسكندرية": 2529,
+   "سموحة": 2415,
+   "برج العرب": 2022,
+   "القاهرة الجديدة": 2559,
+   "المعادي": 2772,
+   "الجيزة": 2854,
+   "الساحل الشمالي": 2611
   },
   "per_group": {
    "1": {
-    "pages": 103,
+    "pages": 110,
     "seconds": 842,
-    "scanned": 2388,
+    "scanned": 2529,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -39,18 +40,18 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 120,
+    "pages_tried": 126,
     "targets": 31,
     "reloads": 6,
-    "reloads_skipped": 7,
+    "reloads_skipped": 6,
     "truncated": false,
     "targets_walked": 29,
     "targets_total": 29
    },
    "2": {
-    "pages": 112,
-    "seconds": 843,
-    "scanned": 2478,
+    "pages": 109,
+    "seconds": 842,
+    "scanned": 2415,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -61,7 +62,7 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 129,
+    "pages_tried": 125,
     "targets": 32,
     "reloads": 6,
     "reloads_skipped": 6,
@@ -71,8 +72,8 @@
    },
    "3": {
     "pages": 84,
-    "seconds": 824,
-    "scanned": 2017,
+    "seconds": 826,
+    "scanned": 2022,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -92,12 +93,14 @@
     "targets_total": 29
    },
    "4": {
-    "pages": 104,
-    "seconds": 842,
-    "scanned": 2691,
+    "pages": 0,
+    "seconds": 23,
+    "scanned": 0,
     "sent": 0,
-    "blocked": false,
-    "blocked_areas": [],
+    "blocked": true,
+    "blocked_areas": [
+     "القاهرة"
+    ],
     "recovered_areas": [],
     "empty_areas": [],
     "blank_areas": [],
@@ -105,18 +108,18 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 121,
-    "targets": 32,
-    "reloads": 6,
-    "reloads_skipped": 7,
+    "pages_tried": 1,
+    "targets": 1,
+    "reloads": 0,
+    "reloads_skipped": 0,
     "truncated": false,
-    "targets_walked": 29,
+    "targets_walked": 1,
     "targets_total": 29
    },
    "5": {
-    "pages": 104,
+    "pages": 103,
     "seconds": 842,
-    "scanned": 2590,
+    "scanned": 2559,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -127,7 +130,7 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 121,
+    "pages_tried": 120,
     "targets": 32,
     "reloads": 6,
     "reloads_skipped": 7,
@@ -136,9 +139,9 @@
     "targets_total": 29
    },
    "6": {
-    "pages": 105,
-    "seconds": 841,
-    "scanned": 2744,
+    "pages": 106,
+    "seconds": 840,
+    "scanned": 2772,
     "sent": 2,
     "blocked": false,
     "blocked_areas": [],
@@ -158,9 +161,9 @@
     "targets_total": 29
    },
    "7": {
-    "pages": 113,
+    "pages": 111,
     "seconds": 841,
-    "scanned": 2859,
+    "scanned": 2854,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -171,8 +174,8 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 129,
-    "targets": 31,
+    "pages_tried": 128,
+    "targets": 32,
     "reloads": 6,
     "reloads_skipped": 6,
     "truncated": false,
@@ -180,9 +183,9 @@
     "targets_total": 29
    },
    "8": {
-    "pages": 103,
-    "seconds": 843,
-    "scanned": 2521,
+    "pages": 109,
+    "seconds": 841,
+    "scanned": 2611,
     "sent": 0,
     "blocked": false,
     "blocked_areas": [],
@@ -193,8 +196,8 @@
     "empty_pages": {},
     "blocked_retries": 0,
     "nav_failures": 0,
-    "pages_tried": 120,
-    "targets": 32,
+    "pages_tried": 127,
+    "targets": 33,
     "reloads": 6,
     "reloads_skipped": 7,
     "truncated": false,
@@ -203,48 +206,46 @@
    }
   },
   "per_label": {
-   "جبنة": 1792,
-   "لبن": 609,
-   "نسكافيه": 1761,
-   "شوكولاتة": 1792,
-   "السوبر ماركت (أطعمة)": 281,
-   "الأطعمة المجمدة": 521,
-   "لحوم ودواجن": 543,
-   "سمك ومأكولات بحرية": 403,
-   "مقبلات لحوم": 1119,
-   "لحوم ودواجن مجمدة": 282,
-   "سمك مجمد": 12,
-   "خصومات كبيرة": 1072,
-   "أفضل سعر": 502,
-   "ركن العروض": 411,
-   "المشروبات": 435,
-   "سناكس": 494,
-   "مستلزمات الغسيل": 706,
-   "المناديل": 274,
-   "مستلزمات الأطفال": 322,
-   "زيت وسمنة": 330,
-   "أرز ومكرونة": 422,
-   "سكر": 400,
-   "قهوة وشاي": 5,
-   "مياه وعصير": 291,
-   "تونة ومعلبات": 404,
-   "بسكويت وحلويات": 416,
-   "منظفات": 442,
-   "المشروبات (كامل)": 353,
-   "السوبر ماركت (كامل)": 146,
-   "المخبوزات": 193,
-   "أطعمة طازجة": 141,
+   "جبنة": 1568,
+   "لبن": 527,
+   "نسكافيه": 1540,
+   "شوكولاتة": 1568,
+   "السوبر ماركت (أطعمة)": 254,
+   "الأطعمة المجمدة": 448,
+   "لحوم ودواجن": 463,
+   "سمك ومأكولات بحرية": 397,
+   "مقبلات لحوم": 965,
+   "لحوم ودواجن مجمدة": 235,
+   "سمك مجمد": 10,
+   "خصومات كبيرة": 939,
+   "أفضل سعر": 438,
+   "ركن العروض": 367,
+   "المشروبات": 375,
+   "سناكس": 429,
+   "مستلزمات الغسيل": 595,
+   "المناديل": 238,
+   "مستلزمات الأطفال": 277,
+   "زيت وسمنة": 289,
+   "أرز ومكرونة": 369,
+   "سكر": 353,
+   "قهوة وشاي": 3,
+   "مياه وعصير": 264,
+   "تونة ومعلبات": 351,
+   "بسكويت وحلويات": 364,
+   "منظفات": 386,
+   "السوبر ماركت (كامل)": 231,
+   "المشروبات (كامل)": 413,
+   "المخبوزات": 118,
+   "أطعمة طازجة": 140,
    "أغذية عضوية وحيوية": 52,
    "أطعمة مجمدة (كامل)": 140,
-   "الجمال والعناية الشخصية": 383,
-   "مستلزمات الأطفال (كامل)": 204,
-   "أدوات التنظيف المنزلية": 452,
+   "أدوات التنظيف المنزلية": 409,
    "منتجات ورقية": 48,
-   "أدوات مدرسية ومكتبية": 54,
+   "أدوات مدرسية ومكتبية": 56,
    "منتجات المنزل والحدائق": 588,
-   "موبيلات والكترونيات": 490,
-   "الإلكترونيات والأجهزة المنزلية": 306,
-   "ألعاب أطفال": 457,
+   "الإلكترونيات والأجهزة المنزلية": 201,
+   "موبيلات والكترونيات": 573,
+   "ألعاب أطفال": 541,
    "ملابس وحقائب": 240
   },
   "deals_by_label": {
@@ -254,29 +255,26 @@
    "لحوم ودواجن": 2,
    "سمك ومأكولات بحرية": 2,
    "لحوم ودواجن مجمدة": 1,
-   "خصومات كبيرة": 114,
-   "أفضل سعر": 47,
+   "خصومات كبيرة": 108,
+   "أفضل سعر": 54,
    "ركن العروض": 2,
    "المشروبات": 1,
    "مياه وعصير": 1,
    "منظفات": 2,
-   "المشروبات (كامل)": 1,
    "السوبر ماركت (كامل)": 1,
-   "شوكولاتة": 1,
+   "المشروبات (كامل)": 1,
    "سمك مجمد": 2,
    "أطعمة مجمدة (كامل)": 2,
-   "الجمال والعناية الشخصية": 5,
-   "مستلزمات الأطفال (كامل)": 1,
    "أدوات التنظيف المنزلية": 1,
    "أدوات مدرسية ومكتبية": 1,
-   "منتجات المنزل والحدائق": 64,
-   "موبيلات والكترونيات": 14,
-   "الإلكترونيات والأجهزة المنزلية": 8
+   "منتجات المنزل والحدائق": 65,
+   "الإلكترونيات والأجهزة المنزلية": 5,
+   "موبيلات والكترونيات": 16
   },
   "discount_bands": {
-   "30-39": 194,
-   "40-49": 68,
-   "50-59": 22,
+   "30-39": 186,
+   "40-49": 69,
+   "50-59": 23,
    "60-69": 2,
    "70+": 0
   },
@@ -284,7 +282,6 @@
    "الإسكندرية": "mafegy-preferred-delivery-area=Alexandria Governorate, Egypt ; posInfo=express=209_Zone02,food=209_Zone01,nonfood=299_Zone02",
    "سموحة": "mafegy-preferred-delivery-area=Alexandria Governorate, Egypt ; posInfo=express=703_Zone01,food=202_Zone01,nonfood=299_Zone02",
    "برج العرب": "mafegy-preferred-delivery-area=Alexandria Governorate, Egypt ; posInfo=food=206_Zone01,nonfood=299_Zone02",
-   "القاهرة": "mafegy-preferred-delivery-area=Cairo Governorate, Egypt ; posInfo=express=733_Zone02,food=215_Zone03,nonfood=299_Zone15",
    "القاهرة الجديدة": "mafegy-preferred-delivery-area=Cairo Governorate, Egypt ; posInfo=express=222_Zone01,food=208_Zone01,nonfood=299_Zone11",
    "المعادي": "mafegy-preferred-delivery-area=Cairo Governorate, Egypt ; posInfo=food=201_Zone02,express=700_Zone02,QCOMM=700_Zone01,nonfood=299_Zone10",
    "الجيزة": "mafegy-preferred-delivery-area=Giza Governorate, Egypt ; posInfo=express=218_Zone01,food=211_Zone01,nonfood=299_Zone18",
@@ -292,41 +289,41 @@
   }
  },
  "__last_send__": {
-  "ts": 1798856168,
+  "ts": 1798859773,
   "alerts_sent": 2,
   "summary_ok": true,
   "receipts": [
    {
     "chat": "027",
-    "message_id": 5750,
-    "ts": 1798856168
+    "message_id": 5753,
+    "ts": 1798859773
    }
   ]
  },
  "__cursor_g1_الإسكندرية__": {
-  "idx": 0,
-  "page": 9,
-  "ts": 1798856167.7776167
+  "idx": 1,
+  "page": 21,
+  "ts": 1798859772.7539244
  },
  "__cursor_g2_سموحة__": {
   "idx": 1,
-  "page": 6,
-  "ts": 1798841778.3299773
+  "page": 3,
+  "ts": 1798859772.7540357
  },
  "__cursor_g6_المعادي__": {
-  "idx": 1,
-  "page": 9,
-  "ts": 1798852688.5819988
+  "idx": 0,
+  "page": 21,
+  "ts": 1798859772.7546082
  },
  "__cursor_g7_الجيزة__": {
   "idx": 0,
-  "page": 15,
-  "ts": 1798856167.7785623
+  "page": 3,
+  "ts": 1798859772.7547276
  },
  "__cursor_g8_الساحل الشمالي__": {
-  "idx": 1,
-  "page": 20,
-  "ts": 1798856167.7786653
+  "idx": 0,
+  "page": 4,
+  "ts": 1798859772.754844
  },
  "__cursor_g3_برج العرب__": {
   "idx": 1,
@@ -335,8 +332,8 @@
  },
  "__cursor_g5_القاهرة الجديدة__": {
   "idx": 0,
-  "page": 18,
-  "ts": 1798856167.7783182
+  "page": 16,
+  "ts": 1798859772.754246
  },
  "605903": {
   "discount": 39,
@@ -1616,7 +1613,7 @@
  "691260": {
   "discount": 60,
   "price": 888,
-  "ts": 1798856167.7789023
+  "ts": 1798859772.7550805
  },
  "574952": {
   "discount": 37,
@@ -1766,7 +1763,7 @@
  "633314": {
   "discount": 60,
   "price": 999,
-  "ts": 1798856167.7789073
+  "ts": 1798859772.7550852
  },
  "665038": {
   "discount": 40,
