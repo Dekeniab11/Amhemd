@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 18,
     "cats_total": 18,
-    "items": 2076,
+    "items": 2131,
     "sent": 0,
     "max_disc": 60,
     "session_healthy": true,
-    "run_id": "53223945554",
-    "stats_written_at": 1798850906,
+    "run_id": "53227234719",
+    "stats_written_at": 1798852740,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -43,22 +43,6 @@
   "TITLE_فرانكفورترز لحم بقري من مفاز": {
     "price": 93,
     "ts": 1798661530
-  },
-  "ASIN_B0114C3GDA": {
-    "price": 49.3,
-    "ts": 1798245803
-  },
-  "PROD_B0114C3GDA": {
-    "price": 49.3,
-    "ts": 1798245803
-  },
-  "IMG_31PR0CxGe0L": {
-    "price": 49.3,
-    "ts": 1798245803
-  },
-  "TITLE_ماسك الطمي بخلاصة زبدة الشيا": {
-    "price": 49.3,
-    "ts": 1798245803
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
